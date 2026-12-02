@@ -6,7 +6,14 @@
     <atom:link href="https://dossiernbrunswick.ca/api/feed-data.xml" rel="self" type="application/rss+xml"/>
     <description>Dépôts et sanctions de projets de loi, journées de votes nominatifs à l'Assemblée législative du Nouveau-Brunswick. Site citoyen indépendant, données publiques officielles.</description>
     <language>fr-CA</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:41:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:48:31 GMT</lastBuildDate>
+    <item>
+      <title>Dépôt du projet de loi n° 16 — Loi sur la responsabilisation en matière d’accessibilité financière</title>
+      <link>https://dossiernbrunswick.ca/projets-de-loi/16-61-3</link>
+      <guid isPermaLink="false">depot-16-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Dépôt du projet de loi n° 16 — Loi sur la responsabilisation en matière d’accessibilité financière</description>
+    </item>
     <item>
       <title>Dépôt du projet de loi n° 15 — Loi modifiant la Loi sur l’électricité</title>
       <link>https://dossiernbrunswick.ca/projets-de-loi/15-61-3</link>
@@ -559,13 +566,6 @@
       <guid isPermaLink="false">depot-27-2026-03-18</guid>
       <pubDate>Wed, 18 Mar 2026 16:00:00 GMT</pubDate>
       <description>Dépôt du projet de loi n° 27 — Loi modifiant la Loi sur la prescription</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 26 — Loi modifiant la Loi sur les normes d’emploi</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/26-61-2</link>
-      <guid isPermaLink="false">depot-26-2026-03-18</guid>
-      <pubDate>Wed, 18 Mar 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 26 — Loi modifiant la Loi sur les normes d’emploi</description>
     </item>
   </channel>
 </rss>

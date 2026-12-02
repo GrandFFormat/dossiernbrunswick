@@ -1,10 +1,50 @@
 {
   "source": "https://www.legnb.ca/en/legislation/bills",
   "legislature": 61,
-  "scrapedAt": "2026-12-01T00:37:42.284Z",
+  "scrapedAt": "2026-12-02T09:44:39.563Z",
   "avis": "La version imprimée reste la version officielle (avis de l'Assemblée législative du Nouveau-Brunswick).",
-  "count": 102,
+  "count": 103,
   "bills": [
+    {
+      "id": 6103016,
+      "num": 16,
+      "legislature": 61,
+      "introSession": 3,
+      "type": "Projet de loi d’intérêt public et d’initiative parlementaire",
+      "typeEn": "Private Member Public Bill",
+      "title": "Loi sur la responsabilisation en matière d’accessibilité financière",
+      "titleEn": "Affordability Accountability Act",
+      "titleFrOfficiel": true,
+      "status": "encours",
+      "step": 1,
+      "note": "Déposé le 2026-12-01",
+      "noteEn": "Introduced on 2026-12-01",
+      "presentedOn": "2026-12-01",
+      "lastActivity": "2026-12-01",
+      "dates": {
+        "premiere": "2026-12-01"
+      },
+      "amende": false,
+      "url": "https://www.legnb.ca/fr/législation/projets-de-loi/61/3/16/loi-sur-la-responsabilisation-en-matiere-dacc",
+      "urlEn": "https://www.legnb.ca/en/legislation/bills/61/3/16/affordability-accountability-act",
+      "sponsor": "Johnson, Margaret",
+      "sponsorId": 167,
+      "texteHtmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16-f.htm",
+      "texteHtmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16-e.htm",
+      "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16.pdf",
+      "summary": null,
+      "summaryEn": null,
+      "_signature": "{\"dates\":{\"premiere\":\"2026-12-01\"},\"issues\":{\"premiere\":\"Introduced\"}}",
+      "_fiche": {
+        "type": "Private Member Public Bill",
+        "typeFr": "Projet de loi d’intérêt public et d’initiative parlementaire",
+        "parrain": "Margaret JOHNSON",
+        "parrainId": null,
+        "htmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16-e.htm",
+        "htmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16-f.htm",
+        "pdf": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16.pdf"
+      }
+    },
     {
       "id": 6103015,
       "num": 15,
@@ -16,13 +56,14 @@
       "titleEn": "An Act to Amend the Electricity Act",
       "titleFrOfficiel": true,
       "status": "encours",
-      "step": 1,
-      "note": "Déposé le 2026-11-20",
-      "noteEn": "Introduced on 2026-11-20",
+      "step": 2,
+      "note": "Adopté en deuxième lecture le 2026-12-01",
+      "noteEn": "Passed second reading on 2026-12-01",
       "presentedOn": "2026-11-20",
-      "lastActivity": "2026-11-20",
+      "lastActivity": "2026-12-01",
       "dates": {
-        "premiere": "2026-11-20"
+        "premiere": "2026-11-20",
+        "deuxieme": "2026-12-01"
       },
       "amende": false,
       "url": "https://www.legnb.ca/fr/législation/projets-de-loi/61/3/15/loi-modifiant-la-loi-sur-lelectricite",
@@ -34,7 +75,7 @@
       "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-15.pdf",
       "summary": null,
       "summaryEn": null,
-      "_signature": "{\"dates\":{\"premiere\":\"2026-11-20\"},\"issues\":{\"premiere\":\"Introduced\"}}",
+      "_signature": "{\"dates\":{\"premiere\":\"2026-11-20\",\"deuxieme\":\"2026-12-01\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\"}}",
       "_fiche": {
         "type": "Government Bill",
         "typeFr": "Projet de loi d’initiative ministérielle",
