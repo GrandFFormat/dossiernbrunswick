@@ -88,7 +88,16 @@ jobs:
               echo "Push refusé (essai $essai) — nouvel essai dans $((essai * 10)) s."
               sleep $((essai * 10))
             done
+            echo "publie=oui" >> "$GITHUB_OUTPUT"
           fi
+
+      # Seulement si quelque chose a été publié (3 déc. 2026). Doux : une panne d'IndexNow ne rougit pas le run.
+      - name: Annoncer les pages changées (IndexNow)
+        if: ${{ steps.publication.outputs.publie == 'oui' }}
+        continue-on-error: true
+        run: |
+          sleep 120   # le temps que Vercel mette la nouvelle version en ligne
+          node scripts/indexnow.js --du-jour
 
       # Après le commit : si un ou des scrapers ont échoué, on marque quand même le run en
       # échec pour être alerté qu'une source est tombée. Le !cancelled() fait que l'étape parle
