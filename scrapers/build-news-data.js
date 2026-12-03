@@ -51,37 +51,40 @@ function main() {
   let motions = [];
   try { motions = JSON.parse(readFileSync('data/motions.json', 'utf-8')).motions || []; }
   catch { throw new Error('data/motions.json absent ou illisible : lancer scrapers/motions.js'); }
+  // Martin (3 déc. 2026) : une ligne courte, le sujet seulement ; le menu ne donne que la source.
+  // Les motions n'ont pas de titre officiel : le sujet est le début du texte officiel, sans la
+  // formule d'ouverture (« que l'Assemblée législative exhorte le gouvernement à »), coupé à 10 mots.
   const STATUT = {
-    aDebattre: ['inscrite au Feuilleton', 'placed on the Order Paper'],
+    aDebattre: ['à débattre', 'to be debated'],
     adoptee: ['adoptée', 'carried'],
     adopteeAmendee: ['adoptée avec amendement', 'carried as amended'],
     rejetee: ['rejetée', 'defeated'],
     retiree: ['retirée', 'withdrawn'],
   };
-  // Une motion réglée avant tout Feuilleton français lisible n'a que son auteur anglais : on traduit les titres.
-  const auteurEnFr = (t) => String(t || '').replace(/^Hon\. /, 'L’hon. ').replace(/\bMr\. /, 'M. ').replace(/\bMs\. /, 'Mme ').replace(/\bK\.C\.$/, 'c.r.');
-  const majuscule = (t) => t ? t[0].toUpperCase() + t.slice(1) : t;
+  const sujet = (t, langue) => {
+    const debut = langue === 'fr'
+      ? /^que (?:(?:l’Assemblée législative|la Chambre)\s+exhorte le gouvernement(?: du Nouveau[- ]Brunswick)?\s+(?:à|d’|de)\s*:?\s*)?/i
+      : /^that (?:(?:the Legislative Assembly|this House)\s+urges? the Government(?: of New Brunswick)?\s+to\s*:?\s*)?/i;
+    const mots = String(t || '').replace(debut, '').replace(/^[•\s:]+/, '').split(/\s+/).filter(Boolean);
+    if (!mots.length) return '';
+    const court = mots.slice(0, 10).join(' ').replace(/[,;:.]+$/, '');
+    return court + (mots.length > 10 ? '…' : '');
+  };
   for (const m of motions) {
     const st = STATUT[m.statut];
     if (!st) continue;
     const date = m.statut === 'aDebattre' ? m.premiereParution : m.dateStatut;
     if (!date) continue;
-    const typeFr = m.type === 'gouvernement' ? 'du gouvernement' : 'de l’opposition';
+    const typeFr = m.type === 'gouvernement' ? 'gouvernement' : 'opposition';
     const typeEn = m.type === 'gouvernement' ? 'Government' : 'Opposition';
-    const resumeFr = m.dispositifFr ? ` : ${majuscule(court(m.dispositifFr, 140))}` : '';
-    const resumeEn = m.dispositifEn ? `: ${majuscule(court(m.dispositifEn, 140))}` : '';
+    const sFr = sujet(m.dispositifFr, 'fr'), sEn = sujet(m.dispositifEn, 'en');
     items.push({
       date,
-      text: `Motion ${m.num} ${typeFr} ${st[0]}${resumeFr}`,
-      textEn: `${typeEn} motion ${m.num} ${st[1]}${resumeEn}`,
+      text: `Motion ${m.num} (${typeFr}), ${st[0]}${sFr ? ` : ${sFr}` : ''}`,
+      textEn: `Motion ${m.num} (${typeEn}), ${st[1]}${sEn ? `: ${sEn}` : ''}`,
       link: m.sourceFr || m.sourceEn || 'https://www.legnb.ca/fr/travaux/feuilleton',
       guid: `motion-${m.num}-${m.statut}-${date}`,
-      motion: {
-        num: m.num, type: m.type, statut: m.statut, debatPrevu: m.debatPrevu || null,
-        auteurFr: m.auteurFr || auteurEnFr(m.auteurEn), auteurEn: m.auteurEn || m.auteurFr || '',
-        dispositifFr: m.dispositifFr || '', dispositifEn: m.dispositifEn || '',
-        sourceFr: m.sourceFr || '', sourceEn: m.sourceEn || '',
-      },
+      motion: { sourceFr: m.sourceFr || m.sourceEn || '', sourceEn: m.sourceEn || m.sourceFr || '' },
     });
   }
 

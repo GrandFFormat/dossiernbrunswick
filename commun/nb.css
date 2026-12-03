@@ -870,7 +870,7 @@ html[data-theme="dark"] .lien-benevoles .paix-sombre{display:block;}
 html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}
 #view-apercu .ch-badge.ch-recent{font-size:15px; text-transform:uppercase; letter-spacing:.04em; color:var(--slate);}
 
-/* N.-B. (Martin, 3 déc. 2026) : « Quoi de neuf » montre les motions, chacune dans un menu déroulant.
+/* N.-B. (Martin, 3 déc. 2026) : « Quoi de neuf » montre les motions ; un clic ouvre la source.
    Le bloc vit sur la bande bleue (#band-actu) : texte blanc, repères en or, comme les autres lignes du fil. */
 .news-body .nb-motion + .nb-motion{margin-top:10px;}
 .nb-motion summary{cursor:pointer; font-size:13.5px; line-height:1.55; color:var(--ink); list-style:none; padding-left:20px; position:relative;}
@@ -884,14 +884,8 @@ html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}
 #band-actu .nb-motion-corps{color:#fff;}
 .nb-motion-corps p{margin:0 0 8px;}
 #band-actu .nb-motion-corps p{font-size:14px; color:#fff;}
-.nb-motion-auteur, .nb-motion-note{opacity:.85;}
-.nb-motion-texte{margin:0 0 10px; padding:8px 12px; border-left:3px solid var(--gold); background:rgba(255,255,255,.08);}
-.nb-motion-quoi{margin:0 0 8px;}
-.nb-motion-quoi dt{font-weight:700; margin-top:6px; color:var(--gold);}
-.nb-motion-quoi dd{margin:0;}
 #band-actu .nb-motion-corps p.nb-motion-source{font-size:12.5px;}
 .nb-motion-source a{color:inherit; text-decoration:underline;}
 /* Sur la bande bleue, --gold vaut le bleu du N.-B. : le jaune des dates du fil. */
-#band-actu .nb-motion summary::before, #band-actu .nb-motion-quoi dt{color:var(--nb-jaune);}
+#band-actu .nb-motion summary::before{color:var(--nb-jaune);}
 #band-actu .nb-motion summary:focus-visible{outline-color:var(--nb-jaune);}
-#band-actu .nb-motion-texte{border-left-color:var(--nb-jaune);}
