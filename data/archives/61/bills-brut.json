@@ -32,8 +32,8 @@
       "texteHtmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16-f.htm",
       "texteHtmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16-e.htm",
       "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16.pdf",
-      "summary": null,
-      "summaryEn": null,
+      "summary": "- Oblige le ministre des Finances à déposer et publier un état d'incidence au plus tard le jour où une hausse de taxe, d'impôt ou de droit est présentée\n- Cet état doit montrer le coût additionnel annuel pour les ménages selon leur revenu, pour les retraités à revenu fixe et pour les petites entreprises\n- Une mesure fiscale prévue par règlement n'a aucun effet tant que l'état d'incidence n'a pas été déposé\n- Une hausse d'un droit de plus que l'inflation sur 12 mois, ou tout nouveau droit, doit d'abord être approuvée par une résolution de l'Assemblée législative\n- Exige un rapport annuel comparant les principales taxes et les principaux droits du Nouveau-Brunswick avec ceux de la Nouvelle-Écosse, de l'Île-du-Prince-Édouard et de Terre-Neuve-et-Labrador\n- Le ministre doit tenir un registre public en ligne de tous les droits, de leur montant et de leurs changements\n- Le ministre doit entreprendre une révision de la loi dans les cinq ans suivant son entrée en vigueur",
+      "summaryEn": "- Requires government to prepare an affordability impact statement before any new tax or tax increase bill or regulation\n- Statement must show extra yearly cost for households in each income group, pensioners, and small businesses\n- Fee increases above the inflation rate or new fees need approval by Legislative Assembly resolution first\n- Tax measures in regulations have no effect until the impact statement is tabled\n- Minister must publish an annual report comparing New Brunswick taxes and fees with three other Atlantic provinces\n- Minister must keep a public online register of every fee, its amount and each change\n- Minister must begin a review of the Act within five years of it coming into force",
       "_signature": "{\"dates\":{\"premiere\":\"2026-12-01\"},\"issues\":{\"premiere\":\"Introduced\"}}",
       "_fiche": {
         "type": "Private Member Public Bill",
@@ -43,7 +43,10 @@
         "htmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16-e.htm",
         "htmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16-f.htm",
         "pdf": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-16.pdf"
-      }
+      },
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé, une passe par langue",
+      "summaryGeneratedAt": "2026-12-03T08:22:11.996Z"
     },
     {
       "id": 6103015,
@@ -73,8 +76,8 @@
       "texteHtmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-15-f.htm",
       "texteHtmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-15-e.htm",
       "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-15.pdf",
-      "summary": null,
-      "summaryEn": null,
+      "summary": "- Les entreprises de distribution d'électricité doivent obtenir une approbation écrite avant de négocier ou conclure un contrat d'alimentation avec un centre de données ou une autre entreprise\n- L'approbation d'un tel contrat exige un avantage monétaire minimal fixé par règlement pour l'entreprise de distribution et aucune hausse de coûts pour les consommateurs existants\n- Les contrats approuvés sont considérés comme prudents, incluant leurs coûts, dépenses et recettes\n- Les clients visés par ces contrats ne font partie d'aucune catégorie tarifaire\n- Les centres de données et autres entreprises déjà alimentés peuvent continuer selon leurs ententes actuelles, mais tout agrandissement devra être approuvé\n- Les coûts directs liés à l'alimentation d'un centre de données ou d'une autre entreprise seront à la charge de celui-ci, selon les règlements\n- Le gouvernement pourra désigner par règlement les personnes responsables d'approuver ces contrats et en fixer les conditions",
+      "summaryEn": "- Electric utilities need prior written approval before negotiating or signing a contract to supply power to data centres or other businesses defined by regulation\n- Approval can only be given if the utility is expected to gain a minimum monetary benefit set by regulation\n- Contracts must not increase costs for the utility's existing consumers\n- Approved contracts and their costs are deemed prudent, and these customers are not placed in any rate class\n- Data centres and other businesses must bear the direct costs prescribed by regulation for their electricity supply\n- Data centres and businesses already receiving power can continue under their existing arrangements, but any expansion needs the new approval\n- The government will designate by regulation who approves these contracts and set the conditions",
       "_signature": "{\"dates\":{\"premiere\":\"2026-11-20\",\"deuxieme\":\"2026-12-01\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\"}}",
       "_fiche": {
         "type": "Government Bill",
@@ -84,7 +87,10 @@
         "htmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-15-e.htm",
         "htmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-15-f.htm",
         "pdf": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-15.pdf"
-      }
+      },
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé, une passe par langue",
+      "summaryGeneratedAt": "2026-12-03T08:22:18.898Z"
     },
     {
       "id": 6103014,
