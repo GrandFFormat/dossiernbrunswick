@@ -889,3 +889,6 @@ html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}
 /* Sur la bande bleue, --gold vaut le bleu du N.-B. : le jaune des dates du fil. */
 #band-actu .nb-motion summary::before{color:var(--nb-jaune);}
 #band-actu .nb-motion summary:focus-visible{outline-color:var(--nb-jaune);}
+/* Martin (3 déc. 2026) : la source surlignée en jaune, texte bleu foncé. */
+#band-actu .nb-motion-corps p.nb-motion-source{display:inline-block; background:var(--nb-jaune); color:var(--nb-bleu); padding:2px 6px; font-size:13px;}
+#band-actu .nb-motion-source a{color:var(--nb-bleu);}
