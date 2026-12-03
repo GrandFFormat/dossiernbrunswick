@@ -110,14 +110,19 @@ function main() {
     throw new Error(`Marqueurs NEWS_DATA_START/END introuvables dans ${HTML_PATH}`);
   }
 
+  // Martin (3 déc. 2026) : la page ne montre que les 7 derniers jours. Le robot passe chaque jour ;
+  // le flux RSS garde tout l'historique.
+  const depuis = new Date(Date.now() - 7 * 864e5).toLocaleDateString('en-CA', { timeZone: 'America/Moncton' });
+  const semaine = retenus.filter((it) => it.date >= depuis);
+
   const block =
     `${START_MARKER} — généré par scrapers/build-news-data.js à partir de data/motions.json\n` +
     `   et data/evenements.json. Ne pas éditer à la main : relancer le build.\n` +
     `   Généré le ${new Date().toISOString()} */\n` +
-    `const newsItems = ${JSON.stringify(retenus, null, 2)};\n`;
+    `const newsItems = ${JSON.stringify(semaine, null, 2)};\n`;
 
   writeFileSync(HTML_PATH, html.slice(0, startIdx) + block + html.slice(endIdx));
-  console.log(retenus.length ? `${retenus.length} événement(s) « Quoi de neuf » injecté(s) — du ${retenus[retenus.length - 1].date} au ${retenus[0].date}.` : 'Aucune motion pour l’instant : « Quoi de neuf » est vide.');
+  console.log(semaine.length ? `${semaine.length} événement(s) des 7 derniers jours (sur ${retenus.length}) injecté(s) dans « Quoi de neuf ».` : 'Aucune motion pour l’instant : « Quoi de neuf » est vide.');
 
   // Flux RSS : les MÊMES événements, une seule source de vérité. Généré ici et
   // non dans un script à part, pour qu'il ne puisse jamais diverger du bloc
