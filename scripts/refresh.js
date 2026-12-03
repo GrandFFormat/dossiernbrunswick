@@ -33,7 +33,7 @@ function runOrThrow(label, nodeArgs) {
 }
 
 
-// Nouveau-Brunswick : pas de pétitions en ligne, pas encore de résumés IA ni de promesses (étapes
+// Nouveau-Brunswick : pas de pétitions en ligne ni de promesses (étapes
 // à venir, comme en Saskatchewan à ses débuts).
 const doPetitions = false;
 
@@ -44,6 +44,10 @@ const SCRAPERS = [
   ['Scrape : député·e·s (legnb.ca)', ['scrapers/deputes.js']],
   ['Courriels des député·e·s (masqués par legnb.ca : aucun)', ['scrapers/depute-emails.js']],
   ['Scrape : Conseil exécutif (legnb.ca)', ['scrapers/ministers.js']],
+  // Résumés en langage clair (Martin, 3 déc. 2026) : seulement ceux qui manquent, environ 0,03 $ par
+  // projet (FR + EN). Avant bills.js, qui les verse dans les projets le même matin ; un projet déposé
+  // la veille a donc le sien le lendemain. Doux : une panne de l'API ne bloque pas le reste.
+  ['Résumés IA des projets qui n’en ont pas', ['scrapers/nb-resumes.js'], { soft: true }],
   ['Scrape : projets de loi (legnb.ca)', ['scrapers/bills.js']],
   ['Scrape : votes nominatifs (Journaux, legnb.ca)', ['scrapers/votes.js']],
   ['Scrape : calendrier de la Chambre (legnb.ca)', ['scrapers/calendrier.js'], { soft: true }],
