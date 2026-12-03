@@ -195,6 +195,8 @@ async function main() {
       const cle = `${projet.numero}-${langue}`;   // « 61-2-45-fr »
       const signature = `${MODELE}|v${VERSION_CONSIGNE}|${empreinte(envoye)}`;
       if (resumes[cle]?.signature === signature) continue;   // déjà fait, rien à repayer
+      // N.-B. (3 déc. 2026) : un résumé relu et corrigé à la main ne se refait jamais tout seul.
+      if (resumes[cle]?.relu) continue;
       aFaire.push({ projet, langue, cle, texte: envoye, tronque, signature, signes: texte.length });
     }
   }
