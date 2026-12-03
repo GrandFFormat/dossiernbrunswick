@@ -528,7 +528,7 @@ const translations = {
     'benevoles.liste.h':"The volunteers",
     'benevoles.liste.p':"No names yet. The first accepted summary will start this list. Volunteers write in their own name and do not speak for the site. You can have your name removed at any time.",
     // N.-B. : la bande des projets les plus consultés (3 déc. 2026).
-    'signales.vues':"The bill pages visited most over the last 30 days. Visits are counted without cookies and nothing about you is kept. This is not an official measure.",
+    'signales.vues':"The bill pages visited most over the last 30 days. Visits are counted without cookies and nothing about you is kept. This is not an official measure. Until there are enough visits, the most recently active bills complete the list, marked “Recent”.",
     'regles.suite':"These rules apply everywhere on the site. Follow what changes in the <a href=\"/sources\">site updates</a>. All the content on the site is free.",   // N.-B. : sans abonnement
     'fil.introuvable':"Page not found",
     'sujet.introuvable':"Page not found",
@@ -5195,7 +5195,17 @@ async function renderChallenged(){
   const consultes = (await chargerPlusConsultes())
     .map(c => projetChallenge(c.bill_id)).filter(Boolean);
   // Sans challenge, rien à montrer en attendant : un seul projet consulté suffit, sinon la bande se cache.
-  const modeVues = consultes.length >= (ASSEMBLY.challenge ? PLUS_CONSULTES_MIN : 1);
+  // N.-B. (Martin, 3 déc. 2026) : tant qu'il y a moins de 3 projets consultés, les projets les plus
+  // récemment actifs complètent la rangée, marqués « Récent » plutôt que d'un rang. Aucune vue inventée.
+  let recents = [];
+  if(!ASSEMBLY.challenge && consultes.length < PLUS_CONSULTES_MIN){
+    const pris = new Set(consultes.map(b => Number(b.id)));
+    recents = ((await chargerChallengeBills()) || [])
+      .filter(b => !pris.has(Number(b.id)) && b.status === 'encours')
+      .sort((a, b) => String(b.lastActivity || '').localeCompare(String(a.lastActivity || '')))
+      .slice(0, PLUS_CONSULTES_MIN - consultes.length);
+  }
+  const modeVues = consultes.length + recents.length >= (ASSEMBLY.challenge ? PLUS_CONSULTES_MIN : 1);
   const bande = document.getElementById('band-challenged');
   if(bande && !ASSEMBLY.challenge) bande.hidden = !modeVues;
   if(!ASSEMBLY.challenge && !modeVues) return;
@@ -5230,6 +5240,7 @@ async function renderChallenged(){
   const signalements = (id) => Number(((challengedCache || []).find(c => Number(c.bill_id) === Number(id)) || {}).cnt || 0);
   const liste = modeVues
     ? consultes.map((bill, i) => ({ bill, cnt: signalements(bill.id), rang: i + 1 }))
+        .concat(recents.map(bill => ({ bill, cnt: 0, recent: true })))
     : challenged;
 
   if(liste.length){
@@ -5265,8 +5276,9 @@ async function renderChallenged(){
           demandBtn = `<button class="ch-demand" id="${flagBtnId}" onclick="event.stopPropagation(); toggleChallenge(${b.id}, '${flagBtnId}')">✋ ${isEn ? 'Ask for an explanation' : 'Demander une explication'}</button>`;
         }
       }
-      const badge = c.rang ? `<span class="ch-badge ch-rang">${isEn ? 'No.' : 'nº'} ${c.rang}</span>` : `<span class="ch-badge">${flames} ${fmt(cnt)}</span>`;
-      const ouvrir = c.rang ? `ouvrirProjetConsulte(${b.id})` : `goToTab('projets')`;
+      const badge = c.recent ? `<span class="ch-badge ch-rang ch-recent">${isEn ? 'Recent' : 'Récent'}</span>`
+        : c.rang ? `<span class="ch-badge ch-rang">${isEn ? 'No.' : 'nº'} ${c.rang}</span>` : `<span class="ch-badge">${flames} ${fmt(cnt)}</span>`;
+      const ouvrir = (c.rang || c.recent) ? `ouvrirProjetConsulte(${b.id})` : `goToTab('projets')`;
       return `<div class="ch-card${(idx < pageStart || idx >= pageStart + 3) ? ' ch-hidden' : ''}" onclick="${ouvrir}">
         <div class="ch-top">
           <span class="ch-num">${numLabel}</span>

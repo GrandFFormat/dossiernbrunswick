@@ -868,3 +868,4 @@ html[data-theme="dark"] .lien-benevoles .paix-sombre{display:block;}
 #view-apercu .nb-avis-vues::before{content:'i'; font-style:italic;}
 #view-apercu .ch-badge.ch-rang{color:var(--nb-bleu);}
 html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}
+#view-apercu .ch-badge.ch-recent{font-size:15px; text-transform:uppercase; letter-spacing:.04em; color:var(--slate);}
