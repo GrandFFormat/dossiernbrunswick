@@ -195,7 +195,7 @@ const translations = {
     'h.trouve':"Trouvez votre député",
     'h.quoideneuf':"Quoi de neuf",
     'h.quoideneuf.sub':"Les dernières motions à l'Assemblée",
-    'quoideneuf.fil':"Les 7 derniers jours, du plus récent au plus ancien. Cliquez sur une motion pour voir sa source officielle.",
+    'quoideneuf.fil':"Les 2 dernières semaines, du plus récent au plus ancien. Cliquez sur une motion pour voir sa source officielle.",
     'h.lexique':"Lexique du jargon parlementaire",
     'h.lexique.sub':"Pour comprendre le reste du site sans avoir fait un cours de science politique",
     'h.personnes':"Qui gravite autour de l'Assemblée",
@@ -220,7 +220,7 @@ const translations = {
   en: {
     'nav.close':"Close",'nav.villes':"Cities",'nav.rtv':"Represent your city",
     'signales.avis':"<b>No online petitions in New Brunswick.</b> The Assembly only accepts paper petitions, tabled by an MLA. Flagging a bill here has no official value: it is a citizen counter that shows what worries people, and points you to how to act. Quebec’s <a href=\"https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html\" target=\"_blank\" rel=\"noopener\">National Assembly</a> has accepted online petitions since 2009, the <a href=\"https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-e.html\" target=\"_blank\" rel=\"noopener\">House of Commons</a> since 2015.",
-    'signales.agir':"To act officially:",'signales.depute':"write to your MLA",'quoideneuf.fil':"The last 7 days, newest first. Click a motion to see its official source.",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
+    'signales.agir':"To act officially:",'signales.depute':"write to your MLA",'quoideneuf.fil':"The last 2 weeks, newest first. Click a motion to see its official source.",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
     'nav.votes':"Votes",'nav.archives':"Archives",'nav.quoideneuf':"What's new",'nav.compte':"Account & about",'nav.trouve':"Find your MLA",
     'nav.lexique':"Glossary",'nav.personnes':"Who's involved",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
     'stat.ministres':"Ministers",'stat.projets':"Bills",'stat.votes':"Votes recorded",
@@ -3628,8 +3628,8 @@ function renderNews(){
   const hasMore = newsItems.length > visible.length;
   const moreBtn = isEn ? "+ Show more" : "+ Voir plus";
   const noMore = !newsItems.length
-    ? (isEn ? 'No motion dealt with or placed on the Order Paper in the last 7 days.' : 'Aucune motion réglée ou inscrite au Feuilleton dans les 7 derniers jours.')
-    : (isEn ? 'Only the last 7 days are shown.' : 'Seuls les 7 derniers jours sont affichés.');
+    ? (isEn ? 'No motion dealt with or placed on the Order Paper in the last 2 weeks.' : 'Aucune motion réglée ou inscrite au Feuilleton dans les 2 dernières semaines.')
+    : (isEn ? 'Only the last 2 weeks are shown.' : 'Seules les 2 dernières semaines sont affichées.');
 
   // DISSOLUTION : sans explication, « Quoi de neuf » affichant des entrées de
   // juin donne l'impression d'un site à l'abandon. La vraie raison, c'est qu'il
