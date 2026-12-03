@@ -53,7 +53,7 @@ function main() {
   catch { throw new Error('data/motions.json absent ou illisible : lancer scrapers/motions.js'); }
   // Martin (3 déc. 2026) : une ligne courte, le sujet seulement ; le menu ne donne que la source.
   // Les motions n'ont pas de titre officiel : le sujet est le début du texte officiel, sans la
-  // formule d'ouverture (« que l'Assemblée législative exhorte le gouvernement à »), coupé à 10 mots.
+  // formule d'ouverture (« que l'Assemblée législative exhorte le gouvernement à »), en entier.
   const STATUT = {
     aDebattre: ['à débattre', 'to be debated'],
     adoptee: ['adoptée', 'carried'],
@@ -67,8 +67,7 @@ function main() {
       : /^that (?:(?:the Legislative Assembly|this House)\s+urges? the Government(?: of New Brunswick)?\s+to\s*:?\s*)?/i;
     const mots = String(t || '').replace(debut, '').replace(/^[•\s:]+/, '').split(/\s+/).filter(Boolean);
     if (!mots.length) return '';
-    const court = mots.slice(0, 10).join(' ').replace(/[,;:.]+$/, '');
-    return court + (mots.length > 10 ? '…' : '');
+    return mots.join(' ').replace(/[,;:.]+$/, '');
   };
   for (const m of motions) {
     const st = STATUT[m.statut];
