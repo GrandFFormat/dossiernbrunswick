@@ -799,12 +799,13 @@ function poserSessionAffiche(){
   e.innerHTML = currentLang === 'en'
     ? ordEn(leg) + ' Legislature · ' + ordEn(ses) + ' Session'
     : leg + '<sup>e</sup> législature · ' + ordFr(ses) + ' session';
-  // N.-B. (Martin, 3 déc. 2026) : au-dessus du surtitre, un lien vers le drapeau que l'affiche reprend
-  // (FR : le drapeau de l'Acadie, bleu à l'étoile ; EN : le drapeau du N.-B., aux vagues), pour qui ne le connaît pas.
-  e.innerHTML = (currentLang === 'en'
-    ? '<a class="nb-drapeau-lien" href="https://en.wikipedia.org/wiki/Flag_of_New_Brunswick" target="_blank" rel="noopener">The flag of New Brunswick ↗</a>'
-    : '<a class="nb-drapeau-lien" href="https://fr.wikipedia.org/wiki/Drapeau_de_l%27Acadie" target="_blank" rel="noopener">Le drapeau de l’Acadie ↗</a>') + e.innerHTML;
   e.hidden = false;
+  // N.-B. (Martin, 3 déc. 2026) : dans l'encadré sous l'affiche, un lien vers le drapeau que l'affiche reprend
+  // (FR : le drapeau de l'Acadie, bleu à l'étoile ; EN : le drapeau du N.-B., aux vagues), pour qui ne le connaît pas.
+  const boite = document.querySelector('.calendar-box.nb-etat');
+  if(boite && !boite.querySelector('.nb-drapeau-lien')) boite.insertAdjacentHTML('beforeend', currentLang === 'en'
+    ? '<a class="nb-drapeau-lien" href="https://en.wikipedia.org/wiki/Flag_of_New_Brunswick" target="_blank" rel="noopener">The flag of New Brunswick ↗</a>'
+    : '<a class="nb-drapeau-lien" href="https://fr.wikipedia.org/wiki/Drapeau_de_l%27Acadie" target="_blank" rel="noopener">Le drapeau de l’Acadie ↗</a>');
   // N.-B. : l'encadré de l'accueil (et la bande défilante, qui le lit) dit la même chose.
   const cal = document.querySelector('.calendar-box .status');
   if(cal && !ASSEMBLY.dissolved){
