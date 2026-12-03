@@ -552,8 +552,9 @@ html[data-theme="dark"] #view-apercu .calendar-box.nb-etat .status{color:#dbe4ff
 #view-apercu .ch-card{background:var(--card); border:0; border-top:4px solid var(--nb-rouge); border-radius:0; box-shadow:0 1px 2px rgba(43,43,45,.14); padding:18px 20px 18px;}
 #view-apercu .ch-num{font-family:var(--nb-titre); font-weight:600; font-size:22px; color:var(--nb-bleu);}
 #view-apercu .ch-badge{background:transparent; border:0; color:var(--nb-rouge-encre); font-family:var(--nb-titre); font-weight:700; font-size:22px; padding:0; box-shadow:none;}
-#view-apercu .ch-title{font-size:15px; font-weight:500; line-height:1.35; color:var(--ink); margin:8px 0 0;}
-#view-apercu .ch-stage{display:inline-block; margin-top:12px; background:var(--red-soft); color:var(--nb-rouge-fonce); border:0; font-size:11px; letter-spacing:.04em; text-transform:uppercase; padding:3px 10px;}
+#view-apercu .ch-title{font-size:15px; font-weight:500; line-height:1.35; color:var(--ink); margin:8px 0 12px;}
+/* N.-B. (Martin, 3 déc. 2026) : l'étape, le bouton et le partage alignés d'une carte à l'autre, peu importe la longueur du titre. */
+#view-apercu .ch-stage{display:inline-block; margin-top:auto; background:var(--red-soft); color:var(--nb-rouge-fonce); border:0; font-size:11px; letter-spacing:.04em; text-transform:uppercase; padding:3px 10px;}
 #view-apercu .ch-demand{background:transparent; border:0; color:var(--nb-bleu); font-size:12px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; padding:0; margin-top:14px; box-shadow:none;}
 #view-apercu .nb-agir{display:flex; flex-wrap:wrap; gap:6px; margin:14px 0 0; font-size:13px; color:var(--slate);}
 #view-apercu .nb-agir a{color:var(--nb-bleu-fonce); text-decoration:underline;}
