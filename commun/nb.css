@@ -736,9 +736,9 @@ html.etroit #dq-topbar .brand .maple-flip{margin-left:0;}
 .lang-drapeaux .lg b{font-family:var(--nb-titre); font-weight:600; font-size:13px; letter-spacing:.04em; margin-left:2px;}
 /* N.-B. (Martin, 3 déc. 2026) : les deux drapeaux dans la même boîte, 21 x 14. Le bas blanc du drapeau du N.-B. se fondait dans le fond : contour plus foncé pour qu il paraisse aussi haut. */
 .lang-drapeaux .lg-drapeau{display:block; width:21px; height:14px; object-fit:cover; box-shadow:0 0 0 1px rgba(0,0,0,.4);}
-/* Martin (3 déc. 2026) : « rajoute 20 % en fr », « encore », « more height », « more » : le drapeau ACADIEN (case FR, sur les pages anglaises) 4 fois 20 % plus haut, à ses proportions 3:2. Le drapeau du N.-B. reste à 21 x 14. */
-.lang-drapeaux svg.lg-drapeau{height:29px; width:43.5px;}
-.lang-drapeaux .lg:has(svg.lg-drapeau){padding-top:2px; padding-bottom:2px;}   /* le bouton garde ses 36 px */
+/* Martin (3 déc. 2026) : « rajoute 20 % en fr », « encore », « more height », puis « more » : le drapeau du N.-B. (pages françaises) 4 fois 20 % plus haut, à ses proportions. */
+.lang-drapeaux img.lg-drapeau{height:29px; width:46.4px;}
+.lang-drapeaux .lg:has(img.lg-drapeau){padding-top:2px; padding-bottom:2px;}   /* le bouton garde ses 36 px */
 .lang-drapeaux:hover{border-color:var(--gold);}
 .lang-drapeaux:hover .lg{color:var(--gold);}
 
