@@ -862,3 +862,9 @@ html[data-theme="dark"] .lien-benevoles .paix-sombre{display:block;}
 .benevoles-action a{display:inline-block; padding:12px 20px; background:var(--nb-rouge); color:#fff; font-weight:800; text-decoration:none;}
 .benevoles-action a:hover{background:var(--nb-rouge-fonce);}
 .benevoles-titre{margin:44px 0 0; font-family:var(--nb-titre); font-size:30px; line-height:1.1; text-transform:uppercase; color:var(--ink);}
+
+/* N.-B. (Martin, 3 déc. 2026) : la bande des projets les plus consultés. */
+#view-apercu .nb-avis-petition[hidden]{display:none;}
+#view-apercu .nb-avis-vues::before{content:'i'; font-style:italic;}
+#view-apercu .ch-badge.ch-rang{color:var(--nb-bleu);}
+html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}

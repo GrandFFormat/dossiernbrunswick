@@ -527,6 +527,8 @@ const translations = {
     'benevoles.cta':"Go to r/DossierCanada",
     'benevoles.liste.h':"The volunteers",
     'benevoles.liste.p':"No names yet. The first accepted summary will start this list. Volunteers write in their own name and do not speak for the site. You can have your name removed at any time.",
+    // N.-B. : la bande des projets les plus consultés (3 déc. 2026).
+    'signales.vues':"The bill pages visited most over the last 30 days. Visits are counted without cookies and nothing about you is kept. This is not an official measure.",
     'regles.suite':"These rules apply everywhere on the site. Follow what changes in the <a href=\"/sources\">site updates</a>. All the content on the site is free.",   // N.-B. : sans abonnement
     'fil.introuvable':"Page not found",
     'sujet.introuvable':"Page not found",
@@ -4950,6 +4952,31 @@ let challengedPage = 0;
 const nextChallengeTier = cnt => CHALLENGE_TIERS.find(t => cnt < t) ?? null;
 let challengedCache = null;
 
+// N.-B. (Martin, 3 déc. 2026) : la bande de l'accueil classe les projets les plus consultés des
+// 30 derniers jours (nb_plus_consultes, scripts/supabase-nb-vues-projets.sql). Tant qu'il y a
+// moins de PLUS_CONSULTES_MIN projets comptés, elle garde les projets signalés.
+const PLUS_CONSULTES_MIN = 3;
+let plusConsultesCache = null;
+async function chargerPlusConsultes(){
+  if(plusConsultesCache !== null) return plusConsultesCache;
+  try{
+    const { data, error } = await supabaseClient.rpc('nb_plus_consultes', { p_jours: 30, p_limite: 10 });
+    plusConsultesCache = (!error && Array.isArray(data)) ? data : [];
+  }catch(e){ plusConsultesCache = []; }
+  if(plusConsultesCache.some(c => !bills.some(b => b.id === Number(c.bill_id)))){
+    const maigres = await chargerChallengeBills();
+    if(maigres) for(const b of maigres) if(!_challengeParId.has(Number(b.id))) _challengeParId.set(Number(b.id), b);
+  }
+  return plusConsultesCache;
+}
+// La page d'un projet à partir de son identifiant (législature × 100 000 + session × 1 000 + numéro).
+const pageProjetParId = (id) => `/projets-de-loi/${id % 1000}-${Math.floor(id / 100000)}-${Math.floor(id / 1000) % 100}${paramLangue(true)}`;
+// Un clic depuis la bande ne compte pas de vue : le classement ne doit pas se nourrir de lui-même.
+function ouvrirProjetConsulte(id){
+  try{ sessionStorage.setItem('nb:vue:' + id, '1'); }catch(e){}
+  location.href = pageProjetParId(id);
+}
+
 // flag_counts() ne renvoie que des `bill_id` : il faut des titres pour en faire des cartes.
 // Jusqu'au 24 septembre 2026 cette jointure se faisait sur la variable `bills` de la page —
 // or l'accueil n'en charge que 4 (`apercuBills` remplit la MÊME variable que la liste
@@ -5009,7 +5036,9 @@ function shareChallenge(billId, count, platform, evt){
   const title = b ? (isEn ? (b.titleEn || b.title) : b.title) : '';
   const n = Number(count).toLocaleString(isEn ? 'en-CA' : 'fr-CA');
   const url = 'https://dossiernbrunswick.ca/' + paramLangue(true);
-  const text = isEn
+  const text = Number(count) < 1
+    ? (isEn ? `Bill no. ${num} — ${title}, explained in plain language:` : `Le projet de loi n° ${num} — ${title}, expliqué en clair :`)
+    : isEn
     ? `${n} people are challenging Bill no. ${num} — ${title}. Sign in to support this request:`
     : `${n} personnes contestent le projet de loi n° ${num} — ${title}. Connectez-vous pour appuyer cette demande :`;
   if(platform === 'x'){
@@ -5162,11 +5191,21 @@ async function renderChallenged(){
   // Les pages qui n'affichent ni l'un ni l'autre (votes, ministres…) n'appellent rien.
   if(el || document.getElementById('billsList')) await chargerChallenges();
   if(!el) return;   // vue absente de cette page
+  // N.-B. : les plus consultés d'abord, les projets signalés en attendant assez de visites.
+  const consultes = (await chargerPlusConsultes())
+    .map(c => projetChallenge(c.bill_id)).filter(Boolean);
+  const modeVues = consultes.length >= PLUS_CONSULTES_MIN;
+  const avisPetition = document.getElementById('avisPetition');
+  const avisVues = document.getElementById('avisVues');
+  if(avisPetition) avisPetition.hidden = modeVues;
+  if(avisVues) avisVues.hidden = !modeVues;
   const isEn = currentLang === 'en';
   const fmt = n => n.toLocaleString(isEn ? 'en-CA' : 'fr-CA');
   const titleEl = document.getElementById('challengedTitle');
   const subEl = document.getElementById('challengedSub');
-  if(titleEl) titleEl.textContent = ASSEMBLY.dissolved
+  if(titleEl) titleEl.textContent = modeVues
+    ? (isEn ? 'Most viewed bills' : 'Les projets les plus consultés')
+    : ASSEMBLY.dissolved
     ? (isEn ? 'Bills citizens had challenged' : 'Projets que les citoyen·ne·s avaient challengés')
     : (isEn ? 'Bills flagged by citizens' : 'Projets signalés par les citoyen·ne·s');   // N.-B. : le mot de la maquette
   // Pendant la dissolution, on ne promet plus de pétition : ces projets sont morts
@@ -5184,17 +5223,21 @@ async function renderChallenged(){
     .filter(c => c.bill && c.cnt >= CHALLENGE_DISPLAY_MIN)
     .sort((a, b) => b.cnt - a.cnt)
     .slice(0, CHALLENGE_DISPLAY_MAX);
+  const signalements = (id) => Number(((challengedCache || []).find(c => Number(c.bill_id) === Number(id)) || {}).cnt || 0);
+  const liste = modeVues
+    ? consultes.map((bill, i) => ({ bill, cnt: signalements(bill.id), rang: i + 1 }))
+    : challenged;
 
-  if(challenged.length){
+  if(liste.length){
     // Cartes compactes en GRILLE 3 colonnes, fidèles à la maquette
     // (Apercu.dc.html) : nº bleu 900 + badge noir/jaune 🔥 N, titre 700,
     // étape en bas séparée d'une bordure — plus le bouton « Demander »
     // (3 états, projets actifs seulement) et le partage direct.
     el.classList.add('ch-grid');
     // Si la donnée a changé et que la page courante n'existe plus, on recale.
-    challengedPage = Math.min(challengedPage, Math.ceil(challenged.length / 3) - 1);
+    challengedPage = Math.min(challengedPage, Math.ceil(liste.length / 3) - 1);
     const pageStart = challengedPage * 3;
-    el.innerHTML = challenged.map((c, idx) => {
+    el.innerHTML = liste.map((c, idx) => {
       const b = c.bill;
       const cnt = c.cnt;
       const title = isEn ? (b.titleEn || b.title) : b.title;
@@ -5218,10 +5261,12 @@ async function renderChallenged(){
           demandBtn = `<button class="ch-demand" id="${flagBtnId}" onclick="event.stopPropagation(); toggleChallenge(${b.id}, '${flagBtnId}')">✋ ${isEn ? 'Ask for an explanation' : 'Demander une explication'}</button>`;
         }
       }
-      return `<div class="ch-card${(idx < pageStart || idx >= pageStart + 3) ? ' ch-hidden' : ''}" onclick="goToTab('projets')">
+      const badge = c.rang ? `<span class="ch-badge ch-rang">${isEn ? 'No.' : 'nº'} ${c.rang}</span>` : `<span class="ch-badge">${flames} ${fmt(cnt)}</span>`;
+      const ouvrir = c.rang ? `ouvrirProjetConsulte(${b.id})` : `goToTab('projets')`;
+      return `<div class="ch-card${(idx < pageStart || idx >= pageStart + 3) ? ' ch-hidden' : ''}" onclick="${ouvrir}">
         <div class="ch-top">
           <span class="ch-num">${numLabel}</span>
-          <span class="ch-badge">${flames} ${fmt(cnt)}</span>
+          ${badge}
         </div>
         <div class="ch-title">${title}</div>
         ${petition}
@@ -5236,7 +5281,7 @@ async function renderChallenged(){
       </div>`;
     }).join('');
     const moreBtn = document.getElementById('chMoreBtn');
-    if(moreBtn) moreBtn.style.display = challenged.length > 3 ? '' : 'none';
+    if(moreBtn) moreBtn.style.display = liste.length > 3 ? '' : 'none';
   } else {
     el.classList.remove('ch-grid');
     const moreBtn = document.getElementById('chMoreBtn');
@@ -6258,4 +6303,17 @@ function nbSuivisDecorer(){
   if (window.__dqMesure) return; window.__dqMesure = true;
   var s = document.createElement("script"); s.src = "https://dossierquebec.ca/commun/mesure.js"; s.defer = true;
   document.head.appendChild(s);
+})();
+
+// N.-B. (Martin, 3 déc. 2026) : +1 vue par visite d'une page de projet de loi, pour la bande
+// « Les projets les plus consultés » de l'accueil. Aucun témoin et rien sur la personne : un total
+// par projet et par jour. Une fois par projet et par onglet ; ni le site en local ni les robots.
+(function compterVueProjet(){
+  const m = location.pathname.match(/^(?:\/en)?\/projets-de-loi\/(\d{1,3})-(\d{2})-(\d)(?:\.html)?\/?$/);
+  if(!m) return;
+  if(/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) return;
+  if(navigator.webdriver || /bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(navigator.userAgent)) return;
+  const id = Number(m[2]) * 100000 + Number(m[3]) * 1000 + Number(m[1]);
+  try{ if(sessionStorage.getItem('nb:vue:' + id)) return; sessionStorage.setItem('nb:vue:' + id, '1'); }catch(e){}
+  try{ supabaseClient.rpc('nb_compter_vue', { p_bill: id }).then(() => {}, () => {}); }catch(e){}
 })();
