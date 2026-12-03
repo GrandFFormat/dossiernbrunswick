@@ -5,11 +5,8 @@
 // pendant trois mois, donnant l'impression d'un site à l'abandon alors qu'il ne
 // s'était simplement rien passé (Assemblée ajournée puis dissoute).
 //
-// Trois types d'événements, tous FACTUELS et dérivés des fichiers existants —
-// aucune interprétation, aucun jugement :
-//   1. dépôt d'un projet de loi        (bills[].presentedOn)
-//   2. sanction d'un projet de loi     (bills[] status=sanctionne + lastActivity)
-//   3. journée de votes nominatifs     (votes[].date, regroupés par jour)
+// N.-B. (3 déc. 2026) : les motions de l'Assemblée (data/motions.json), plus les grands
+// événements écrits à la main (data/evenements.json). Tout est FACTUEL, aucun jugement.
 //
 // Les titres sont tronqués pour rester lisibles ; le texte complet vit déjà sur
 // la fiche du projet de loi.
@@ -45,68 +42,46 @@ function lire(path, cle) {
 }
 
 function main() {
-  const bills = lire('data/bills.json', 'bills');
-  const votes = lire('data/votes.json', 'votes');
+  // N.-B. (Martin, 3 déc. 2026) : le fil montre les MOTIONS de l'Assemblée. Les dépôts et les
+  // sanctions de projets de loi qu'il montrait avant répétaient la bande « Projets de loi
+  // récemment actifs ». Les motions viennent de data/motions.json (scrapers/motions.js, lu dans
+  // le Feuilleton). Une motion paraît à la date de son règlement ; à débattre, à la date de son
+  // premier Feuilleton. Le guid porte le statut : une motion adoptée revient dans le flux RSS.
   const items = [];
-
-  // ⚠️ On lit UNIQUEMENT le champ `note`, qui reprend mot pour mot la ligne de
-  // statut officielle d'assnat (« Présenté le AAAA-MM-JJ », « Sanctionné le
-  // AAAA-MM-JJ »). C'est une citation, donc une date exacte.
-  //
-  // NE PAS utiliser `presentedOn` ni `lastActivity` ici : ce sont des
-  // APPROXIMATIONS. `presentedOn` prend le premier événement daté sous
-  // « Présentation », ce qui, pour certains projets, attrape un vote rapproché —
-  // d'où des aberrations (PL 7 et PL 16 « présentés et sanctionnés le même
-  // jour »). C'est aussi pourquoi la carte d'un projet dit prudemment « Suivi
-  // depuis le » et non « déposé le ». Un événement daté publié doit être exact,
-  // pas approximatif : on préfère afficher moins d'événements que des faux.
-  for (const b of bills) {
-    const titreFr = court(b.title);
-    const titreEn = court(b.titleEn || b.title);
-    const note = String(b.note || '');
-    // N.-B. : la date de chaque étape est lue telle quelle sur la page de l'Assemblée (b.dates),
-    // ce n'est pas une approximation comme presentedOn au Québec.
-    const presente = b.dates?.premiere ? [null, b.dates.premiere] : note.match(/^Présenté le (\d{4}-\d{2}-\d{2})/);
-    // `link` : le lien profond qui ouvre CE projet (voir openBillFromQuery). Il
-    // ne sert pas dans la page — le bloc « Quoi de neuf » n'a pas de liens — mais
-    // le flux RSS en a besoin : un item de flux sans lien vers la chose dont il
-    // parle est inutile à qui le reçoit.
-    // N.-B. : le numéro recommence à 1 à chaque session ; l'adresse propre du projet porte les trois.
-    const lien = b.legislature && b.introSession
-      ? `${SITE}/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}`
-      : `${SITE}/projets-de-loi?pl=${encodeURIComponent(b.num)}`;
-    if (presente) {
-      items.push({
-        date: presente[1],
-        text: `Dépôt du projet de loi n° ${b.num} — ${titreFr}`,
-        textEn: `Bill ${b.num} introduced — ${titreEn}`,
-        link: lien,
-        guid: `depot-${b.num}-${presente[1]}`,
-      });
-    }
-    const sanctionne = b.dates?.sanction ? [null, b.dates.sanction] : note.match(/^Sanctionné le (\d{4}-\d{2}-\d{2})/);
-    if (sanctionne) {
-      items.push({
-        date: sanctionne[1],
-        text: `Sanction du projet de loi n° ${b.num} — ${titreFr}`,
-        textEn: `Bill ${b.num} assented to — ${titreEn}`,
-        link: lien,
-        guid: `sanction-${b.num}-${sanctionne[1]}`,
-      });
-    }
-  }
-
-  // Journées de votes : un événement par jour, pas un par vote (sinon une seule
-  // journée de séance noierait tout le reste).
-  const parJour = {};
-  for (const v of votes) if (v.date) parJour[v.date] = (parJour[v.date] || 0) + 1;
-  for (const [date, n] of Object.entries(parJour)) {
+  let motions = [];
+  try { motions = JSON.parse(readFileSync('data/motions.json', 'utf-8')).motions || []; }
+  catch { throw new Error('data/motions.json absent ou illisible : lancer scrapers/motions.js'); }
+  const STATUT = {
+    aDebattre: ['inscrite au Feuilleton', 'placed on the Order Paper'],
+    adoptee: ['adoptée', 'carried'],
+    adopteeAmendee: ['adoptée avec amendement', 'carried as amended'],
+    rejetee: ['rejetée', 'defeated'],
+    retiree: ['retirée', 'withdrawn'],
+  };
+  // Une motion réglée avant tout Feuilleton français lisible n'a que son auteur anglais : on traduit les titres.
+  const auteurEnFr = (t) => String(t || '').replace(/^Hon\. /, 'L’hon. ').replace(/\bMr\. /, 'M. ').replace(/\bMs\. /, 'Mme ').replace(/\bK\.C\.$/, 'c.r.');
+  const majuscule = (t) => t ? t[0].toUpperCase() + t.slice(1) : t;
+  for (const m of motions) {
+    const st = STATUT[m.statut];
+    if (!st) continue;
+    const date = m.statut === 'aDebattre' ? m.premiereParution : m.dateStatut;
+    if (!date) continue;
+    const typeFr = m.type === 'gouvernement' ? 'du gouvernement' : 'de l’opposition';
+    const typeEn = m.type === 'gouvernement' ? 'Government' : 'Opposition';
+    const resumeFr = m.dispositifFr ? ` : ${majuscule(court(m.dispositifFr, 140))}` : '';
+    const resumeEn = m.dispositifEn ? `: ${majuscule(court(m.dispositifEn, 140))}` : '';
     items.push({
       date,
-      text: `${n} vote${n > 1 ? 's' : ''} nominatif${n > 1 ? 's' : ''} tenu${n > 1 ? 's' : ''} à l'Assemblée.`,
-      textEn: `${n} recorded division${n > 1 ? 's' : ''} held in the Assembly.`,
-      link: `${SITE}/votes`,
-      guid: `votes-${date}`,
+      text: `Motion ${m.num} ${typeFr} ${st[0]}${resumeFr}`,
+      textEn: `${typeEn} motion ${m.num} ${st[1]}${resumeEn}`,
+      link: m.sourceFr || m.sourceEn || 'https://www.legnb.ca/fr/travaux/feuilleton',
+      guid: `motion-${m.num}-${m.statut}-${date}`,
+      motion: {
+        num: m.num, type: m.type, statut: m.statut, debatPrevu: m.debatPrevu || null,
+        auteurFr: m.auteurFr || auteurEnFr(m.auteurEn), auteurEn: m.auteurEn || m.auteurFr || '',
+        dispositifFr: m.dispositifFr || '', dispositifEn: m.dispositifEn || '',
+        sourceFr: m.sourceFr || '', sourceEn: m.sourceEn || '',
+      },
     });
   }
 
@@ -118,12 +93,12 @@ function main() {
     }
   } catch {}
 
-  if (items.length === 0) throw new Error('aucun événement généré — données absentes ou format changé ?');
+  // Une session sans motion encore inscrite donne un fil vide, pas une erreur : la page le dit.
 
   items.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   const retenus = items.slice(0, MAX_ITEMS).map((it) => {
     const l = labels(it.date);
-    return { date: it.date, label: l.fr, labelEn: l.en, text: it.text, textEn: it.textEn, link: it.link, guid: it.guid };
+    return { date: it.date, label: l.fr, labelEn: l.en, text: it.text, textEn: it.textEn, link: it.link, guid: it.guid, ...(it.motion ? { motion: it.motion } : {}) };
   });
 
   const html = readFileSync(HTML_PATH, 'utf-8');
@@ -134,13 +109,13 @@ function main() {
   }
 
   const block =
-    `${START_MARKER} — généré par scrapers/build-news-data.js à partir de data/bills.json\n` +
-    `   et data/votes.json. Ne pas éditer à la main : relancer le build.\n` +
+    `${START_MARKER} — généré par scrapers/build-news-data.js à partir de data/motions.json\n` +
+    `   et data/evenements.json. Ne pas éditer à la main : relancer le build.\n` +
     `   Généré le ${new Date().toISOString()} */\n` +
     `const newsItems = ${JSON.stringify(retenus, null, 2)};\n`;
 
   writeFileSync(HTML_PATH, html.slice(0, startIdx) + block + html.slice(endIdx));
-  console.log(`${retenus.length} événement(s) « Quoi de neuf » injecté(s) — du ${retenus[retenus.length - 1].date} au ${retenus[0].date}.`);
+  console.log(retenus.length ? `${retenus.length} événement(s) « Quoi de neuf » injecté(s) — du ${retenus[retenus.length - 1].date} au ${retenus[0].date}.` : 'Aucune motion pour l’instant : « Quoi de neuf » est vide.');
 
   // Flux RSS : les MÊMES événements, une seule source de vérité. Généré ici et
   // non dans un script à part, pour qu'il ne puisse jamais diverger du bloc
@@ -174,7 +149,7 @@ function rss(items) {
     <title>DossierNBrunswick — Quoi de neuf</title>
     <link>${SITE}/</link>
     <atom:link href="${SITE}/${FEED_PATH}" rel="self" type="application/rss+xml"/>
-    <description>Dépôts et sanctions de projets de loi, journées de votes nominatifs à l'Assemblée législative du Nouveau-Brunswick. Site citoyen indépendant, données publiques officielles.</description>
+    <description>Les motions de l'Assemblée législative du Nouveau-Brunswick : inscrites au Feuilleton, adoptées, rejetées ou retirées. Site citoyen indépendant, données publiques officielles.</description>
     <language>fr-CA</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${entries}

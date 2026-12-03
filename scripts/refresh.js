@@ -125,6 +125,7 @@ try {
     ['Build : promesses -> gabarit.html', ['scrapers/build-promises-data.js']],
     // « Quoi de neuf » dérivé des projets de loi et des votes déjà scrapés —
     // APRÈS eux, donc, pour refléter les données du jour.
+    ['Scrape : motions (Feuilleton, legnb.ca)', ['scrapers/motions.js'], { soft: true }],   // N.-B. (3 déc. 2026) : « Quoi de neuf » montre les motions
     ['Build : quoi de neuf -> gabarit.html', ['scrapers/build-news-data.js']],
     // Pages de section pré-rendues (SEO) : APRÈS toutes les injections ci-dessus.
     ['Build : les 7 pages, depuis gabarit.html', ['scripts/build-section-pages.js']],

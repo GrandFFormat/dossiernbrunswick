@@ -4,568 +4,99 @@
     <title>DossierNBrunswick — Quoi de neuf</title>
     <link>https://dossiernbrunswick.ca/</link>
     <atom:link href="https://dossiernbrunswick.ca/api/feed-data.xml" rel="self" type="application/rss+xml"/>
-    <description>Dépôts et sanctions de projets de loi, journées de votes nominatifs à l'Assemblée législative du Nouveau-Brunswick. Site citoyen indépendant, données publiques officielles.</description>
+    <description>Les motions de l'Assemblée législative du Nouveau-Brunswick : inscrites au Feuilleton, adoptées, rejetées ou retirées. Site citoyen indépendant, données publiques officielles.</description>
     <language>fr-CA</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:48:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:49:42 GMT</lastBuildDate>
     <item>
-      <title>Dépôt du projet de loi n° 16 — Loi sur la responsabilisation en matière d’accessibilité financière</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/16-61-3</link>
-      <guid isPermaLink="false">depot-16-2026-12-01</guid>
+      <title>Motion 13 du gouvernement adoptée</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261203e.pdf</link>
+      <guid isPermaLink="false">motion-13-adoptee-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Motion 13 du gouvernement adoptée</description>
+    </item>
+    <item>
+      <title>Motion 9 du gouvernement adoptée : Que la Chambre approuve en général la politique budgétaire du gouvernement pour le compte de capital.</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
+      <guid isPermaLink="false">motion-9-adoptee-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 16 — Loi sur la responsabilisation en matière d’accessibilité financière</description>
+      <description>Motion 9 du gouvernement adoptée : Que la Chambre approuve en général la politique budgétaire du gouvernement pour le compte de capital.</description>
     </item>
     <item>
-      <title>Dépôt du projet de loi n° 15 — Loi modifiant la Loi sur l’électricité</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/15-61-3</link>
-      <guid isPermaLink="false">depot-15-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 15 — Loi modifiant la Loi sur l’électricité</description>
+      <title>Motion 12 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement à augmenter davantage les seuils de revenus relatifs à l’octroi d’une subvention pour s…</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
+      <guid isPermaLink="false">motion-12-aDebattre-2026-11-19</guid>
+      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Motion 12 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement à augmenter davantage les seuils de revenus relatifs à l’octroi d’une subvention pour s…</description>
     </item>
     <item>
-      <title>Dépôt du projet de loi n° 14 — Loi concernant les mesures de réforme de l’impôt foncier</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/14-61-3</link>
-      <guid isPermaLink="false">depot-14-2026-11-04</guid>
+      <title>Motion 11 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement du Nouveau-Brunswick à : • adopter les recommandations sur les subventions de financeme…</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
+      <guid isPermaLink="false">motion-11-aDebattre-2026-11-19</guid>
+      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Motion 11 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement du Nouveau-Brunswick à : • adopter les recommandations sur les subventions de financeme…</description>
+    </item>
+    <item>
+      <title>Motion 10 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement du Nouveau-Brunswick à envisager et à présenter une mesure législative visant à élimine…</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
+      <guid isPermaLink="false">motion-10-aDebattre-2026-11-19</guid>
+      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Motion 10 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement du Nouveau-Brunswick à envisager et à présenter une mesure législative visant à élimine…</description>
+    </item>
+    <item>
+      <title>Motion 7 de l’opposition adoptée avec amendement : Que l’Assemblée législative exhorte le gouvernement du Nouveau Brunswick d’augmenter le nombre d’heures de soins directs financées qui sont…</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261119f.pdf</link>
+      <guid isPermaLink="false">motion-7-adopteeAmendee-2026-11-19</guid>
+      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Motion 7 de l’opposition adoptée avec amendement : Que l’Assemblée législative exhorte le gouvernement du Nouveau Brunswick d’augmenter le nombre d’heures de soins directs financées qui sont…</description>
+    </item>
+    <item>
+      <title>Motion 8 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement du Nouveau-Brunswick à élaborer une stratégie globale en matière d’abordabilité pour le…</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
+      <guid isPermaLink="false">motion-8-aDebattre-2026-11-17</guid>
+      <pubDate>Tue, 17 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Motion 8 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement du Nouveau-Brunswick à élaborer une stratégie globale en matière d’abordabilité pour le…</description>
+    </item>
+    <item>
+      <title>Motion 2 de l’opposition adoptée avec amendement : Que l’Assemblée législative exhorte le gouvernement à éliminer les frais de quittance hypothécaire facturés par les prêteurs.</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261105f.pdf</link>
+      <guid isPermaLink="false">motion-2-adopteeAmendee-2026-11-05</guid>
+      <pubDate>Thu, 05 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Motion 2 de l’opposition adoptée avec amendement : Que l’Assemblée législative exhorte le gouvernement à éliminer les frais de quittance hypothécaire facturés par les prêteurs.</description>
+    </item>
+    <item>
+      <title>Motion 6 de l’opposition retirée : Que l’Assemblée législative exhorte le gouvernement du Nouveau-Brunswick d’augmenter le nombre d’heures de soins directs financées qui sont…</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261104f.pdf</link>
+      <guid isPermaLink="false">motion-6-retiree-2026-11-04</guid>
       <pubDate>Wed, 04 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 14 — Loi concernant les mesures de réforme de l’impôt foncier</description>
+      <description>Motion 6 de l’opposition retirée : Que l’Assemblée législative exhorte le gouvernement du Nouveau-Brunswick d’augmenter le nombre d’heures de soins directs financées qui sont…</description>
     </item>
     <item>
-      <title>Dépôt du projet de loi n° 13 — Loi modifiant la Loi sur l’Université de Moncton</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/13-61-3</link>
-      <guid isPermaLink="false">depot-13-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 13 — Loi modifiant la Loi sur l’Université de Moncton</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 12 — Loi concernant les jeunes, les marchés numériques et l’utilisation de la technologie</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/12-61-3</link>
-      <guid isPermaLink="false">depot-12-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 12 — Loi concernant les jeunes, les marchés numériques et l’utilisation de la technologie</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 11 — Loi sur les permis visant les services de traitement des dépendances</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/11-61-3</link>
-      <guid isPermaLink="false">depot-11-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 11 — Loi sur les permis visant les services de traitement des dépendances</description>
-    </item>
-    <item>
-      <title>3 votes nominatifs tenus à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-10-29</guid>
+      <title>Motion 4 de l’opposition adoptée avec amendement : Que l’Assemblée législative exhorte le gouvernement à répondre à l’appel de l’Association des optométristes du Nouveau-Brunswick et à soute…</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261029f.pdf</link>
+      <guid isPermaLink="false">motion-4-adopteeAmendee-2026-10-29</guid>
       <pubDate>Thu, 29 Oct 2026 16:00:00 GMT</pubDate>
-      <description>3 votes nominatifs tenus à l'Assemblée.</description>
+      <description>Motion 4 de l’opposition adoptée avec amendement : Que l’Assemblée législative exhorte le gouvernement à répondre à l’appel de l’Association des optométristes du Nouveau-Brunswick et à soute…</description>
     </item>
     <item>
-      <title>Dépôt du projet de loi n° 10 — Loi modifiant la Loi sur l’éducation</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/10-61-3</link>
-      <guid isPermaLink="false">depot-10-2026-10-28</guid>
-      <pubDate>Wed, 28 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 10 — Loi modifiant la Loi sur l’éducation</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 9 — Loi modifiant la Loi sur l’électricité</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/9-61-3</link>
-      <guid isPermaLink="false">depot-9-2026-10-27</guid>
+      <title>Motion 5 du gouvernement adoptée</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261028f.pdf</link>
+      <guid isPermaLink="false">motion-5-adoptee-2026-10-27</guid>
       <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 9 — Loi modifiant la Loi sur l’électricité</description>
+      <description>Motion 5 du gouvernement adoptée</description>
     </item>
     <item>
-      <title>Dépôt du projet de loi n° 8 — Loi modifiant la Loi sur la réglementation des jeux</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/8-61-3</link>
-      <guid isPermaLink="false">depot-8-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 8 — Loi modifiant la Loi sur la réglementation des jeux</description>
+      <title>Motion 3 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement à mettre sur pied la prestation du Nouveau-Brunswick pour les familles actives afin de…</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
+      <guid isPermaLink="false">motion-3-aDebattre-2026-10-22</guid>
+      <pubDate>Thu, 22 Oct 2026 16:00:00 GMT</pubDate>
+      <description>Motion 3 de l’opposition inscrite au Feuilleton : Que l’Assemblée législative exhorte le gouvernement à mettre sur pied la prestation du Nouveau-Brunswick pour les familles actives afin de…</description>
     </item>
     <item>
-      <title>Dépôt du projet de loi n° 6 — Loi modifiant la Loi sur les normes d’emploi</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/6-61-3</link>
-      <guid isPermaLink="false">depot-6-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 6 — Loi modifiant la Loi sur les normes d’emploi</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 5 — Loi sur les accords de non-divulgation</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/5-61-3</link>
-      <guid isPermaLink="false">depot-5-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 5 — Loi sur les accords de non-divulgation</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 4 — Loi modifiant la Loi sur la Cour provinciale</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/4-61-3</link>
-      <guid isPermaLink="false">depot-4-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 4 — Loi modifiant la Loi sur la Cour provinciale</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 7 — Loi modifiant la Loi sur les licences de brocanteurs</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/7-61-3</link>
-      <guid isPermaLink="false">depot-7-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 7 — Loi modifiant la Loi sur les licences de brocanteurs</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 3 — Loi concernant le défenseur des enfants, des jeunes, des aînés et de la santé mentale</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/3-61-3</link>
-      <guid isPermaLink="false">depot-3-2026-10-21</guid>
+      <title>Motion 1 du gouvernement adoptée</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261022f.pdf</link>
+      <guid isPermaLink="false">motion-1-adoptee-2026-10-21</guid>
       <pubDate>Wed, 21 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 3 — Loi concernant le défenseur des enfants, des jeunes, des aînés et de la santé mentale</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 2 — Loi modifiant la Loi sur le recouvrement des dommages-intérêts et des coûts des soins de santé imputable…</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/2-61-3</link>
-      <guid isPermaLink="false">depot-2-2026-10-21</guid>
-      <pubDate>Wed, 21 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 2 — Loi modifiant la Loi sur le recouvrement des dommages-intérêts et des coûts des soins de santé imputable…</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 1 — Loi perpétuant un droit traditionnel spécifique</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/1-61-3</link>
-      <guid isPermaLink="false">depot-1-2026-10-20</guid>
-      <pubDate>Tue, 20 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 1 — Loi perpétuant un droit traditionnel spécifique</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 51 — Loi relative à l’Association des agents immobiliers du Nouveau-Brunswick</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/51-61-2</link>
-      <guid isPermaLink="false">sanction-51-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 51 — Loi relative à l’Association des agents immobiliers du Nouveau-Brunswick</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 50 — Loi concernant l’application des textes législatifs des Premières Nations et la poursuite des infraction…</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/50-61-2</link>
-      <guid isPermaLink="false">sanction-50-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 50 — Loi concernant l’application des textes législatifs des Premières Nations et la poursuite des infraction…</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 49 — Loi concernant la réforme du régime d’impôt foncier</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/49-61-2</link>
-      <guid isPermaLink="false">sanction-49-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 49 — Loi concernant la réforme du régime d’impôt foncier</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 48 — Loi sur les emprunts de 2026</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/48-61-2</link>
-      <guid isPermaLink="false">sanction-48-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 48 — Loi sur les emprunts de 2026</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 47 — Loi concernant le défenseur des consommateurs du secteur énergétique</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/47-61-2</link>
-      <guid isPermaLink="false">sanction-47-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 47 — Loi concernant le défenseur des consommateurs du secteur énergétique</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 46 — Loi sur le défenseur des consommateurs du secteur énergétique</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/46-61-2</link>
-      <guid isPermaLink="false">sanction-46-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 46 — Loi sur le défenseur des consommateurs du secteur énergétique</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 45 — Loi sur les ressources minérales</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/45-61-2</link>
-      <guid isPermaLink="false">sanction-45-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 45 — Loi sur les ressources minérales</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 44 — Loi modifiant la Loi sur l’inscription des lobbyistes</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/44-61-2</link>
-      <guid isPermaLink="false">sanction-44-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 44 — Loi modifiant la Loi sur l’inscription des lobbyistes</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 43 — Loi modifiant la Loi sur la voirie</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/43-61-2</link>
-      <guid isPermaLink="false">sanction-43-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 43 — Loi modifiant la Loi sur la voirie</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 42 — Loi concernant la communication de renseignements aux organismes de réglementation professionnelle</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/42-61-2</link>
-      <guid isPermaLink="false">sanction-42-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 42 — Loi concernant la communication de renseignements aux organismes de réglementation professionnelle</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 41 — Loi modifiant la Loi sur la gouvernance locale</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/41-61-2</link>
-      <guid isPermaLink="false">sanction-41-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 41 — Loi modifiant la Loi sur la gouvernance locale</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 40 — Loi concernant la qualité des soins de santé et la sécurité des patients</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/40-61-2</link>
-      <guid isPermaLink="false">sanction-40-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 40 — Loi concernant la qualité des soins de santé et la sécurité des patients</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 39 — Loi concernant la Loi de l’impôt sur le revenu du Nouveau-Brunswick et la Loi sur le crédit d’impôt pour…</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/39-61-2</link>
-      <guid isPermaLink="false">sanction-39-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 39 — Loi concernant la Loi de l’impôt sur le revenu du Nouveau-Brunswick et la Loi sur le crédit d’impôt pour…</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 38 — Loi de 2026-2027 portant affectation de crédits</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/38-61-2</link>
-      <guid isPermaLink="false">sanction-38-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 38 — Loi de 2026-2027 portant affectation de crédits</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 37 — Loi supplémentaire de 2024-2025 (2) portant affectation de crédits</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/37-61-2</link>
-      <guid isPermaLink="false">sanction-37-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 37 — Loi supplémentaire de 2024-2025 (2) portant affectation de crédits</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 36 — Loi modifiant la Loi sur les véhicules à moteur</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/36-61-2</link>
-      <guid isPermaLink="false">sanction-36-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 36 — Loi modifiant la Loi sur les véhicules à moteur</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 35 — Loi modifiant la Loi sur la Cour des successions</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/35-61-2</link>
-      <guid isPermaLink="false">sanction-35-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 35 — Loi modifiant la Loi sur la Cour des successions</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 34 — Loi concernant la Loi sur la voirie et la Loi sur les licences de brocanteurs</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/34-61-2</link>
-      <guid isPermaLink="false">sanction-34-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 34 — Loi concernant la Loi sur la voirie et la Loi sur les licences de brocanteurs</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 33 — Loi concernant la Loi sur l’apprentissage et la certification professionnelle</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/33-61-2</link>
-      <guid isPermaLink="false">sanction-33-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 33 — Loi concernant la Loi sur l’apprentissage et la certification professionnelle</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 32 — Loi modifiant la Loi sur l’organisation judiciaire</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/32-61-2</link>
-      <guid isPermaLink="false">sanction-32-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 32 — Loi modifiant la Loi sur l’organisation judiciaire</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 31 — Loi sur le processus relatif au traitement des plaintes contre les juges à la Cour provinciale et les ad…</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/31-61-2</link>
-      <guid isPermaLink="false">sanction-31-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 31 — Loi sur le processus relatif au traitement des plaintes contre les juges à la Cour provinciale et les ad…</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 30 — Loi concernant la Loi sur la Cour des successions et la Loi sur le curateur public</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/30-61-2</link>
-      <guid isPermaLink="false">sanction-30-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 30 — Loi concernant la Loi sur la Cour des successions et la Loi sur le curateur public</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 29 — Loi sur la compétence des tribunaux et la transmission des instances</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/29-61-2</link>
-      <guid isPermaLink="false">sanction-29-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 29 — Loi sur la compétence des tribunaux et la transmission des instances</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 28 — Loi sur l’exécution des jugements canadiens</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/28-61-2</link>
-      <guid isPermaLink="false">sanction-28-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 28 — Loi sur l’exécution des jugements canadiens</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 27 — Loi modifiant la Loi sur la prescription</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/27-61-2</link>
-      <guid isPermaLink="false">sanction-27-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 27 — Loi modifiant la Loi sur la prescription</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 26 — Loi modifiant la Loi sur les normes d’emploi</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/26-61-2</link>
-      <guid isPermaLink="false">sanction-26-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 26 — Loi modifiant la Loi sur les normes d’emploi</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 25 — Loi modifiant la Loi sur les sages-femmes</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/25-61-2</link>
-      <guid isPermaLink="false">sanction-25-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 25 — Loi modifiant la Loi sur les sages-femmes</description>
-    </item>
-    <item>
-      <title>Sanction du projet de loi n° 24 — Loi sur la transparence salariale</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/24-61-2</link>
-      <guid isPermaLink="false">sanction-24-2026-06-12</guid>
-      <pubDate>Fri, 12 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Sanction du projet de loi n° 24 — Loi sur la transparence salariale</description>
-    </item>
-    <item>
-      <title>1 vote nominatif tenu à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-06-11</guid>
-      <pubDate>Thu, 11 Jun 2026 16:00:00 GMT</pubDate>
-      <description>1 vote nominatif tenu à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>1 vote nominatif tenu à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-06-10</guid>
-      <pubDate>Wed, 10 Jun 2026 16:00:00 GMT</pubDate>
-      <description>1 vote nominatif tenu à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>1 vote nominatif tenu à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-06-05</guid>
-      <pubDate>Fri, 05 Jun 2026 16:00:00 GMT</pubDate>
-      <description>1 vote nominatif tenu à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>2 votes nominatifs tenus à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-06-04</guid>
-      <pubDate>Thu, 04 Jun 2026 16:00:00 GMT</pubDate>
-      <description>2 votes nominatifs tenus à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 51 — Loi relative à l’Association des agents immobiliers du Nouveau-Brunswick</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/51-61-2</link>
-      <guid isPermaLink="false">depot-51-2026-06-02</guid>
-      <pubDate>Tue, 02 Jun 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 51 — Loi relative à l’Association des agents immobiliers du Nouveau-Brunswick</description>
-    </item>
-    <item>
-      <title>1 vote nominatif tenu à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-05-28</guid>
-      <pubDate>Thu, 28 May 2026 16:00:00 GMT</pubDate>
-      <description>1 vote nominatif tenu à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 50 — Loi concernant l’application des textes législatifs des Premières Nations et la poursuite des infraction…</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/50-61-2</link>
-      <guid isPermaLink="false">depot-50-2026-05-27</guid>
-      <pubDate>Wed, 27 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 50 — Loi concernant l’application des textes législatifs des Premières Nations et la poursuite des infraction…</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 49 — Loi concernant la réforme du régime d’impôt foncier</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/49-61-2</link>
-      <guid isPermaLink="false">depot-49-2026-05-27</guid>
-      <pubDate>Wed, 27 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 49 — Loi concernant la réforme du régime d’impôt foncier</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 48 — Loi sur les emprunts de 2026</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/48-61-2</link>
-      <guid isPermaLink="false">depot-48-2026-05-26</guid>
-      <pubDate>Tue, 26 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 48 — Loi sur les emprunts de 2026</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 47 — Loi concernant le défenseur des consommateurs du secteur énergétique</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/47-61-2</link>
-      <guid isPermaLink="false">depot-47-2026-05-26</guid>
-      <pubDate>Tue, 26 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 47 — Loi concernant le défenseur des consommateurs du secteur énergétique</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 46 — Loi sur le défenseur des consommateurs du secteur énergétique</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/46-61-2</link>
-      <guid isPermaLink="false">depot-46-2026-05-26</guid>
-      <pubDate>Tue, 26 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 46 — Loi sur le défenseur des consommateurs du secteur énergétique</description>
-    </item>
-    <item>
-      <title>1 vote nominatif tenu à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-05-26</guid>
-      <pubDate>Tue, 26 May 2026 16:00:00 GMT</pubDate>
-      <description>1 vote nominatif tenu à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>1 vote nominatif tenu à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-05-15</guid>
-      <pubDate>Fri, 15 May 2026 16:00:00 GMT</pubDate>
-      <description>1 vote nominatif tenu à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>2 votes nominatifs tenus à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-05-14</guid>
-      <pubDate>Thu, 14 May 2026 16:00:00 GMT</pubDate>
-      <description>2 votes nominatifs tenus à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 45 — Loi sur les ressources minérales</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/45-61-2</link>
-      <guid isPermaLink="false">depot-45-2026-05-13</guid>
-      <pubDate>Wed, 13 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 45 — Loi sur les ressources minérales</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 44 — Loi modifiant la Loi sur l’inscription des lobbyistes</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/44-61-2</link>
-      <guid isPermaLink="false">depot-44-2026-05-12</guid>
-      <pubDate>Tue, 12 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 44 — Loi modifiant la Loi sur l’inscription des lobbyistes</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 43 — Loi modifiant la Loi sur la voirie</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/43-61-2</link>
-      <guid isPermaLink="false">depot-43-2026-05-12</guid>
-      <pubDate>Tue, 12 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 43 — Loi modifiant la Loi sur la voirie</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 42 — Loi concernant la communication de renseignements aux organismes de réglementation professionnelle</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/42-61-2</link>
-      <guid isPermaLink="false">depot-42-2026-05-12</guid>
-      <pubDate>Tue, 12 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 42 — Loi concernant la communication de renseignements aux organismes de réglementation professionnelle</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 41 — Loi modifiant la Loi sur la gouvernance locale</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/41-61-2</link>
-      <guid isPermaLink="false">depot-41-2026-05-12</guid>
-      <pubDate>Tue, 12 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 41 — Loi modifiant la Loi sur la gouvernance locale</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 40 — Loi concernant la qualité des soins de santé et la sécurité des patients</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/40-61-2</link>
-      <guid isPermaLink="false">depot-40-2026-05-05</guid>
-      <pubDate>Tue, 05 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 40 — Loi concernant la qualité des soins de santé et la sécurité des patients</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 39 — Loi concernant la Loi de l’impôt sur le revenu du Nouveau-Brunswick et la Loi sur le crédit d’impôt pour…</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/39-61-2</link>
-      <guid isPermaLink="false">depot-39-2026-05-05</guid>
-      <pubDate>Tue, 05 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 39 — Loi concernant la Loi de l’impôt sur le revenu du Nouveau-Brunswick et la Loi sur le crédit d’impôt pour…</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 38 — Loi de 2026-2027 portant affectation de crédits</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/38-61-2</link>
-      <guid isPermaLink="false">depot-38-2026-05-05</guid>
-      <pubDate>Tue, 05 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 38 — Loi de 2026-2027 portant affectation de crédits</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 37 — Loi supplémentaire de 2024-2025 (2) portant affectation de crédits</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/37-61-2</link>
-      <guid isPermaLink="false">depot-37-2026-05-05</guid>
-      <pubDate>Tue, 05 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 37 — Loi supplémentaire de 2024-2025 (2) portant affectation de crédits</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 36 — Loi modifiant la Loi sur les véhicules à moteur</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/36-61-2</link>
-      <guid isPermaLink="false">depot-36-2026-05-05</guid>
-      <pubDate>Tue, 05 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 36 — Loi modifiant la Loi sur les véhicules à moteur</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 35 — Loi modifiant la Loi sur la Cour des successions</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/35-61-2</link>
-      <guid isPermaLink="false">depot-35-2026-05-05</guid>
-      <pubDate>Tue, 05 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 35 — Loi modifiant la Loi sur la Cour des successions</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 34 — Loi concernant la Loi sur la voirie et la Loi sur les licences de brocanteurs</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/34-61-2</link>
-      <guid isPermaLink="false">depot-34-2026-05-05</guid>
-      <pubDate>Tue, 05 May 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 34 — Loi concernant la Loi sur la voirie et la Loi sur les licences de brocanteurs</description>
-    </item>
-    <item>
-      <title>1 vote nominatif tenu à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-03-27</guid>
-      <pubDate>Fri, 27 Mar 2026 16:00:00 GMT</pubDate>
-      <description>1 vote nominatif tenu à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>2 votes nominatifs tenus à l'Assemblée.</title>
-      <link>https://dossiernbrunswick.ca/votes</link>
-      <guid isPermaLink="false">votes-2026-03-26</guid>
-      <pubDate>Thu, 26 Mar 2026 16:00:00 GMT</pubDate>
-      <description>2 votes nominatifs tenus à l'Assemblée.</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 33 — Loi concernant la Loi sur l’apprentissage et la certification professionnelle</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/33-61-2</link>
-      <guid isPermaLink="false">depot-33-2026-03-25</guid>
-      <pubDate>Wed, 25 Mar 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 33 — Loi concernant la Loi sur l’apprentissage et la certification professionnelle</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 32 — Loi modifiant la Loi sur l’organisation judiciaire</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/32-61-2</link>
-      <guid isPermaLink="false">depot-32-2026-03-24</guid>
-      <pubDate>Tue, 24 Mar 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 32 — Loi modifiant la Loi sur l’organisation judiciaire</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 31 — Loi sur le processus relatif au traitement des plaintes contre les juges à la Cour provinciale et les ad…</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/31-61-2</link>
-      <guid isPermaLink="false">depot-31-2026-03-24</guid>
-      <pubDate>Tue, 24 Mar 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 31 — Loi sur le processus relatif au traitement des plaintes contre les juges à la Cour provinciale et les ad…</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 30 — Loi concernant la Loi sur la Cour des successions et la Loi sur le curateur public</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/30-61-2</link>
-      <guid isPermaLink="false">depot-30-2026-03-24</guid>
-      <pubDate>Tue, 24 Mar 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 30 — Loi concernant la Loi sur la Cour des successions et la Loi sur le curateur public</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 29 — Loi sur la compétence des tribunaux et la transmission des instances</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/29-61-2</link>
-      <guid isPermaLink="false">depot-29-2026-03-18</guid>
-      <pubDate>Wed, 18 Mar 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 29 — Loi sur la compétence des tribunaux et la transmission des instances</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 28 — Loi sur l’exécution des jugements canadiens</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/28-61-2</link>
-      <guid isPermaLink="false">depot-28-2026-03-18</guid>
-      <pubDate>Wed, 18 Mar 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 28 — Loi sur l’exécution des jugements canadiens</description>
-    </item>
-    <item>
-      <title>Dépôt du projet de loi n° 27 — Loi modifiant la Loi sur la prescription</title>
-      <link>https://dossiernbrunswick.ca/projets-de-loi/27-61-2</link>
-      <guid isPermaLink="false">depot-27-2026-03-18</guid>
-      <pubDate>Wed, 18 Mar 2026 16:00:00 GMT</pubDate>
-      <description>Dépôt du projet de loi n° 27 — Loi modifiant la Loi sur la prescription</description>
+      <description>Motion 1 du gouvernement adoptée</description>
     </item>
   </channel>
 </rss>

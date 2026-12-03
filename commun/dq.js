@@ -194,7 +194,8 @@ const translations = {
     'h.compte':"Compte",
     'h.trouve':"Trouvez votre député",
     'h.quoideneuf':"Quoi de neuf",
-    'h.quoideneuf.sub':"Dernières activités réelles à l'Assemblée",
+    'h.quoideneuf.sub':"Les dernières motions à l'Assemblée",
+    'quoideneuf.fil':"Du plus récent au plus ancien. Cliquez sur une motion pour voir ce qu'elle dit et ce que veulent dire les mots.",
     'h.lexique':"Lexique du jargon parlementaire",
     'h.lexique.sub':"Pour comprendre le reste du site sans avoir fait un cours de science politique",
     'h.personnes':"Qui gravite autour de l'Assemblée",
@@ -219,7 +220,7 @@ const translations = {
   en: {
     'nav.close':"Close",'nav.villes':"Cities",'nav.rtv':"Represent your city",
     'signales.avis':"<b>No online petitions in New Brunswick.</b> The Assembly only accepts paper petitions, tabled by an MLA. Flagging a bill here has no official value: it is a citizen counter that shows what worries people, and points you to how to act. Quebec’s <a href=\"https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html\" target=\"_blank\" rel=\"noopener\">National Assembly</a> has accepted online petitions since 2009, the <a href=\"https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-e.html\" target=\"_blank\" rel=\"noopener\">House of Commons</a> since 2015.",
-    'signales.agir':"To act officially:",'signales.depute':"write to your MLA",'quoideneuf.fil':"A timeline, newest first.",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
+    'signales.agir':"To act officially:",'signales.depute':"write to your MLA",'quoideneuf.fil':"Newest first. Click a motion to see what it says and what the words mean.",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
     'nav.votes':"Votes",'nav.archives':"Archives",'nav.quoideneuf':"What's new",'nav.compte':"Account & about",'nav.trouve':"Find your MLA",
     'nav.lexique':"Glossary",'nav.personnes':"Who's involved",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
     'stat.ministres':"Ministers",'stat.projets':"Bills",'stat.votes':"Votes recorded",
@@ -241,7 +242,7 @@ const translations = {
     'h.compte':"Account",
     'h.trouve':"Find your MLA",
     'h.quoideneuf':"What's new",
-    'h.quoideneuf.sub':"Latest real activity at the Assembly",
+    'h.quoideneuf.sub':"The latest motions in the Assembly",
     'h.lexique':"Parliamentary glossary",
     'h.lexique.sub':"To understand the rest of the site without a political science degree",
     'h.personnes':"Who's involved around the Assembly",
@@ -3626,7 +3627,9 @@ function renderNews(){
   const visible = newsItems.slice(0, newsShown);
   const hasMore = newsItems.length > visible.length;
   const moreBtn = isEn ? "+ Show more" : "+ Voir plus";
-  const noMore = isEn ? 'Data not yet confirmed beyond this — to be added later.' : 'Donnée manquante au-delà de cette date — à confirmer plus tard.';
+  const noMore = !newsItems.length
+    ? (isEn ? 'No motion on the Order Paper yet this session.' : 'Aucune motion au Feuilleton pour l’instant dans cette session.')
+    : (isEn ? 'Start of the session: no older motion.' : 'Début de la session : aucune motion plus ancienne.');
 
   // DISSOLUTION : sans explication, « Quoi de neuf » affichant des entrées de
   // juin donne l'impression d'un site à l'abandon. La vraie raison, c'est qu'il
@@ -3651,9 +3654,69 @@ function renderNews(){
   document.getElementById('newsList').innerHTML = avisDissolution + parJour.map(j => `
     <div class="news-item">
       <div class="news-date">${j.label}</div>
-      <div class="news-body">${j.items.map(n => `<p>${isEn ? (n.textEn||n.text) : n.text}</p>`).join('')}</div>
+      <div class="news-body">${j.items.map(n => n.motion
+        ? `<details class="nb-motion"><summary>${isEn ? (n.textEn||n.text) : n.text}</summary><div class="nb-motion-corps">${detailMotion(n.motion, isEn)}</div></details>`
+        : `<p>${isEn ? (n.textEn||n.text) : n.text}</p>`).join('')}</div>
     </div>
   `).join('') + (hasMore ? `<button class="bill-more" style="margin-top:14px; border:none; cursor:pointer;" onclick="loadMoreNews()">${moreBtn}</button>` : `<div class="no-results">${noMore}</div>`);
+}
+
+// N.-B. (Martin, 3 déc. 2026) : « Quoi de neuf » montre les motions. Un clic ouvre la motion :
+// son texte, qui la propose, et ce que veulent dire ses mots (motion, gouvernement ou opposition,
+// adoptée, retirée…). Les explications suivent le Règlement de l'Assemblée législative du N.-B.
+// (art. 1, 4, 43, 44, 44.1, 62, 65, 66, 68) et sa brochure d'information, lus le 3 déc. 2026.
+const MOTION_QUOI = {
+  motion: ["Une motion", "A motion",
+    "Une proposition d’un ou d’une député·e pour que l’Assemblée agisse, ordonne une mesure ou donne son opinion. Si elle est adoptée, elle devient un ordre ou une résolution de l’Assemblée.",
+    "A proposal by a Member that the Assembly do something, order something to be done or express an opinion. Once carried, it becomes an order or a resolution of the Assembly."],
+  gouvernement: ["Motion du gouvernement", "Government motion",
+    "Inscrite sous les affaires du gouvernement. Le leader parlementaire du gouvernement décide quand l’Assemblée l’étudie.",
+    "Listed under Government business. The Government House Leader decides when the House takes it up."],
+  opposition: ["Motion de l’opposition", "Opposition motion",
+    "Proposée par un ou une député·e d’un parti d’opposition. L’Assemblée les étudie le jeudi. Le débat sur chacune dure au plus 120 minutes.",
+    "Moved by an opposition Member. The House takes them up on Thursdays. Debate on each lasts at most 120 minutes."],
+  aDebattre: ["Inscrite au Feuilleton", "On the Order Paper",
+    "La motion a été annoncée par un avis écrit déposé deux jours de séance d’avance, sauf exception prévue au Règlement. L’Assemblée ne l’a pas encore réglée.",
+    "The motion was announced by written notice given two sitting days ahead, unless the Rules provide otherwise. The House has not dealt with it yet."],
+  adoptee: ["Adoptée", "Carried",
+    "La majorité des voix exprimées était pour.",
+    "A majority of the Members present and voting were in favour."],
+  adopteeAmendee: ["Adoptée avec amendement", "Carried as amended",
+    "L’Assemblée a d’abord modifié le texte, puis adopté la version modifiée.",
+    "The House first changed the text, then passed the changed version."],
+  rejetee: ["Rejetée", "Defeated",
+    "La majorité a voté contre.",
+    "A majority voted against it."],
+  retiree: ["Retirée", "Withdrawn",
+    "La personne qui l’avait proposée l’a retirée, avec le consentement de toute l’Assemblée.",
+    "The mover withdrew it, with the unanimous consent of the House."],
+};
+const BROCHURE_NB_FR = 'https://www.legnb.ca/content/legislature/publications/Legislature_Information_Booklet_FR.pdf';
+const BROCHURE_NB_EN = 'https://www.legnb.ca/content/legislature/publications/Legislature_Information_Booklet_EN.pdf';
+const REGLEMENT_NB = 'https://www.legnb.ca/content/legislature/publications/legislative_reference/rules-reglement.pdf';
+
+function detailMotion(m, isEn){
+  const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+  const L = isEn ? 1 : 0;
+  const auteur = isEn ? m.auteurEn : m.auteurFr;
+  const texte = isEn ? m.dispositifEn : m.dispositifFr;
+  const autre = isEn ? m.dispositifFr : m.dispositifEn;
+  let corps = '';
+  if(auteur) corps += `<p class="nb-motion-auteur">${isEn ? 'Moved by' : 'Proposée par'} ${esc(auteur)}${/\.$/.test(auteur) ? '' : '.'}</p>`;
+  if(texte) corps += `<blockquote class="nb-motion-texte">${esc(texte.charAt(0).toUpperCase() + texte.slice(1))}</blockquote>`;
+  else if(autre) corps += `<p class="nb-motion-note">${isEn ? 'The English text could not be read on the Order Paper. The French text:' : 'Le texte français n’a pas pu être lu dans le Feuilleton. Le texte anglais :'}</p><blockquote class="nb-motion-texte" lang="${isEn ? 'fr' : 'en'}">${esc(autre.charAt(0).toUpperCase() + autre.slice(1))}</blockquote>`;
+  else corps += `<p class="nb-motion-note">${isEn ? 'The text of this motion has not appeared on a readable Order Paper. See the official PDF below.' : 'Le texte de cette motion n’a paru dans aucun Feuilleton lisible. Voir le PDF officiel plus bas.'}</p>`;
+  const termes = ['motion', m.type, m.statut].filter((k) => MOTION_QUOI[k]);
+  let dd = termes.map((k) => `<dt>${MOTION_QUOI[k][L]}</dt><dd>${MOTION_QUOI[k][2 + L]}</dd>`).join('');
+  if(m.statut === 'aDebattre' && m.debatPrevu && m.debatPrevu >= new Date().toLocaleDateString('en-CA')){   // une date passée n'apprend plus rien
+    const [a, mo, j] = m.debatPrevu.split('-').map(Number);
+    const d = new Date(a, mo - 1, j).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' });
+    dd += `<dt>${isEn ? 'Announced date' : 'Date annoncée'}</dt><dd>${isEn ? `The mover plans to move it on ${d}.` : `La personne qui la propose prévoit de la présenter le ${d}.`}</dd>`;
+  }
+  const pdf = (isEn ? (m.sourceEn || m.sourceFr) : (m.sourceFr || m.sourceEn));
+  corps += `<dl class="nb-motion-quoi">${dd}</dl>`;
+  corps += `<p class="nb-motion-source">${isEn ? 'Sources:' : 'Sources :'} ${pdf ? `<a href="${esc(pdf)}" target="_blank" rel="noopener">${isEn ? 'Order and Notice Paper (PDF)' : 'Feuilleton et Avis (PDF)'}</a> · ` : ''}<a href="${REGLEMENT_NB}" target="_blank" rel="noopener">${isEn ? 'Standing Rules of the Assembly (PDF)' : 'Règlement de l’Assemblée (PDF)'}</a> · <a href="${isEn ? BROCHURE_NB_EN : BROCHURE_NB_FR}" target="_blank" rel="noopener">${isEn ? 'Legislature information booklet (PDF)' : 'Brochure d’information de l’Assemblée (PDF)'}</a></p>`;
+  return corps;
 }
 
 function loadMoreNews(){
