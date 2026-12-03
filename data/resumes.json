@@ -1,5 +1,5 @@
 {
- "luLe": "2026-11-09T03:53:03.096Z",
+ "luLe": "2026-12-03T08:22:21.732Z",
  "modele": "claude-sonnet-5",
  "versionConsigne": 1,
  "legislature": 61,
@@ -3334,6 +3334,82 @@
    "signature": "claude-sonnet-5|v1|ab607d8920463553",
    "modele": "claude-sonnet-5",
    "faitLe": "2026-11-09T03:53:03.095Z"
+  },
+  "61-3-16-fr": {
+   "numero": "61-3-16",
+   "langue": "fr",
+   "puces": [
+    "Oblige le ministre des Finances à déposer et publier un état d'incidence au plus tard le jour où une hausse de taxe, d'impôt ou de droit est présentée",
+    "Cet état doit montrer le coût additionnel annuel pour les ménages selon leur revenu, pour les retraités à revenu fixe et pour les petites entreprises",
+    "Une mesure fiscale prévue par règlement n'a aucun effet tant que l'état d'incidence n'a pas été déposé",
+    "Une hausse d'un droit de plus que l'inflation sur 12 mois, ou tout nouveau droit, doit d'abord être approuvée par une résolution de l'Assemblée législative",
+    "Exige un rapport annuel comparant les principales taxes et les principaux droits du Nouveau-Brunswick avec ceux de la Nouvelle-Écosse, de l'Île-du-Prince-Édouard et de Terre-Neuve-et-Labrador",
+    "Le ministre doit tenir un registre public en ligne de tous les droits, de leur montant et de leurs changements",
+    "Le ministre doit entreprendre une révision de la loi dans les cinq ans suivant son entrée en vigueur"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|41bc63ccdc71ea3a",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T08:22:11.996Z",
+   "relu": "2026-12-03 (Hugo, contre le texte officiel)"
+  },
+  "61-3-16-en": {
+   "numero": "61-3-16",
+   "langue": "en",
+   "puces": [
+    "Requires government to prepare an affordability impact statement before any new tax or tax increase bill or regulation",
+    "Statement must show extra yearly cost for households in each income group, pensioners, and small businesses",
+    "Fee increases above the inflation rate or new fees need approval by Legislative Assembly resolution first",
+    "Tax measures in regulations have no effect until the impact statement is tabled",
+    "Minister must publish an annual report comparing New Brunswick taxes and fees with three other Atlantic provinces",
+    "Minister must keep a public online register of every fee, its amount and each change",
+    "Minister must begin a review of the Act within five years of it coming into force"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c7a84d1c407ef0c7",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T08:22:15.166Z",
+   "relu": "2026-12-03 (Hugo, contre le texte officiel)"
+  },
+  "61-3-15-fr": {
+   "numero": "61-3-15",
+   "langue": "fr",
+   "puces": [
+    "Les entreprises de distribution d'électricité doivent obtenir une approbation écrite avant de négocier ou conclure un contrat d'alimentation avec un centre de données ou une autre entreprise",
+    "L'approbation d'un tel contrat exige un avantage monétaire minimal fixé par règlement pour l'entreprise de distribution et aucune hausse de coûts pour les consommateurs existants",
+    "Les contrats approuvés sont considérés comme prudents, incluant leurs coûts, dépenses et recettes",
+    "Les clients visés par ces contrats ne font partie d'aucune catégorie tarifaire",
+    "Les centres de données et autres entreprises déjà alimentés peuvent continuer selon leurs ententes actuelles, mais tout agrandissement devra être approuvé",
+    "Les coûts directs liés à l'alimentation d'un centre de données ou d'une autre entreprise seront à la charge de celui-ci, selon les règlements",
+    "Le gouvernement pourra désigner par règlement les personnes responsables d'approuver ces contrats et en fixer les conditions"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|fac2f4927c971ae9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T08:22:18.898Z",
+   "relu": "2026-12-03 (Hugo, contre le texte officiel)"
+  },
+  "61-3-15-en": {
+   "numero": "61-3-15",
+   "langue": "en",
+   "puces": [
+    "Electric utilities need prior written approval before negotiating or signing a contract to supply power to data centres or other businesses defined by regulation",
+    "Approval can only be given if the utility is expected to gain a minimum monetary benefit set by regulation",
+    "Contracts must not increase costs for the utility's existing consumers",
+    "Approved contracts and their costs are deemed prudent, and these customers are not placed in any rate class",
+    "Data centres and other businesses must bear the direct costs prescribed by regulation for their electricity supply",
+    "Data centres and businesses already receiving power can continue under their existing arrangements, but any expansion needs the new approval",
+    "The government will designate by regulation who approves these contracts and set the conditions"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|5153bfce1b543835",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T08:22:21.731Z",
+   "relu": "2026-12-03 (Hugo, contre le texte officiel)"
   }
  }
 }
