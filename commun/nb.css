@@ -893,3 +893,7 @@ html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}
 /* Martin (3 déc. 2026) : la source surlignée en jaune, texte bleu foncé. */
 #band-actu .nb-motion-corps p.nb-motion-source{display:inline-block; background:var(--nb-jaune); color:var(--nb-bleu); padding:2px 6px; font-size:13px;}
 #band-actu .nb-motion-source a{color:var(--nb-bleu);}
+
+/* N.-B. (Martin, 3 déc. 2026) : le lien vers le drapeau, au-dessus du surtitre de l affiche. */
+#view-apercu .hero-session .nb-drapeau-lien{display:block; margin-bottom:10px; color:#fff; text-decoration:underline; text-underline-offset:3px; text-transform:none; letter-spacing:.02em; font-size:13px;}
+#view-apercu .hero-session .nb-drapeau-lien:hover{color:var(--nb-jaune);}
