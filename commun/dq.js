@@ -3655,7 +3655,7 @@ function renderNews(){
     <div class="news-item">
       <div class="news-date">${j.label}</div>
       <div class="news-body">${j.items.map(n => n.motion
-        ? `<details class="nb-motion"><summary>${isEn ? (n.textEn||n.text) : n.text}</summary><div class="nb-motion-corps">${detailMotion(n.motion, isEn)}</div></details>`
+        ? `<details class="nb-motion" name="nb-motions"${n === newsItems[0] ? " open" : ""} ontoggle="motionSeule(this)"><summary>${isEn ? (n.textEn||n.text) : n.text}</summary><div class="nb-motion-corps">${detailMotion(n.motion, isEn)}</div></details>`
         : `<p>${isEn ? (n.textEn||n.text) : n.text}</p>`).join('')}</div>
     </div>
   `).join('') + (hasMore ? `<button class="bill-more" style="margin-top:14px; border:none; cursor:pointer;" onclick="loadMoreNews()">${moreBtn}</button>` : `<div class="no-results">${noMore}</div>`);
@@ -3670,6 +3670,12 @@ function detailMotion(m, isEn){
   const quand = d ? new Date(2000 + Number(d[1]), Number(d[2]) - 1, Number(d[3])).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
   const lien = isEn ? `Order and Notice Paper${quand ? ` of ${quand}` : ''} (PDF)` : `Feuilleton et Avis${quand ? ` du ${quand}` : ''} (PDF)`;
   return `<p class="nb-motion-source">${isEn ? 'Source:' : 'Source :'} <a href="${url}" target="_blank" rel="noopener">${lien}</a></p>`;
+}
+
+// Une seule motion ouverte à la fois, comme les projets de loi (name= le fait déjà dans les navigateurs récents).
+function motionSeule(el){
+  if(!el.open) return;
+  document.querySelectorAll('#newsList details.nb-motion[open]').forEach((d) => { if(d !== el) d.open = false; });
 }
 
 function loadMoreNews(){
