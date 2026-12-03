@@ -388,7 +388,8 @@ nav.tabs a, .nav-villes{padding:6px 5px;}
   #view-apercu > .stat-band{grid-column:2; margin-inline:0; padding-inline:44px;}
 }
 #view-apercu .hero-poster{
-  display:grid; grid-template-columns:1fr 1fr; grid-template-rows:auto 1fr; padding:0; min-height:460px;
+  display:grid; grid-template-columns:1fr 1fr; grid-template-rows:auto 1fr; padding:0; min-height:620px;
+  /* Martin (3 déc. 2026) : même hauteur en français et en anglais. Le titre anglais prend une ligne de plus ; 620 px le couvre et le français s allonge pour l égaler. */
 }
 /* Le surtitre (législature · session), en haut du bloc bleu. */
 #view-apercu .hero-session{
