@@ -278,16 +278,15 @@ function goToFederal(evt){
 
     <!-- Les projets signalés (le palmarès « challengés » de DQ, renderChallenged), avec ce qu'il faut
          savoir au N.-B. : pas de pétition en ligne, et les chemins qui ont une valeur officielle. -->
-    <div class="nb-signales" id="band-challenged">
+    <div class="nb-signales" id="band-challenged" hidden>
     <div class="section-head" id="sec-challenged">
       <div>
-        <h2 id="challengedTitle">Projets signalés par les citoyen·ne·s</h2>
+        <h2 id="challengedTitle">Les projets les plus consultés</h2>
         <div class="sub" id="challengedSub"></div>
       </div>
       <a class="ch-more" id="chMoreBtn" role="button" tabindex="0" onclick="showMoreChallenged()" data-i18n="ch.more" style="display:none;">Voir plus →</a>
     </div>
-    <p class="nb-avis-petition" id="avisPetition"><span data-i18n="signales.avis"><b>Pas de pétition en ligne au Nouveau-Brunswick.</b> L'Assemblée n'accepte que les pétitions sur papier, déposées par un·e député·e. Signaler un projet ici n'a aucune valeur officielle : c'est un compteur citoyen qui montre ce qui préoccupe, et vous indique comment agir. L’<a href="https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html" target="_blank" rel="noopener">Assemblée nationale du Québec</a> accepte les pétitions en ligne depuis 2009, la <a href="https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-f.html" target="_blank" rel="noopener">Chambre des communes</a> depuis 2015.</span></p>
-    <p class="nb-avis-petition nb-avis-vues" id="avisVues" hidden><span data-i18n="signales.vues">Les pages de projets de loi les plus visitées des 30 derniers jours. Les visites sont comptées sans témoin et rien n'est gardé sur vous. Ce n'est pas une mesure officielle.</span></p>
+    <p class="nb-avis-petition nb-avis-vues" id="avisVues"><span data-i18n="signales.vues">Les pages de projets de loi les plus visitées des 30 derniers jours. Les visites sont comptées sans témoin et rien n'est gardé sur vous. Ce n'est pas une mesure officielle.</span></p>
     <div id="challengedList"></div>
     <p class="nb-agir"><span data-i18n="signales.agir">Pour agir officiellement :</span> <a href="/ministres" data-i18n="signales.depute">écrire à votre député·e</a></p>
     </div>
@@ -526,16 +525,6 @@ function goToFederal(evt){
     <div id="billsList"></div>
     <!--PRERENDU:billsList-->
 
-    <!-- Explainer « challenger » : adapté au VRAI mécanisme du site (compte
-         requis, 1 demande par personne, paliers 500/1000) — la maquette disait
-         « pas de compte requis », ce qui ne correspond pas à la réalité.
-         N.-B. (Martin, 7 nov. 2026) : gardée, avec le bouton des cartes. -->
-    <div class="band band-yellow bleed" id="band-challenge-explainer">
-      <h2 data-i18n="chexp.h">✋ C'est quoi, « challenger » ?</h2>
-      <p data-i18n="chexp.p1">Un clic sur « Demander une explication » = une demande citoyenne pour que le parrain du projet l'explique en langage clair, et pour qu'on le garde à l'œil ensemble.</p>
-      <p data-i18n="chexp.p2"><b>Un compte (courriel) est requis</b> — une demande par personne, aucune demande anonyme.</p>
-      <p data-i18n="chexp.p3">Au Nouveau-Brunswick, ces demandes ne mènent à rien d'officiel : l'Assemblée n'a pas de pétition en ligne, contrairement au Québec ou à la Chambre des communes. Pour l'instant, c'est une façon simple de voir quelles lois posent problème aux gens. Un jour, un·e élu·e y verra peut-être un outil.</p>
-    </div>
 
     <!-- Reste des projets (3e et suivants) — la bande jaune ci-dessus
          s'intercale ainsi entre le 2e et le 3e projet. -->

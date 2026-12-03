@@ -4151,7 +4151,7 @@ const ASSEMBLY = {
   // N.-B. (7 nov. 2026) : l'Assemblée législative siège ; aucune élection en cours. Les champs
   // d'élection de DossierQuébec restent, vides, pour que les fonctions qui les lisent ne changent pas.
   dissolved: false,
-  challenge: true,     // Martin, 7 nov. 2026 : le bouton « Demander une explication » et la bande jaune restent sur les projets
+  challenge: false,    // Martin, 3 déc. 2026 : challenge retiré (sans pétition en ligne au N.-B., il ne menait à rien). Bouton, badge et bande jaune disparaissent ; les 3 demandes restent dans nb_bill_flags
   filtreChallenge: false,   // … mais pas de filtre « 🔥 Challengés » (l'accueil garde ses « projets signalés », maquette)
   abonnement: false,   // Martin, 7 nov. 2026 (soir) : abonnement éteint au N.-B. pour l'instant
   cafe: false,         // … et les pastilles « ☕ Appuyez-nous » aussi
@@ -4858,7 +4858,7 @@ function renderBills(keyword){
     // ça veut dire. Pendant la dissolution, la deuxième ligne change — on ne promet pas une
     // pétition qu'aucune Assemblée ne peut recevoir avant la rentrée.
     if(banner){
-      banner.style.display = '';
+      banner.style.display = ASSEMBLY.challenge ? '' : 'none';   // N.-B. : plus de challenge, plus d'explication
       const p2 = banner.querySelector('[data-i18n^="chexp.p2"]');
       if(p2) p2.setAttribute('data-i18n', ASSEMBLY.dissolved ? 'chexp.p2.dissous' : 'chexp.p2');
     }
@@ -5194,7 +5194,11 @@ async function renderChallenged(){
   // N.-B. : les plus consultés d'abord, les projets signalés en attendant assez de visites.
   const consultes = (await chargerPlusConsultes())
     .map(c => projetChallenge(c.bill_id)).filter(Boolean);
-  const modeVues = consultes.length >= PLUS_CONSULTES_MIN;
+  // Sans challenge, rien à montrer en attendant : un seul projet consulté suffit, sinon la bande se cache.
+  const modeVues = consultes.length >= (ASSEMBLY.challenge ? PLUS_CONSULTES_MIN : 1);
+  const bande = document.getElementById('band-challenged');
+  if(bande && !ASSEMBLY.challenge) bande.hidden = !modeVues;
+  if(!ASSEMBLY.challenge && !modeVues) return;
   const avisPetition = document.getElementById('avisPetition');
   const avisVues = document.getElementById('avisVues');
   if(avisPetition) avisPetition.hidden = modeVues;
