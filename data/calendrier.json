@@ -1,34 +1,21 @@
 {
-  "luLe": "2026-12-03T14:10:21.068Z",
-  "lueLeJour": "2026-12-03",
+  "luLe": "2026-12-04T20:09:05.298Z",
+  "lueLeJour": "2026-12-04",
   "source": "https://www.legnb.ca/en/calendar",
   "prochaineSeance": {
-    "date": "2026-12-03",
-    "heure": "1:00 PM",
-    "titre": "Legislature 61-3 Daily Sitting 19",
+    "date": "2026-12-04",
+    "heure": "9:00 AM",
+    "titre": "Legislature 61-3 Daily Sitting 20",
     "lieu": "Legislative Assembly Chamber",
     "genre": "House Daily Sitting",
     "seance": {
       "legislature": 61,
       "session": 3,
-      "seance": 19
+      "seance": 20
     },
-    "source": "https://www.legnb.ca/en/calendar/events/691"
+    "source": "https://www.legnb.ca/en/calendar/events/692"
   },
   "evenements": [
-    {
-      "date": "2026-12-03",
-      "heure": "1:00 PM",
-      "titre": "Legislature 61-3 Daily Sitting 19",
-      "lieu": "Legislative Assembly Chamber",
-      "genre": "House Daily Sitting",
-      "seance": {
-        "legislature": 61,
-        "session": 3,
-        "seance": 19
-      },
-      "source": "https://www.legnb.ca/en/calendar/events/691"
-    },
     {
       "date": "2026-12-04",
       "heure": "9:00 AM",
@@ -63,6 +50,19 @@
         "seance": 21
       },
       "source": "https://www.legnb.ca/en/calendar/events/693"
+    },
+    {
+      "date": "2026-12-09",
+      "heure": "10:00 AM",
+      "titre": "Legislature 61-3 Daily Sitting 22",
+      "lieu": "Legislative Assembly Chamber",
+      "genre": "House Daily Sitting",
+      "seance": {
+        "legislature": 61,
+        "session": 3,
+        "seance": 22
+      },
+      "source": "https://www.legnb.ca/en/calendar/events/694"
     }
   ]
 }
