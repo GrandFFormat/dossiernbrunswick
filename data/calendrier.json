@@ -1,6 +1,6 @@
 {
-  "luLe": "2026-12-06T19:43:10.248Z",
-  "lueLeJour": "2026-12-06",
+  "luLe": "2026-12-08T01:01:19.058Z",
+  "lueLeJour": "2026-12-08",
   "source": "https://www.legnb.ca/en/calendar",
   "prochaineSeance": {
     "date": "2026-12-08",
@@ -16,6 +16,15 @@
     "source": "https://www.legnb.ca/en/calendar/events/693"
   },
   "evenements": [
+    {
+      "date": "2026-12-08",
+      "heure": null,
+      "titre": "Standing Committee on Economic Policy",
+      "lieu": "Legislative Assembly Chamber",
+      "genre": "Committee Meeting",
+      "seance": null,
+      "source": "https://www.legnb.ca/en/calendar/events/719"
+    },
     {
       "date": "2026-12-08",
       "heure": "10:00 AM",
@@ -50,15 +59,6 @@
         "seance": 22
       },
       "source": "https://www.legnb.ca/en/calendar/events/694"
-    },
-    {
-      "date": "2026-12-10",
-      "heure": "9:00 AM",
-      "titre": "Standing Committee on Public Accounts",
-      "lieu": "Legislative Council Chamber",
-      "genre": "Committee Meeting",
-      "seance": null,
-      "source": "https://www.legnb.ca/en/calendar/events/716"
     }
   ]
 }
