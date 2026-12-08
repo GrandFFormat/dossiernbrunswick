@@ -6,7 +6,35 @@
     <atom:link href="https://dossiernbrunswick.ca/api/feed-data.xml" rel="self" type="application/rss+xml"/>
     <description>Les motions de l'Assemblée législative du Nouveau-Brunswick : inscrites au Feuilleton, adoptées, rejetées ou retirées. Site citoyen indépendant, données publiques officielles.</description>
     <language>fr-CA</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:05:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:55:20 GMT</lastBuildDate>
+    <item>
+      <title>Motion 25 (gouvernement), à débattre</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261209e.pdf</link>
+      <guid isPermaLink="false">motion-25-aDebattre-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Motion 25 (gouvernement), à débattre</description>
+    </item>
+    <item>
+      <title>Motion 24 (gouvernement), adoptée</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261209e.pdf</link>
+      <guid isPermaLink="false">motion-24-adoptee-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Motion 24 (gouvernement), adoptée</description>
+    </item>
+    <item>
+      <title>Motion 23 (gouvernement), adoptée</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261209e.pdf</link>
+      <guid isPermaLink="false">motion-23-adoptee-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Motion 23 (gouvernement), adoptée</description>
+    </item>
+    <item>
+      <title>Motion 22 (gouvernement), adoptée</title>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261209e.pdf</link>
+      <guid isPermaLink="false">motion-22-adoptee-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Motion 22 (gouvernement), adoptée</description>
+    </item>
     <item>
       <title>Motion 21 (opposition), à débattre : établir un programme correctif financé par les fonds publics pour aider les propriétaires à composer avec les coûts liés à la prise de mesures correctives contre le radon. Motions portant dépôt de documents</title>
       <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261208f.pdf</link>
@@ -65,7 +93,7 @@
     </item>
     <item>
       <title>Motion 13 (gouvernement), adoptée</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261204f.pdf</link>
+      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261203f.pdf</link>
       <guid isPermaLink="false">motion-13-adoptee-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
       <description>Motion 13 (gouvernement), adoptée</description>
