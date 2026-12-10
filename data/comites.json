@@ -1,6 +1,6 @@
 {
  "source": "https://www.legnb.ca/en/committees",
- "luLe": "2026-12-08T22:54:18.580Z",
+ "luLe": "2026-12-10T02:05:15.708Z",
  "comites": {
   "3": {
    "nomFr": "Comité permanent de la politique économique",
@@ -184,6 +184,17 @@
    "projets": [],
    "resultat": null,
    "lu": "2026-12-08"
+  },
+  "/content/committees/economic_policy/reports/61-3/20261209EconomicPolicy7.pdf": {
+   "comite": "3",
+   "legislature": 61,
+   "session": 3,
+   "reunion": "2026-12-08",
+   "projets": [
+    17
+   ],
+   "resultat": "amende",
+   "lu": "2026-12-10"
   }
  }
 }

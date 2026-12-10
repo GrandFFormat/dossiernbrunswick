@@ -1,7 +1,7 @@
 {
   "source": "https://www.legnb.ca/en/legislation/bills",
   "legislature": 61,
-  "scrapedAt": "2026-12-08T22:50:17.016Z",
+  "scrapedAt": "2026-12-10T02:01:14.247Z",
   "avis": "La version imprimée reste la version officielle (avis de l'Assemblée législative du Nouveau-Brunswick).",
   "count": 108,
   "bills": [
@@ -138,16 +138,17 @@
       "titleEn": "An Act to Amend the Political Process Financing Act",
       "titleFrOfficiel": true,
       "status": "encours",
-      "step": 2,
-      "note": "Adopté en deuxième lecture le 2026-12-04",
-      "noteEn": "Passed second reading on 2026-12-04",
+      "step": 3,
+      "note": "Étude en comité terminée le 2026-12-08",
+      "noteEn": "Committee stage completed on 2026-12-08",
       "presentedOn": "2026-12-03",
-      "lastActivity": "2026-12-04",
+      "lastActivity": "2026-12-08",
       "dates": {
         "premiere": "2026-12-03",
-        "deuxieme": "2026-12-04"
+        "deuxieme": "2026-12-04",
+        "comite": "2026-12-08"
       },
-      "amende": false,
+      "amende": true,
       "url": "https://www.legnb.ca/fr/législation/projets-de-loi/61/3/18/loi-modifiant-la-loi-sur-le-financement-de-la",
       "urlEn": "https://www.legnb.ca/en/legislation/bills/61/3/18/an-act-to-amend-the-political-process-financi",
       "sponsor": "McKee, K.C., Robert",
@@ -157,7 +158,7 @@
       "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-18.pdf",
       "summary": null,
       "summaryEn": null,
-      "_signature": "{\"dates\":{\"premiere\":\"2026-12-03\",\"deuxieme\":\"2026-12-04\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\"}}",
+      "_signature": "{\"dates\":{\"premiere\":\"2026-12-03\",\"deuxieme\":\"2026-12-04\",\"comite\":\"2026-12-08\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\",\"comite\":\"Passed\"}}",
       "_fiche": {
         "type": "Government Bill",
         "typeFr": "Projet de loi d’initiative ministérielle",
@@ -179,14 +180,15 @@
       "titleEn": "An Act Respecting the Judicature Act and the Probate Court Act",
       "titleFrOfficiel": true,
       "status": "encours",
-      "step": 2,
-      "note": "Adopté en deuxième lecture le 2026-12-04",
-      "noteEn": "Passed second reading on 2026-12-04",
+      "step": 3,
+      "note": "Étude en comité terminée le 2026-12-08",
+      "noteEn": "Committee stage completed on 2026-12-08",
       "presentedOn": "2026-12-02",
-      "lastActivity": "2026-12-04",
+      "lastActivity": "2026-12-08",
       "dates": {
         "premiere": "2026-12-02",
-        "deuxieme": "2026-12-04"
+        "deuxieme": "2026-12-04",
+        "comite": "2026-12-08"
       },
       "amende": false,
       "url": "https://www.legnb.ca/fr/législation/projets-de-loi/61/3/17/loi-concernant-la-loi-sur-lorganisation-judic",
@@ -198,7 +200,7 @@
       "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-17.pdf",
       "summary": null,
       "summaryEn": null,
-      "_signature": "{\"dates\":{\"premiere\":\"2026-12-02\",\"deuxieme\":\"2026-12-04\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\"}}",
+      "_signature": "{\"dates\":{\"premiere\":\"2026-12-02\",\"deuxieme\":\"2026-12-04\",\"comite\":\"2026-12-08\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\",\"comite\":\"Passed\"}}",
       "_fiche": {
         "type": "Government Bill",
         "typeFr": "Projet de loi d’initiative ministérielle",
