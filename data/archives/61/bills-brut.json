@@ -1,10 +1,51 @@
 {
   "source": "https://www.legnb.ca/en/legislation/bills",
   "legislature": 61,
-  "scrapedAt": "2026-12-10T02:01:14.247Z",
+  "scrapedAt": "2026-12-11T05:03:26.385Z",
   "avis": "La version imprimée reste la version officielle (avis de l'Assemblée législative du Nouveau-Brunswick).",
   "count": 108,
   "bills": [
+    {
+      "id": 6103020,
+      "num": 20,
+      "legislature": 61,
+      "introSession": 3,
+      "type": "Projet de loi d’intérêt public et d’initiative parlementaire",
+      "typeEn": "Private Member Public Bill",
+      "title": "Loi modifiant la Loi de la taxe sur l’essence et les carburants",
+      "titleEn": "An Act to Amend the Gasoline and Motive Fuel Tax Act",
+      "titleFrOfficiel": true,
+      "status": "laisse_de_cote",
+      "step": 2,
+      "note": "Rejeté le 2026-12-10",
+      "noteEn": "Defeated on 2026-12-10",
+      "presentedOn": "2026-12-08",
+      "lastActivity": "2026-12-10",
+      "dates": {
+        "premiere": "2026-12-08",
+        "deuxieme": "2026-12-10"
+      },
+      "amende": false,
+      "url": "https://www.legnb.ca/fr/législation/projets-de-loi/61/3/20/loi-modifiant-la-loi-de-la-taxe-sur-lessence",
+      "urlEn": "https://www.legnb.ca/en/legislation/bills/61/3/20/an-act-to-amend-the-gasoline-and-motive-fuel",
+      "sponsor": "Monahan, Don",
+      "sponsorId": 198,
+      "texteHtmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20-f.htm",
+      "texteHtmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20-e.htm",
+      "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20.pdf",
+      "summary": null,
+      "summaryEn": null,
+      "_signature": "{\"dates\":{\"premiere\":\"2026-12-08\",\"deuxieme\":\"2026-12-10\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Defeated\"}}",
+      "_fiche": {
+        "type": "Private Member Public Bill",
+        "typeFr": "Projet de loi d’intérêt public et d’initiative parlementaire",
+        "parrain": "Don MONAHAN",
+        "parrainId": null,
+        "htmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20-e.htm",
+        "htmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20-f.htm",
+        "pdf": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20.pdf"
+      }
+    },
     {
       "id": 6103021,
       "num": 21,
@@ -43,46 +84,6 @@
         "htmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-21-e.htm",
         "htmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-21-f.htm",
         "pdf": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-21.pdf"
-      }
-    },
-    {
-      "id": 6103020,
-      "num": 20,
-      "legislature": 61,
-      "introSession": 3,
-      "type": "Projet de loi d’intérêt public et d’initiative parlementaire",
-      "typeEn": "Private Member Public Bill",
-      "title": "Loi modifiant la Loi de la taxe sur l’essence et les carburants",
-      "titleEn": "An Act to Amend the Gasoline and Motive Fuel Tax Act",
-      "titleFrOfficiel": true,
-      "status": "encours",
-      "step": 1,
-      "note": "Déposé le 2026-12-08",
-      "noteEn": "Introduced on 2026-12-08",
-      "presentedOn": "2026-12-08",
-      "lastActivity": "2026-12-08",
-      "dates": {
-        "premiere": "2026-12-08"
-      },
-      "amende": false,
-      "url": "https://www.legnb.ca/fr/législation/projets-de-loi/61/3/20/loi-modifiant-la-loi-de-la-taxe-sur-lessence",
-      "urlEn": "https://www.legnb.ca/en/legislation/bills/61/3/20/an-act-to-amend-the-gasoline-and-motive-fuel",
-      "sponsor": "Monahan, Don",
-      "sponsorId": 198,
-      "texteHtmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20-f.htm",
-      "texteHtmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20-e.htm",
-      "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20.pdf",
-      "summary": null,
-      "summaryEn": null,
-      "_signature": "{\"dates\":{\"premiere\":\"2026-12-08\"},\"issues\":{\"premiere\":\"Introduced\"}}",
-      "_fiche": {
-        "type": "Private Member Public Bill",
-        "typeFr": "Projet de loi d’intérêt public et d’initiative parlementaire",
-        "parrain": "Don MONAHAN",
-        "parrainId": null,
-        "htmlEn": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20-e.htm",
-        "htmlFr": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20-f.htm",
-        "pdf": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-20.pdf"
       }
     },
     {

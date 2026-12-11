@@ -1,56 +1,21 @@
 {
-  "luLe": "2026-12-10T02:01:55.291Z",
-  "lueLeJour": "2026-12-10",
+  "luLe": "2026-12-11T05:04:47.218Z",
+  "lueLeJour": "2026-12-11",
   "source": "https://www.legnb.ca/en/calendar",
   "prochaineSeance": {
-    "date": "2026-12-09",
-    "heure": "10:00 AM",
-    "titre": "Legislature 61-3 Daily Sitting 22",
+    "date": "2026-12-11",
+    "heure": "9:00 AM",
+    "titre": "Legislature 61-3 Daily Sitting 24",
     "lieu": "Legislative Assembly Chamber",
     "genre": "House Daily Sitting",
     "seance": {
       "legislature": 61,
       "session": 3,
-      "seance": 22
+      "seance": 24
     },
-    "source": "https://www.legnb.ca/en/calendar/events/694"
+    "source": "https://www.legnb.ca/en/calendar/events/696"
   },
   "evenements": [
-    {
-      "date": "2026-12-09",
-      "heure": "10:00 AM",
-      "titre": "Legislature 61-3 Daily Sitting 22",
-      "lieu": "Legislative Assembly Chamber",
-      "genre": "House Daily Sitting",
-      "seance": {
-        "legislature": 61,
-        "session": 3,
-        "seance": 22
-      },
-      "source": "https://www.legnb.ca/en/calendar/events/694"
-    },
-    {
-      "date": "2026-12-10",
-      "heure": "9:00 AM",
-      "titre": "Standing Committee on Public Accounts",
-      "lieu": "Legislative Council Chamber",
-      "genre": "Committee Meeting",
-      "seance": null,
-      "source": "https://www.legnb.ca/en/calendar/events/716"
-    },
-    {
-      "date": "2026-12-10",
-      "heure": "1:00 PM",
-      "titre": "Legislature 61-3 Daily Sitting 23",
-      "lieu": "Legislative Assembly Chamber",
-      "genre": "House Daily Sitting",
-      "seance": {
-        "legislature": 61,
-        "session": 3,
-        "seance": 23
-      },
-      "source": "https://www.legnb.ca/en/calendar/events/695"
-    },
     {
       "date": "2026-12-11",
       "heure": "9:00 AM",
