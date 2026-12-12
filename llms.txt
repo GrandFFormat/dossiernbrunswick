@@ -24,7 +24,7 @@
 
 Chaque projet de loi a sa propre adresse : `/projets-de-loi/NUMÉRO-LÉGISLATURE-SESSION`. Le numéro seul ne suffit pas : il recommence à 1 à chaque session.
 
-- [Exemple : projet de loi n° 20](https://dossiernbrunswick.ca/projets-de-loi/20-61-3): Loi modifiant la Loi de la taxe sur l’essence et les carburants
+- [Exemple : projet de loi n° 19](https://dossiernbrunswick.ca/projets-de-loi/19-61-3): Loi supplémentaire de 2026-2027 (1) portant affectation de crédits
 - [Plan du site](https://dossiernbrunswick.ca/sitemap.xml): la liste de toutes les pages, dont celle de chaque projet de loi.
 
 ## Optional
