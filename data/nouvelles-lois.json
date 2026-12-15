@@ -7,7 +7,7 @@
    "chapitre": "",
    "fr": {
     "titre": "Une nouvelle loi pour l’Association des agents immobiliers du Nouveau-Brunswick",
-    "texte": "La loi maintient l’Association des agents immobiliers du Nouveau-Brunswick, qui réglemente l’exercice des opérations immobilières à titre de profession pour protéger l’intérêt public. Elle remplace sa loi constitutive de 1994."
+    "texte": "La loi proroge l’Association des agents immobiliers du Nouveau-Brunswick, qui réglemente l’exercice des opérations immobilières à titre de profession pour protéger l’intérêt public. Elle remplace sa loi constitutive de 1994."
    },
    "en": {
     "titre": "A new Act for the New Brunswick Real Estate Association",
@@ -28,11 +28,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Les infractions aux règlements des Premières Nations pourront être poursuivies devant les tribunaux provinciaux",
-    "texte": "La Loi sur la procédure applicable aux infractions provinciales s’appliquera à la poursuite des infractions prévues par un texte législatif d’une Première Nation, si ce texte le prévoit. Un constable spécial nommé par une Première Nation pour faire appliquer ses textes législatifs sera agent de la paix quand il agit à ce titre. Le juge qui inflige une amende pour une telle infraction ne pourra pas y ajouter le montant supplémentaire prévu par la Loi sur les services aux victimes."
+    "texte": "La Loi sur la procédure applicable aux infractions provinciales s’appliquera à la poursuite des infractions prévues par un texte législatif d’une Première Nation, si ce texte le prévoit. Un constable spécial nommé en vertu de la Loi sur la police que la Première Nation a nommé agent chargé d’appliquer ses textes législatifs sera agent de la paix quand il agit à ce titre. Le juge qui inflige une amende pour une telle infraction ne pourra pas y ajouter le montant supplémentaire prévu par la Loi sur les services aux victimes."
    },
    "en": {
-    "titre": "Offences under First Nations laws can be prosecuted in provincial courts",
-    "texte": "The Provincial Offences Procedure Act will apply to the prosecution of offences under a First Nation law, if that law says so. A special constable appointed by a First Nation to enforce its laws will be a peace officer when acting in that role. A judge who fines someone for such an offence cannot add the surcharge under the Victim Services Act."
+    "titre": "Offences under First Nations laws will be able to be prosecuted in provincial courts",
+    "texte": "The Provincial Offences Procedure Act will apply to the prosecution of offences under a First Nation law, if that law says so. A special constable appointed by a First Nation to enforce its laws will be a peace officer when acting in that role. A judge who fines someone for such an offence cannot add the surcharge under the Victims Services Act."
    },
    "etapes": [
     {
@@ -52,11 +52,11 @@
    },
    "fr": {
     "titre": "Le taux provincial d’impôt foncier sera rajusté à la baisse quand les évaluations grimpent",
-    "texte": "Dès 2027, chaque taux provincial d’impôt foncier sera réduit par une formule quand l’assiette foncière augmente plus vite que l’indice des prix à la consommation et la valeur des nouvelles constructions. En 2027, les propriétaires dont le revenu imposable ne dépasse pas 35 000 $ auront droit à une allocation d’au plus 400 $, 300 $, 200 $ ou 100 $ selon leur revenu, indexée par la suite. Les gouvernements locaux devront expliquer toute hausse qui dépasse le stabilisateur de taux fixé par le ministre. Le délai d’appel d’une évaluation passera à 30 jours et l’avis d’évaluation peut être envoyé par voie électronique."
+    "texte": "Dès 2027, chaque taux provincial d’impôt foncier sera réduit par une formule quand l’assiette foncière augmente plus vite que l’indice des prix à la consommation et la valeur des nouvelles constructions. Quand cette partie sera proclamée, les propriétaires dont le revenu imposable total ne dépasse pas 35 000 $ auront droit en 2027 à une allocation d’au plus 400 $, 300 $, 200 $ ou 100 $ selon leur revenu, indexée par la suite. Les gouvernements locaux devront expliquer toute hausse qui dépasse le stabilisateur de taux fixé par le ministre. Le délai d’appel d’une évaluation passera à 30 jours et l’avis d’évaluation peut être envoyé par voie électronique."
    },
    "en": {
     "titre": "The provincial property tax rate will be adjusted down when assessments climb",
-    "texte": "From 2027, each provincial property tax rate will be reduced by a formula when the tax base grows faster than the Consumer Price Index and the value of new construction. In 2027, owners with a total taxable income of $35,000 or less will get an allowance of up to $400, $300, $200 or $100 depending on income, indexed after that. Local governments will have to explain any increase above the rate stabilizer set by the Minister. The deadline to appeal an assessment will become 30 days and assessment notices can be sent electronically."
+    "texte": "From 2027, each provincial property tax rate will be reduced by a formula when the tax base grows faster than the Consumer Price Index and the value of new construction. Once this part is proclaimed, owners with a total taxable income of $35,000 or less will get an allowance in 2027 of up to $400, $300, $200 or $100 depending on income, indexed after that. Local governments will have to explain any increase above the rate stabilizer set by the Minister. The deadline to appeal an assessment will become 30 days and assessment notices can be sent electronically."
    },
    "etapes": [
     {
@@ -66,8 +66,8 @@
     },
     {
      "date": null,
-     "fr": "Article 3 (stabilisateurs de taux des gouvernements locaux) : à une date fixée par proclamation (la version codifiée de la Loi sur la gouvernance locale à jour au 15 septembre 2026 l’intègre déjà)",
-     "en": "Section 3 (local government rate stabilizers): on a day to be fixed by proclamation (the Local Governance Act consolidation current to September 15, 2026 already includes it)"
+     "fr": "Article 3 (stabilisateurs de taux des gouvernements locaux) : à une date fixée par proclamation",
+     "en": "Section 3 (local government rate stabilizers): on a day to be fixed by proclamation"
     },
     {
      "date": null,
@@ -103,12 +103,12 @@
    "sanction": "2026-06-12",
    "chapitre": "",
    "fr": {
-    "titre": "La Commission de l’énergie pourra trancher les plaintes des clients d’Énergie NB",
-    "texte": "La Commission de l’énergie et des services publics aura une surveillance générale sur la relation entre la Société d’énergie du Nouveau-Brunswick et ses consommateurs et pourra trancher leurs plaintes et questions. Elle pourra ordonner à la Société de modifier ses politiques relatives aux consommateurs ou d’en adopter et ordonner le paiement d’une somme. Après le 1er avril 2027, la Société ne pourra plus adopter ni modifier une telle politique sans l’approbation de la Commission. Le défenseur des consommateurs remplacera l’intervenant public dans les lois sur l’énergie et sera réputé partie à toute instance devant la Commission."
+    "titre": "La Commission de l’énergie pourra trancher les plaintes des clients de la Société d’énergie du Nouveau-Brunswick",
+    "texte": "La Commission de l’énergie et des services publics aura une surveillance générale sur la relation entre la Société d’énergie du Nouveau-Brunswick et ses consommateurs et pourra trancher leurs plaintes et questions. Elle pourra ordonner à la Société de modifier ses politiques relatives aux consommateurs ou d’en adopter et ordonner le paiement d’une somme. Après le 1er avril 2027, ou une date plus tardive fixée par règlement, la Société ne pourra plus adopter ni modifier une telle politique sans l’approbation de la Commission. Le défenseur des consommateurs remplacera l’intervenant public dans les lois sur l’énergie et sera réputé partie à toute instance devant la Commission pour les questions qui relèvent de sa charge."
    },
    "en": {
-    "titre": "The Energy Board will be able to rule on NB Power customer complaints",
-    "texte": "The Energy and Utilities Board will have general supervision over the relationship between NB Power and its consumers and will be able to decide their complaints and questions. It will be able to order NB Power to change or adopt consumer-related policies and order the payment of an amount. After April 1, 2027, NB Power will not be able to adopt or change such a policy without the Board’s approval. The Consumer Advocate will replace the Public Intervener in the energy laws and will be deemed a party to every proceeding before the Board."
+    "titre": "The Energy Board will be able to rule on complaints from New Brunswick Power Corporation customers",
+    "texte": "The Energy and Utilities Board will have general supervision over the relationship between the New Brunswick Power Corporation and its consumers and will be able to decide their complaints and questions. It will be able to order the Corporation to change or adopt consumer-related policies and order the payment of an amount. After April 1, 2027, or a later date set by regulation, the Corporation will not be able to adopt or change such a policy without the Board’s approval. The Consumer Advocate will replace the Public Intervener in the energy laws and will be deemed a party to every proceeding before the Board on matters within the Advocate’s jurisdiction."
    },
    "etapes": [
     {
@@ -157,11 +157,11 @@
    },
    "fr": {
     "titre": "Une nouvelle Loi sur les ressources minérales remplacera la Loi sur les mines",
-    "texte": "La Loi sur les ressources minérales remplacera la Loi sur les mines de 1985. Toutes les terres de la province restent ouvertes à la prospection et à l’enregistrement de claims, sauf celles que le ministre retire ou que fixe un règlement. Le prospecteur titulaire d’une licence enregistre ses claims dans un registre, moyennant un droit fixé par règlement. Le titulaire d’un bail minier devra mener un programme de remise en état et de réhabilitation de l’environnement approuvé par le ministre."
+    "texte": "La Loi sur les ressources minérales remplacera la Loi sur les mines de 1985. Toutes les terres de la province resteront ouvertes à la prospection et à l’enregistrement de claims, sauf celles que le ministre retire ou que fixe un règlement. Le titulaire d’un permis de prospection enregistrera ses claims dans un registre, moyennant un droit fixé par règlement. Le titulaire d’un bail minier devra mener un programme de remise en état et de réhabilitation de l’environnement approuvé par le ministre."
    },
    "en": {
     "titre": "A new Mineral Resources Act will replace the Mining Act",
-    "texte": "The Mineral Resources Act will replace the 1985 Mining Act. All land in the province stays open for prospecting and registering mineral claims, except land the Minister withdraws or land set by regulation. A licensed prospector registers claims in a registry for a fee set by regulation. A mining lease holder will have to carry out an environmental reclamation and rehabilitation program approved by the Minister."
+    "texte": "The Mineral Resources Act will replace the 1985 Mining Act. All land in the province will stay open for prospecting and registering mineral claims, except land the Minister withdraws or land set by regulation. A licensed prospector will register claims in a registry for a fee set by regulation. A mining lease holder will have to carry out an environmental reclamation and rehabilitation program approved by the Minister."
    },
    "etapes": [
     {
@@ -177,11 +177,11 @@
    "sanction": "2026-06-12",
    "chapitre": "",
    "fr": {
-    "titre": "Les lobbyistes devront déclarer chaque mois les élus et fonctionnaires qu’ils rencontrent",
+    "titre": "Les lobbyistes devront déclarer chaque mois les élus et fonctionnaires avec qui ils communiquent",
     "texte": "Un lobbyiste devra être inscrit au registre avant de faire du lobbyisme auprès d’un titulaire de charge publique et déclarer au commissaire, au plus tard 15 jours après la fin de chaque mois, le nom de la personne jointe, la date et le sujet de chaque communication. Le commissaire rédigera un code de conduite que les lobbyistes devront respecter et pourra enquêter de lui-même ou à la suite d’une plainte. S’il constate une contravention, il pourra publier le nom de la personne, lui interdire le lobbyisme pour au plus deux ans ou lui imposer une pénalité administrative fixée par règlement."
    },
    "en": {
-    "titre": "Lobbyists will have to report every month who they meet",
+    "titre": "Lobbyists will have to report every month who they communicate with",
     "texte": "A lobbyist will have to be registered before lobbying a public office holder and report to the Commissioner, no later than 15 days after the end of each month, the name of the person contacted, the date and the subject of each communication. The Commissioner will write a code of conduct lobbyists must follow and may investigate on their own initiative or after a complaint. After a finding of non-compliance, the Commissioner may publish the person’s name, ban them from lobbying for up to two years or impose an administrative penalty set by regulation."
    },
    "etapes": [
@@ -198,12 +198,12 @@
    "sanction": "2026-06-12",
    "chapitre": "",
    "fr": {
-    "titre": "Un permis sera exigé pour une affiche privée à moins de 150 m d’une route provinciale",
-    "texte": "Il faudra un permis du ministre pour exposer un panneau privé dans une aire réglementée, soit une bande de 150 m de largeur le long d’une route provinciale ou provinciale-municipale, sauf exemption par règlement. Le ministre pourra enlever sans délai une affiche dangereuse ou qui distrait les conducteurs et ordonner de modifier, de déplacer ou d’enlever une affiche illégale dans les 30 jours. Le ministre paiera les frais s’il fait déplacer une affiche légale, mais la personne visée paiera pour une affiche illégale. Ne pas respecter un avis sera une infraction qui se poursuit chaque jour."
+    "titre": "Un permis sera exigé pour un panneau privé à moins de 150 m d’une route provinciale",
+    "texte": "Il faudra un permis du ministre pour exposer un panneau privé dans une aire réglementée, soit une bande de 150 m de largeur le long d’une route provinciale ou provinciale-municipale, sauf exemption par règlement. Le ministre pourra enlever sans délai un panneau dangereux ou qui distrait les conducteurs et ordonner de modifier, de déplacer ou d’enlever un panneau illégal dans les 30 jours. Le ministre paiera les frais s’il fait déplacer un panneau légal, mais la personne visée paiera pour un panneau illégal. Ne pas respecter un avis visant un panneau illégal sera une infraction qui se poursuit chaque jour."
    },
    "en": {
     "titre": "A permit will be needed for private signs within 150 m of a provincial highway",
-    "texte": "A permit from the Minister will be required to display a privately owned sign in a regulated area, a strip 150 m wide along a provincial or provincial-municipal highway, unless a regulation exempts it. The Minister will be able to remove a hazardous or distracting sign without delay and order an unlawful sign changed, moved or removed within 30 days. The Minister will pay the costs of moving a lawful sign, but the person served pays for an unlawful one. Failing to comply with a notice will be an offence that continues each day."
+    "texte": "A permit from the Minister will be required to display a privately owned sign in a regulated area, a strip 150 m wide along a provincial or provincial-municipal highway, unless a regulation exempts it. The Minister will be able to remove a hazardous or distracting sign without delay and order an unlawful sign changed, moved or removed within 30 days. The Minister will pay the costs of moving a lawful sign, but the person served pays for an unlawful one. Failing to comply with a notice about an unlawful sign will be an offence that continues each day."
    },
    "etapes": [
     {
@@ -247,11 +247,11 @@
    },
    "fr": {
     "titre": "Les municipalités peuvent produire de l’énergie propre et la vendre",
-    "texte": "Un gouvernement local peut construire ou exploiter une installation de production d’énergie propre, utiliser l’électricité, la vendre selon la Loi sur l’électricité ou vendre les attributs environnementaux, mais pas la distribuer à ses résidents. Il peut créer une personne morale à but lucratif pour le faire et les profits vont à son fonds de fonctionnement général pour des fins municipales. Le conseil doit annoncer son intention par résolution et peut déléguer ces pouvoirs à une commission de services régionaux."
+    "texte": "Un gouvernement local peut construire ou exploiter une installation de production d’énergie propre, utiliser l’électricité, la vendre selon la Loi sur l’électricité ou vendre les attributs environnementaux, mais pas la distribuer à ses résidents. Il peut créer une personne morale à but lucratif pour le faire et les profits vont à son fonds de fonctionnement général pour des fins municipales. Le conseil doit annoncer son intention par résolution. Le gouvernement local peut déléguer certains de ces pouvoirs à une commission de services régionaux, par arrêté et avec son accord."
    },
    "en": {
     "titre": "Municipalities can produce and sell clean energy",
-    "texte": "A local government can build or operate a clean energy generation facility, use the electricity, sell it under the Electricity Act or sell the environmental attributes, but cannot distribute it to its residents. It can set up a for-profit corporation to do so and the profits go to its general operating fund for municipal purposes. Council must state its intention by resolution and may delegate these powers to a regional service commission."
+    "texte": "A local government can build or operate a clean energy generation facility, use the electricity, sell it under the Electricity Act or sell the environmental attributes, but cannot distribute it to its residents. It can set up a for-profit corporation to do so and the profits go to its general operating fund for municipal purposes. Council must state its intention by resolution. The local government may delegate some of these powers to a regional service commission by by-law, with the commission’s consent."
    },
    "etapes": [
     {
@@ -271,7 +271,7 @@
    },
    "fr": {
     "titre": "Les patients doivent être avisés des incidents qui leur causent un préjudice",
-    "texte": "L’organisme de soins de santé doit aviser le patient dès que possible et lui dévoiler les faits et les soins requis quand un incident lié à sa sécurité lui a causé un préjudice ou présente un risque continu. Il doit mener un examen de la qualité après un événement critique ou un événement touchant plusieurs patients. Il doit aussi aviser le ministre de la Santé d’un incident qui menace la sécurité publique ou la confiance du public et le ministre peut retenir le financement d’un organisme qui ne respecte pas la loi. Un comité consultatif provincial sur la qualité des soins et la sécurité des patients est créé."
+    "texte": "L’organisme de soins de santé doit aviser le patient dès que possible et lui communiquer les faits et les soins requis quand un incident lié à sa sécurité lui a causé un préjudice ou présente un risque continu. Il doit mener un examen de la qualité après un événement critique ou un événement touchant plusieurs patients. Il doit aussi aviser le ministre de la Santé d’un incident qui menace la sécurité publique ou la confiance du public et le ministre peut retenir le financement d’un organisme qui ne respecte pas la loi. Le ministre crée un comité consultatif sur la qualité des soins et la sécurité des patients du Nouveau-Brunswick."
    },
    "en": {
     "titre": "Patients must be told about incidents that harm them",
@@ -319,8 +319,8 @@
     },
     {
      "date": null,
-     "fr": "Paragraphes 2(8), 2(11), 2(16), 2(19), 2(22), 2(23), 2(29) à 2(32) et 2(34), alinéas 2(12)b), 2(15)c) et 2(33)b) et article 3 (dont les pénalités administratives de 240 $ à 10 200 $) : à une date fixée par proclamation (la version codifiée à jour au 4 août 2026 les intègre déjà)",
-     "en": "Subsections 2(8), 2(11), 2(16), 2(19), 2(22), 2(23), 2(29) to 2(32) and 2(34), paragraphs 2(12)(b), 2(15)(c) and 2(33)(b) and section 3 (including administrative penalties of $240 to $10,200): on a day to be fixed by proclamation (the consolidation current to August 4, 2026 already includes them)"
+     "fr": "Paragraphes 2(8), 2(11), 2(16), 2(19), 2(22), 2(23), 2(29) à 2(32) et 2(34), alinéas 2(12)b), 2(15)c) et 2(33)b) et article 3 (dont les pénalités administratives de 140 $ à 10 200 $ de la nouvelle annexe B) : à une date fixée par proclamation",
+     "en": "Subsections 2(8), 2(11), 2(16), 2(19), 2(22), 2(23), 2(29) to 2(32) and 2(34), paragraphs 2(12)(b), 2(15)(c) and 2(33)(b) and section 3 (including the administrative penalties of $140 to $10,200 in the new Schedule B): on a day to be fixed by proclamation"
     }
    ],
    "source": "https://laws.gnb.ca/en/document/as/2026,%20c.16"
@@ -331,7 +331,7 @@
    "chapitre": "",
    "fr": {
     "titre": "Le budget 2026-2027 : 14,5 milliards de dollars de crédits",
-    "texte": "Crédits votés : au plus 14 544 369 000 $ pour l’exercice du 1er avril 2026 au 31 mars 2027, selon le Budget principal et le Budget d’immobilisations. Au compte ordinaire, le ministère de la Santé reçoit 4 801 268 000 $, l’Éducation et le Développement de la petite enfance 2 230 558 000 $ et le Développement social 2 012 195 000 $. Les Transports et l’Infrastructure reçoivent 1 101 173 000 $ en immobilisations."
+    "texte": "Crédits votés : au plus 14 544 369 000 $ pour l’exercice du 1er avril 2026 au 31 mars 2027, selon le Budget principal et le Budget de capital. Au compte ordinaire, le ministère de la Santé reçoit 4 801 268 000 $, l’Éducation et le Développement de la petite enfance 2 230 558 000 $ et le Développement social 2 012 195 000 $. Les Transports et l’Infrastructure reçoivent 1 101 173 000 $ au compte de capital."
    },
    "en": {
     "titre": "The 2026-2027 budget: $14.5 billion in spending",
@@ -376,7 +376,7 @@
    },
    "fr": {
     "titre": "Les policiers peuvent recevoir les affidavits dans les dossiers de suspension du permis",
-    "texte": "Pour l’application des articles 310.04 et 310.06 de la Loi sur les véhicules à moteur, qui touchent la suspension administrative du permis, les agents de la paix, les policiers nommés en vertu de la Loi sur la police et les membres de la GRC sont d’office commissaires à la prestation des serments."
+    "texte": "Pour l’application des articles 310.04 et 310.06 de la Loi sur les véhicules à moteur, qui touchent la suspension administrative et la suspension immédiate au bord de la route, les agents de la paix, les agents de police nommés en vertu de la Loi sur la police et les membres de la GRC sont d’office commissaires à la prestation des serments."
    },
    "en": {
     "titre": "Police can take affidavits in licence suspension files",
@@ -430,11 +430,11 @@
     "en": "S.N.B. 2026, c. 11"
    },
    "fr": {
-    "titre": "Pesée des camions : le véhicule est identifié par son NIV et sa plaque",
+    "titre": "Pesée des véhicules : le véhicule est identifié par son numéro d’identification et sa plaque",
     "texte": "Le certificat de pesée d’un technicien qualifié fait preuve qu’il s’agit du véhicule visé par l’infraction s’il porte le même numéro d’identification et le même numéro de plaque d’immatriculation. Les brocanteurs doivent aussi noter le numéro d’identification et le numéro de plaque d’immatriculation des véhicules, au lieu du seul numéro d’immatriculation."
    },
    "en": {
-    "titre": "Truck weighing: the vehicle is identified by its VIN and plate",
+    "titre": "Vehicle weighing: the vehicle is identified by its VIN and plate",
     "texte": "A qualified technician’s weighing certificate is evidence that it concerns the vehicle in the alleged offence if the vehicle bears the same vehicle identification number and the same registration plate number. Salvage dealers must also record the vehicle identification number and the registration plate number, instead of the registration number alone."
    },
    "etapes": [
@@ -510,7 +510,7 @@
    },
    "fr": {
     "titre": "Un nouveau processus de plaintes contre les juges de la Cour provinciale et les adjudicateurs",
-    "texte": "Toute personne peut porter plainte au registraire, par la poste ou par courriel, contre un juge à la Cour provinciale ou un adjudicateur pour inconduite, manquement à ses devoirs ou incapacité. Le registraire examine la plainte dans les 20 jours ouvrables et peut la rejeter si elle est frivole ou vexatoire, sans fondement ou mal appuyée. Sinon, un juge du comité des plaintes l’examine et un comité d’enquête peut tenir une audience. Les sanctions vont de la réprimande aux excuses jusqu’à la recommandation de révoquer la nomination, que le lieutenant-gouverneur en conseil doit alors suivre."
+    "texte": "Toute personne peut porter plainte au registraire, par la poste ou par courriel, contre un juge à la Cour provinciale ou un adjudicateur pour inconduite, manquement à son devoir, inaptitude ou incapacité. Le registraire examine la plainte dans les 20 jours ouvrables et peut la rejeter si elle est frivole ou vexatoire, sans fondement ou mal appuyée. Sinon, un juge du comité des plaintes l’examine et un comité d’enquête peut tenir une audience. Les sanctions vont de la réprimande aux excuses jusqu’à la recommandation de révoquer la nomination, que le lieutenant-gouverneur en conseil doit alors suivre."
    },
    "en": {
     "titre": "A new complaints process for Provincial Court judges and adjudicators",
@@ -543,8 +543,8 @@
    "etapes": [
     {
      "date": null,
-     "fr": "Toute la loi, à une date fixée par proclamation (la version codifiée à jour au 16 juillet 2026 intègre déjà ces modifications)",
-     "en": "The whole Act, on a day to be fixed by proclamation (the consolidation current to July 16, 2026 already includes these changes)"
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The whole Act, on a day to be fixed by proclamation"
     }
    ],
    "source": "https://laws.gnb.ca/en/document/as/2026,%20c.7",
@@ -574,7 +574,7 @@
    },
    "en": {
     "titre": "Clear rules on when an N.B. court can hear a case",
-    "texte": "The Act sets out the only cases where the Court of King’s Bench, the Probate Court and the Small Claims Court have territorial competence, for example when the defendant is ordinarily resident in N.B. or there is a real and substantial connection between N.B. and the facts. A court without territorial competence may still hear the case if there is no other court where it can be brought or that cannot reasonably be required. The Court of King’s Bench will be able to ask a court in another province or country to accept the transfer of a case or accept a transfer itself."
+    "texte": "The Act sets out the only cases where the Court of King’s Bench, the Probate Court and the Small Claims Court have territorial competence, for example when the defendant is ordinarily resident in N.B. or there is a real and substantial connection between N.B. and the facts. A court without territorial competence may still hear the case if there is no other court where it can be brought or if bringing it there cannot reasonably be required. The Court of King’s Bench will be able to ask a court in another province or country to accept the transfer of a case or accept a transfer itself."
    },
    "etapes": [
     {
@@ -624,12 +624,12 @@
     "en": "S.N.B. 2026, c. 4"
    },
    "fr": {
-    "titre": "Plus aucun délai pour poursuivre après une agression sexuelle ou une violence entre partenaires",
-    "texte": "Il n’y a plus de délai de prescription pour réclamer des dommages-intérêts pour atteinte directe, voie de fait ou batterie quand l’acte est de nature sexuelle. C’est aussi le cas si la victime avait une relation personnelle intime avec le défendeur ou dépendait de lui sur le plan financier, affectif ou physique. La règle vaut aussi pour les actes passés et fait renaître le droit des personnes dont la poursuite avait été rejetée pour la seule raison que le délai était expiré. Elle ne vise pas une réclamation déjà réglée par une entente qui lie les parties ni une réclamation rejetée pour un autre motif sans appel possible."
+    "titre": "Aucun délai pour poursuivre après un acte de nature sexuelle ou une violence entre partenaires, même pour les actes passés",
+    "texte": "Aucun délai de prescription ne s’applique pour réclamer des dommages-intérêts pour atteinte directe, voie de fait ou batterie quand l’acte est de nature sexuelle. C’est aussi le cas si la victime avait une relation personnelle intime avec le défendeur ou dépendait de lui sur le plan financier, affectif ou physique. La règle vaut aussi pour les actes passés et fait renaître le droit des personnes dont la poursuite avait été rejetée pour la seule raison que le délai était expiré. Elle ne vise pas une réclamation déjà réglée par une entente qui lie les parties ni une réclamation rejetée pour un autre motif sans appel possible."
    },
    "en": {
-    "titre": "No more time limit to sue over sexual assault or intimate partner violence",
-    "texte": "There is no longer a limitation period for a claim for damages for trespass to the person, assault or battery when the act is of a sexual nature. The same applies if the victim was in an intimate personal relationship with the defendant or was financially, emotionally or physically dependent on them. The rule also covers past acts and revives the right of people whose case was dismissed only because the time limit had expired. It does not apply to a claim already settled by a binding settlement or to a claim dismissed on other grounds with no appeal left."
+    "titre": "No time limit to sue over sexual acts or intimate partner violence, even for past acts",
+    "texte": "There is no limitation period for a claim for damages for trespass to the person, assault or battery when the act is of a sexual nature. The same applies if the victim was in an intimate personal relationship with the defendant or was financially, emotionally or physically dependent on them. The rule also covers past acts and revives the right of people whose case was dismissed only because the time limit had expired. It does not apply to a claim already settled by a binding settlement or to a claim dismissed on other grounds with no appeal left."
    },
    "etapes": [
     {
@@ -673,10 +673,10 @@
    },
    "fr": {
     "titre": "Les étudiantes sages-femmes auront leur propre registre",
-    "texte": "La loi crée un registre des étudiantes sages-femmes inscrites à un programme d’une école de sages-femmes approuvée. Seules les personnes inscrites pourront se présenter comme « étudiante sage-femme » et elles travailleront sous la supervision directe d’une sage-femme en exercice actif. La pratique de sage-femme comprendra les soins de santé reproductive, la grossesse, l’accouchement, le post-partum et les accouchements vaginaux à faible risque. Le conseil de l’Ordre passera de 7 membres à au plus 10 membres, dont une à quatre personnes du public."
+    "texte": "La loi crée un volet des étudiantes sages-femmes au tableau de l’Ordre, pour les personnes inscrites à un programme de formation de sage-femme dans une école reconnue. Seules les personnes inscrites pourront se présenter comme « étudiante sage-femme » et elles travailleront sous la supervision directe d’une sage-femme en exercice actif. La pratique de sage-femme comprendra les soins de santé reproductive, la grossesse, l’accouchement, le post-partum et les accouchements vaginaux à faible risque. Le conseil de l’Ordre passera de 7 membres à au plus 10 membres, dont une à quatre personnes profanes."
    },
    "en": {
-    "titre": "Student midwives get their own register",
+    "titre": "Student midwives will get their own register",
     "texte": "The Act creates a student register for people enrolled in a midwifery program at an approved school of midwives. Only registered students will be able to call themselves a “student midwife” and they will work under the direct supervision of a midwife in active practice. The practice of midwifery will cover reproductive health care, pregnancy, labour, the postpartum period and low-risk vaginal deliveries. The Council will grow from 7 members to up to 10 members, including one to four lay persons."
    },
    "etapes": [
@@ -697,11 +697,11 @@
    },
    "fr": {
     "titre": "Le salaire doit figurer dans les offres d’emploi",
-    "texte": "Depuis le 12 juin 2026, l’employeur doit indiquer dans toute nouvelle offre d’emploi publique ou interne le salaire ou la fourchette de salaire attendus pour le poste. Il ne peut pas demander à une personne candidate l’historique de sa rémunération ni en tenir compte. Les employeurs de 50 salariés ou plus devront déposer chaque année un rapport sur la transparence salariale, à compter du 31 mars 2028 pour la fonction publique, de 2029 pour 100 salariés ou plus et de 2030 pour 50 à 99 salariés. Il sera aussi interdit de punir un salarié qui parle de sa rémunération ou de lui faire signer une entente de confidentialité à ce sujet."
+    "texte": "Depuis le 12 juin 2026, l’employeur doit indiquer dans tout nouvel avis de concours public ou interne le salaire ou la fourchette de salaire attendus pour le poste. Il ne peut pas demander à une personne candidate l’historique de sa rémunération ni en tenir compte. Les employeurs de 50 salariés ou plus devront déposer chaque année un rapport sur la transparence salariale, au plus tard le 31 mars 2028 pour les employeurs des services publics, 2029 pour 100 salariés ou plus et de 2030 pour 50 à 99 salariés. Il sera aussi interdit de punir un salarié qui parle de sa rémunération ou de lui faire signer un accord de confidentialité à ce sujet."
    },
    "en": {
     "titre": "Job postings must show the pay",
-    "texte": "Since June 12, 2026, employers must include the expected hourly wage or salary, or its range, in every new public or internal job posting. They cannot ask applicants for their compensation history or rely on it. Employers with 50 or more employees will have to file an annual pay transparency report, starting March 31, 2028 for the public service, 2029 for 100 or more employees and 2030 for 50 to 99 employees. It will also be prohibited to punish an employee for discussing pay or to make them sign a non-disclosure agreement about it."
+    "texte": "Since June 12, 2026, employers must include the expected hourly wage or salary, or its range, in every new public or internal job posting. They cannot ask applicants for their compensation history or rely on it. Employers with 50 or more employees will have to file an annual pay transparency report, by March 31, 2028 for public service employers, 2029 for 100 or more employees and 2030 for 50 to 99 employees. It will also be prohibited to punish an employee for discussing pay or to make them sign a non-disclosure agreement about it."
    },
    "etapes": [
     {
