@@ -16,6 +16,7 @@
 // Usage : node scripts/build-section-pages.js   (appelé par scripts/refresh.js)
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { nouvellesLois } from './build-nouvelles-lois.js';
 import { slugMinistre } from './build-minister-pages.js';
 import { PAGES_EN } from './pages-en.js';
 
@@ -230,6 +231,15 @@ const PAGES = [
     fil: 'Représentez votre ville', cle: 'fil.rtv', frequence: 'monthly', priorite: '0.6',
   },
   {
+    // Les lois sanctionnées depuis janvier 2026, mois par mois (14 déc. 2026, repris de DossierQuébec) :
+    // scripts/build-nouvelles-lois.js et data/nouvelles-lois.json. Onglet « Loi + ».
+    fichier: 'nouvelles-lois.html', vue: 'nouvelles-lois', onglet: 'nouvelles-lois', url: '/nouvelles-lois',
+    donnees: [],
+    title: "Nouvelles lois du Nouveau-Brunswick par mois — DossierNBrunswick",
+    desc: "Chaque loi du Nouveau-Brunswick sanctionnée depuis janvier 2026, mois par mois : ce qu'elle change, ce qui est déjà en vigueur et ce qui reste à venir.",
+    fil: "Nouvelles lois", cle: 'fil.nouvelleslois', frequence: 'weekly', priorite: '0.8',
+  },
+  {
     // Les législatures terminées (N.-B., 9 nov. 2026, comme chez DQ) : leurs projets de loi et leurs
     // votes. La liste se dessine depuis data/archives/index.json ; vide jusqu'à la 62e législature.
     fichier: 'archives.html', vue: 'archives', onglet: 'archives', url: '/archives',
@@ -397,6 +407,7 @@ function prerendus(valeurs, en = false) {
     return s ? `<a href="/projets-de-loi/${s}">${sujet}</a>` : sujet;
   };
   return {
+    nouvellesLois: nouvellesLois(valeurs.bills),
     apercuBills: bloc('apercuBills', en ? 'Recently active bills' : 'Projets de loi récemment actifs', bills.slice(0, 4).map((b) => projet(b, en)),
       `${source}${en ? ":" : " :"} ${ASSNAT}.`),
     newsList: bloc('newsItems', en ? 'What’s new at the Legislative Assembly' : 'Quoi de neuf à l’Assemblée législative',
@@ -824,6 +835,7 @@ const EN = {
   "/projets-de-loi": ["New Brunswick bills — DossierNBrunswick", "Bills before New Brunswick’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on legnb.ca."],
   "/votes": ["Recorded divisions in New Brunswick — DossierNBrunswick", "Recorded divisions of New Brunswick’s Legislative Assembly, read from its Journals: who voted for or against, MLA by MLA, without interpretation."],
   "/represente-ta-ville": ["Represent your city — DossierNBrunswick", "Put your city council’s decisions in plain language on DossierNBrunswick: how it works, what it costs, and the price for every New Brunswick city."],
+  "/nouvelles-lois": ["New laws in New Brunswick, month by month — DossierNBrunswick", "Every New Brunswick law given Royal Assent since January 2026, month by month: what it changes, what is already in force and what is still to come."],
   "/archives": ["Legislative Assembly archives — DossierNBrunswick", "Past legislatures of New Brunswick’s Legislative Assembly: their bills and recorded divisions, as they stood at the last sitting."],
   "/lexique": ["Legislative Assembly glossary — DossierNBrunswick", "First reading, royal assent, recorded division: the vocabulary of New Brunswick’s Legislative Assembly explained simply, with sources."],
   "/benevoles": ["Volunteers: bill summaries — DossierNBrunswick", "Help replace AI summaries of New Brunswick bills with summaries written and reviewed by people, on r/DossierCanada."],
