@@ -736,7 +736,14 @@
      "en": "The whole Act, on Royal Assent"
     }
    ],
-   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-2-e.htm"
+   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-2-e.htm",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-13",
+     "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
+     "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
+    }
+   ]
   },
   {
    "num": "3",
@@ -744,11 +751,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Le défenseur des enfants, des jeunes et des aînés s’occupera aussi de santé mentale",
-    "texte": "Le défenseur devient le défenseur des enfants, des jeunes, des aînés et de la santé mentale. Son mandat s’étend aux personnes de tout âge vivant avec des difficultés de santé mentale et aux jeunes adultes de 19 à 25 ans admissibles aux services de transition vers l’âge adulte. Il ne peut pas intervenir au nom d’une personne vivant avec des difficultés de santé mentale dans certaines instances en cours, comme une audience devant un tribunal."
+    "texte": "Le défenseur deviendra le défenseur des enfants, des jeunes, des aînés et de la santé mentale. Son mandat s’étendra aux personnes de tout âge vivant avec des difficultés de santé mentale et aux jeunes adultes de 19 à 25 ans qui étaient admissibles, le jour de leurs 19 ans, aux services sociaux prévus par la Loi sur le bien-être des enfants et des jeunes. Il ne pourra pas intervenir au nom d’une personne vivant avec des difficultés de santé mentale dans certaines instances en cours, comme une audience devant un tribunal ou une commission de recours constituée en vertu de la Loi sur la santé mentale."
    },
    "en": {
     "titre": "The Child, Youth and Senior Advocate will also cover mental health",
-    "texte": "The Advocate becomes the Child, Youth, Senior and Mental Health Advocate. The mandate extends to persons of any age living with mental health challenges and to young adults aged 19 to 25 who are eligible for transition to adulthood services. The Advocate cannot act on behalf of a person living with mental health challenges in certain ongoing proceedings, such as a tribunal hearing."
+    "texte": "The Advocate will become the Child, Youth, Senior and Mental Health Advocate. The mandate will extend to persons of any age living with mental health challenges and to young adults aged 19 to 25 who, on their 19th birthday, were eligible for social services under the Child and Youth Well-Being Act. The Advocate will not be able to act on behalf of a person living with mental health challenges in certain ongoing proceedings, such as a hearing before a tribunal or review board under the Mental Health Act."
    },
    "etapes": [
     {
@@ -765,11 +772,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Le juge en chef nomme lui-même les juges d’autres provinces appelés en renfort",
-    "texte": "Le juge en chef de la Cour provinciale peut maintenant nommer un juge d’une cour provinciale d’une autre province pour présider une affaire précise. Avant, c’est le lieutenant-gouverneur en conseil qui faisait cette nomination. La loi retire aussi le plafond de dépenses qui limitait le recours aux juges retraités ou démissionnaires, fixé à 5 % des salaires de 26 juges."
+    "texte": "Le juge en chef de la Cour provinciale peut maintenant nommer un juge d’une cour provinciale d’une autre province pour présider une affaire précise. Avant, c’est le lieutenant-gouverneur en conseil qui faisait cette nomination. La loi retire aussi le plafond de dépenses qui limitait le recours aux juges retraités ou démissionnaires, fixé, pour chaque exercice, à 5 % des salaires de 26 juges."
    },
    "en": {
     "titre": "The chief judge now appoints judges from other provinces",
-    "texte": "The chief judge of the Provincial Court can now appoint a provincial court judge from another province to preside over a specific matter. Before, the Lieutenant-Governor in Council made that appointment. The Act also removes the spending cap on the use of retired or resigned judges, set at 5% of the salaries of 26 judges."
+    "texte": "The chief judge of the Provincial Court can now appoint a provincial court judge from another province to preside over a specific matter. Before, the Lieutenant-Governor in Council made that appointment. The Act also removes the spending cap on the use of retired or resigned judges, set for each fiscal year at 5% of the salaries of 26 judges."
    },
    "etapes": [
     {
@@ -784,6 +791,11 @@
      "url": "https://laws.gnb.ca/en/document/cs/P-21",
      "fr": "La Loi sur la Cour provinciale qu’elle modifie",
      "en": "The Provincial Court Act it amends"
+    },
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-13",
+     "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
+     "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
     }
    ]
   },
@@ -795,12 +807,12 @@
     "en": "S.N.B. 2026, c. 32"
    },
    "fr": {
-    "titre": "Les accords de confidentialité ne peuvent plus faire taire les victimes de harcèlement ou de violence",
-    "texte": "Une clause de non-divulgation sur du harcèlement, de la discrimination, de la violence sexuelle, de la violence entre partenaires intimes ou des représailles est nulle si elle ne respecte pas les conditions de la loi. Elle doit être rédigée en langage clair, avoir une date de fin et être signée sans pression indue. La personne dispose d’un délai de réflexion de 30 jours, prolongé de 15 jours sur demande. Les pénalités automatiques prévues en cas de bris de la clause sont nulles."
+    "titre": "Les accords de non-divulgation sur le harcèlement ou la violence doivent maintenant respecter des conditions",
+    "texte": "Une clause de non-divulgation sur un comportement de maltraitance, du harcèlement, de la discrimination, de la violence sexuelle, de la violence entre partenaires intimes ou des représailles est nulle si elle ne respecte pas les conditions de la loi. Elle doit être rédigée en langage clair, avoir une date de fin et être signée sans pression indue. La personne dispose d’un délai de réflexion de 30 jours, prolongé de 15 jours sur demande. Les pénalités automatiques prévues en cas de bris de la clause sont nulles."
    },
    "en": {
-    "titre": "Non-disclosure agreements can no longer silence victims of harassment or violence",
-    "texte": "A non-disclosure provision about harassment, discrimination, sexual violence, intimate partner violence or reprisals is void unless it meets the conditions of the Act. It must be in plain language, have an end date and be signed without undue pressure. The person has a 30-day review period, extended by 15 days on request. Automatic penalties for breaking the provision are void."
+    "titre": "Non-disclosure agreements about harassment or violence must now meet conditions",
+    "texte": "A non-disclosure provision about abusive behaviour, harassment, discrimination, sexual violence, intimate partner violence or reprisals is void unless it meets the conditions of the Act. It must be in plain language, have an end date and be signed without undue pressure. The person has a 30-day review period, extended by 15 days on request. Automatic penalties for breaking the provision are void."
    },
    "etapes": [
     {
@@ -809,7 +821,14 @@
      "en": "The whole Act, on Royal Assent"
     }
    ],
-   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.32"
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.32",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-13",
+     "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
+     "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
+    }
+   ]
   },
   {
    "num": "6",
@@ -817,11 +836,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Les recruteurs de travailleurs étrangers devront avoir une licence",
-    "texte": "À partir du 1er avril 2028, nul ne peut recruter des travailleurs étrangers sans licence de recruteur délivrée par le Directeur. L’employeur ou le recruteur ne peut pas faire payer de frais au travailleur étranger ni garder son passeport ou son permis de travail. Un employeur ne peut pas recourir à un recruteur sans licence valide. Une plainte pour ces infractions peut être déposée dans les 18 mois, au lieu de 12."
+    "texte": "À partir du 1er avril 2028, nul ne pourra agir comme recruteur de travailleurs étrangers sans licence délivrée par le Directeur. L’employeur ou le recruteur ne peut pas faire payer de frais au travailleur étranger ni garder son passeport ou son permis de travail. À partir de cette date, un employeur ne pourra pas non plus recourir à un recruteur sans licence valide. Une plainte pour ces violations peut être déposée dans les 18 mois, au lieu de 12."
    },
    "en": {
     "titre": "Foreign worker recruiters will need a licence",
-    "texte": "Starting April 1, 2028, no one may recruit foreign workers without a recruiter licence issued by the Director. An employer or recruiter cannot charge fees to a foreign worker or keep their passport or work permit. An employer cannot use a recruiter who does not hold a valid licence. A complaint about these violations can be made within 18 months, instead of 12."
+    "texte": "Starting April 1, 2028, no one will be allowed to act as a foreign worker recruiter without a licence issued by the Director. An employer or recruiter cannot charge fees to a foreign worker or keep their passport or work permit. From that date, an employer will not be allowed to use a recruiter who does not hold a valid licence. A complaint about these violations can be made within 18 months, instead of 12."
    },
    "etapes": [
     {
@@ -851,6 +870,11 @@
      "url": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-6-SectionArticle3.1.pdf",
      "fr": "Amendement adopté en comité le 6 novembre 2026 (articles 3.1 et 3.2, plainte dans les 18 mois)",
      "en": "Amendment carried in committee on November 6, 2026 (sections 3.1 and 3.2, 18-month complaint period)"
+    },
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-13",
+     "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
+     "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
     }
    ]
   },
@@ -859,12 +883,12 @@
    "sanction": "2026-12-11",
    "chapitre": "",
    "fr": {
-    "titre": "Les brocanteurs ne peuvent plus acheter de fil de cuivre sans preuve de provenance",
-    "texte": "Un brocanteur ne peut acheter du fil de cuivre multibrin de huit brins ou plus que d’une entreprise titulaire d’une licence de catégorie A, comme un service public ou un fournisseur de télécommunications. Le fil de moins de huit brins doit venir d’un titulaire de licence ou d’une personne qui signe une déclaration de provenance. Le fil dénudé, brûlé ou endommagé est interdit sans l’approbation du ministre. Les dépôts doivent filmer en continu, garder les images 30 jours et signaler tout objet qu’ils croient volé."
+    "titre": "Les brocanteurs ne pourront plus acheter de fil de cuivre sans licence ou déclaration de provenance",
+    "texte": "Un brocanteur ne pourra acheter du fil de cuivre multibrin de huit brins ou plus qu’auprès d’un titulaire d’une licence de catégorie A, comme une entreprise de services publics ou un fournisseur de services de télécommunications. Le fil de moins de huit brins devra venir d’un titulaire de licence ou d’un particulier qui signe une déclaration de provenance. Sans l’approbation du ministre, il sera interdit d’acheter du fil de cuivre qui n’est pas dans son état d’origine ou dont l’isolant a été retiré, brûlé ou endommagé. Les brocanteurs devront filmer leurs dépôts en continu, garder les images au moins 30 jours et signaler à un agent de la paix tout objet qu’ils soupçonnent d’être volé."
    },
    "en": {
-    "titre": "Salvage dealers can no longer buy copper wire without proof of where it came from",
-    "texte": "A salvage dealer can buy stranded copper wire with eight or more strands only from a business holding a Class A licence, such as a utility or a telecommunications provider. Wire with fewer than eight strands must come from a licence holder or from a person who signs a statement of origin. Stripped, burned or damaged wire is banned without the Minister’s approval. Salvage yards must record video continuously, keep it 30 days and report any item they suspect is stolen."
+    "titre": "Salvage dealers will no longer be able to buy copper wire without a licence or a statement of origin",
+    "texte": "A salvage dealer will be able to buy stranded copper wire with eight or more strands only from a Class A licence holder, such as a public utility or a telecommunications service provider. Wire with fewer than eight strands will have to come from a licence holder or from an individual who signs a statement of origin. Without the Minister’s approval, buying copper wire that is not in its original manufactured state or whose insulation has been removed, burned or damaged will be prohibited. Salvage dealers will have to record their yards continuously, keep the recordings at least 30 days and report to a peace officer any item they suspect is stolen."
    },
    "etapes": [
     {
@@ -889,6 +913,21 @@
      "url": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-7-SectionArticle7-11.2(2).pdf",
      "fr": "Amendement adopté en comité le 1er décembre 2026 : exception pour les objets désignés par règlement",
      "en": "Amendment carried in committee on December 1, 2026: exception for objects prescribed by regulation"
+    },
+    {
+     "url": "https://legnb.ca/content/house_business/61/3/bills/Bill-7-SectionArticle7-11.2(3).pdf",
+     "fr": "Amendement au paragraphe 11.2(3)",
+     "en": "Amendment to subsection 11.2(3)"
+    },
+    {
+     "url": "https://legnb.ca/content/house_business/61/3/bills/Bill-7-SectionArticle7-7(1.1)(c).pdf",
+     "fr": "Amendement à l’alinéa 7(1.1)c)",
+     "en": "Amendment to paragraph 7(1.1)(c)"
+    },
+    {
+     "url": "https://legnb.ca/content/house_business/61/3/bills/Bill-7-SectionArticle15.pdf",
+     "fr": "Amendement à l’article 15",
+     "en": "Amendment to section 15"
     }
    ]
   },
@@ -898,11 +937,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Le casino en ligne, y compris avec croupier en direct, pourra être exploité au Nouveau-Brunswick",
-    "texte": "La Société pourra, avec l’approbation du lieutenant-gouverneur en conseil, confier à une personne morale constituée en vertu d’un accord l’exploitation d’une loterie de casino en ligne dans la province. Cela comprend la loterie de casino en direct, animée par une vraie personne. Le gouvernement pourra fixer par règlement des droits de licence, calculés selon la valeur des prix offerts."
+    "texte": "La Société des loteries et des jeux du Nouveau-Brunswick pourra, avec l’approbation du lieutenant-gouverneur en conseil, confier à une personne morale constituée en vertu d’un accord l’exploitation d’une loterie de casino en ligne dans la province. Cela comprend la loterie de casino en direct, animée par une vraie personne. Le gouvernement pourra fixer par règlement des droits de licence, qui pourront être calculés selon le montant ou la valeur des prix offerts ou attribués."
    },
    "en": {
-    "titre": "Online casino, including live dealer games, can be operated in New Brunswick",
-    "texte": "With the approval of the Lieutenant-Governor in Council, the Corporation will be able to have a body corporate incorporated under an agreement operate an online casino lottery scheme in the province. This includes live casino games hosted by a real person. The government will be able to set licence fees by regulation, based on the value of prizes offered."
+    "titre": "Online casino, including live dealer games, will be able to operate in New Brunswick",
+    "texte": "With the approval of the Lieutenant-Governor in Council, the New Brunswick Lotteries and Gaming Corporation will be able to have a body corporate incorporated under an agreement operate an online casino lottery scheme in the province. This includes live casino games hosted by a real person. The government will be able to set licence fees by regulation, which may be based on the amount or value of prizes offered or awarded."
    },
    "etapes": [
     {
@@ -918,12 +957,12 @@
    "sanction": "2026-12-11",
    "chapitre": "",
    "fr": {
-    "titre": "Les études pour une nouvelle centrale nucléaire à Point Lepreau seront payées par les tarifs à partir de 2030",
-    "texte": "Énergie NB doit tenir un compte de report pour les coûts de pré-développement d’un nouveau programme nucléaire à la centrale de Point Lepreau, comme l’évaluation du site et la mobilisation des Premières Nations. Ces coûts ne peuvent pas être récupérés avant le 1er avril 2030. À partir de cette date, la Commission doit les inclure dans les tarifs d’électricité. Un règlement fixera le montant maximal inscrit chaque année."
+    "titre": "Les travaux préparatoires d’un nouveau programme nucléaire à Point Lepreau seront payés par les tarifs à partir de 2030",
+    "texte": "La Société d’énergie du Nouveau-Brunswick devra tenir un compte de report pour les coûts de pré-développement d’un nouveau programme nucléaire à la centrale nucléaire de Point Lepreau, comme l’évaluation du site et la mobilisation des Premières Nations. Ces coûts ne pourront pas être recouvrés avant le 1er avril 2030. À partir de cette date, la Commission de l’énergie et des services publics du Nouveau-Brunswick devra veiller à ce qu’ils soient reflétés dans les tarifs d’électricité. Un règlement fixera le montant maximal inscrit chaque exercice."
    },
    "en": {
-    "titre": "Studies for a new nuclear plant at Point Lepreau will be paid through rates starting in 2030",
-    "texte": "NB Power must keep a deferral account for pre-development costs of a new nuclear program at the Point Lepreau station, such as site evaluation and engagement with First Nations. These costs cannot be recovered before April 1, 2030. From that date, the Board must include them in electricity rates. A regulation will set the maximum amount recorded each year."
+    "titre": "Pre-development work for a new nuclear program at Point Lepreau will be paid through rates starting in 2030",
+    "texte": "The New Brunswick Power Corporation will have to keep a deferral account for pre-development costs of a new nuclear program at the Point Lepreau Nuclear Generating Station, such as site evaluation and engagement with First Nations. These costs will not be recoverable before April 1, 2030. From that date, the New Brunswick Energy and Utilities Board will have to ensure they are reflected in electricity rates. A regulation will set the maximum amount recorded each fiscal year."
    },
    "etapes": [
     {
@@ -939,12 +978,12 @@
    "sanction": "2026-12-11",
    "chapitre": "",
    "fr": {
-    "titre": "L’immersion française commence en 1re ou en 6e année",
-    "texte": "Le directeur général d’un district scolaire de langue anglaise peut offrir un parcours d’immersion en français dans une école, selon les politiques du ministre. L’élève y entre en 1re année ou en 6e année. À la demande d’un parent, le directeur général peut permettre une entrée à une autre année."
+    "titre": "L’immersion en français peut commencer en 1re ou en 6e année",
+    "texte": "Le directeur général d’un district scolaire de langue anglaise peut offrir un parcours d’immersion en français dans une école, selon les politiques du ministre. L’élève peut y entrer en 1re année ou en 6e année. À la demande d’un parent, le directeur général peut permettre une entrée à une autre année."
    },
    "en": {
-    "titre": "French immersion starts in Grade 1 or Grade 6",
-    "texte": "The superintendent of an English-language school district may offer a French immersion pathway in a school, following the Minister’s policies. Pupils start in Grade 1 or Grade 6. At a parent’s request, the superintendent may allow a pupil to start in another grade."
+    "titre": "French immersion can start in Grade 1 or Grade 6",
+    "texte": "The superintendent of an English-language school district may offer a French immersion pathway in a school, following the Minister’s policies. Pupils may start in Grade 1 or Grade 6. At a parent’s request, the superintendent may allow a pupil to start in another grade."
    },
    "etapes": [
     {
@@ -953,7 +992,14 @@
      "en": "The whole Act, on Royal Assent"
     }
    ],
-   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-10-e.htm"
+   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-10-e.htm",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-13",
+     "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
+     "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
+    }
+   ]
   },
   {
    "num": "11",
@@ -964,11 +1010,11 @@
    },
    "fr": {
     "titre": "Les centres privés de traitement des dépendances avec hébergement auront besoin d’un permis",
-    "texte": "Nul ne peut offrir des services de traitement des dépendances avec hébergement sans un permis du ministre de la Santé. Cela vise les tiers sous contrat avec le ministre ou une régie régionale de la santé, pas les services offerts directement par les régies. Le demandeur doit avoir au moins 19 ans et se soumettre à une vérification de ses antécédents. Les centres déjà ouverts auront 12 mois pour se conformer."
+    "texte": "Nul ne pourra offrir des services de traitement des dépendances avec hébergement sans un permis du ministre de la Santé. Cela visera aussi les tiers sous contrat avec le ministre ou une régie régionale de la santé, mais pas les services offerts directement par le ministre ou les régies. Une personne de moins de 19 ans ne pourra pas demander de permis. Le demandeur devra se soumettre à une vérification de ses antécédents. Les centres déjà ouverts auront 12 mois pour se conformer."
    },
    "en": {
     "titre": "Private bed-based addiction treatment centres will need a licence",
-    "texte": "No one may provide bed-based addiction treatment services without a licence from the Minister of Health. This covers third parties under contract with the Minister or a regional health authority, not services provided directly by the authorities. Applicants must be at least 19 and undergo a background check. Existing centres will have 12 months to comply."
+    "texte": "No one will be allowed to provide bed-based addiction treatment services without a licence from the Minister of Health. This will also cover third parties under contract with the Minister or a regional health authority, but not services provided directly by the Minister or the authorities. No one under 19 will be able to apply. Applicants will have to undergo a background check. Existing centres will have 12 months to comply."
    },
    "etapes": [
     {
@@ -984,8 +1030,8 @@
    "sanction": "2026-12-11",
    "chapitre": "",
    "fr": {
-    "titre": "Le campus d’Edmundston de l’Université de Moncton peut offrir une maîtrise en foresterie",
-    "texte": "Le campus de Moncton de l’Université de Moncton peut offrir des programmes jusqu’au doctorat. Edmundston peut offrir des baccalauréats et des programmes de cycles supérieurs en foresterie. Shippagan peut offrir des baccalauréats, notamment en gestion de la zone côtière. Chaque programme doit être approuvé par le Sénat académique et le Conseil des gouverneurs."
+    "titre": "La constituante d’Edmundston de l’Université de Moncton peut offrir une maîtrise en foresterie",
+    "texte": "La constituante de Moncton de l’Université de Moncton peut offrir des programmes jusqu’au doctorat. Celle d’Edmundston peut offrir des baccalauréats et des programmes de deuxième cycle en foresterie. Celle de Shippagan peut offrir des baccalauréats, notamment en gestion des zones côtières. Chaque programme doit être approuvé par le Sénat académique et le Conseil des gouverneurs."
    },
    "en": {
     "titre": "Université de Moncton’s Edmundston campus can offer a master’s in forestry",
@@ -998,19 +1044,26 @@
      "en": "The whole Act, on Royal Assent"
     }
    ],
-   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-13-e.htm"
+   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-13-e.htm",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-13",
+     "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
+     "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
+    }
+   ]
   },
   {
    "num": "14",
    "sanction": "2026-12-11",
    "chapitre": "",
    "fr": {
-    "titre": "Crédit d’impôt foncier élargi aux proches et taxe possible sur les bâtiments vacants",
-    "texte": "À partir de 2027, le crédit d’impôt foncier résidentiel s’applique aussi quand la propriété sert de résidence principale à un particulier admissible, comme un enfant, un parent, un grand-parent ou un adulte admissible au crédit d’impôt pour personnes handicapées. Le propriétaire doit fournir dans les 45 jours les renseignements demandés pour l’évaluation, sinon il perd le droit de faire réviser son évaluation de l’année. Les gouvernements locaux pourront, par arrêté, imposer une taxe sur les biens vacants."
+    "titre": "Crédit d’impôt foncier élargi aux proches et taxe possible sur les biens vacants",
+    "texte": "À partir de 2027, un nouveau crédit d’impôt foncier, d’un montant fixé par règlement, s’appliquera aussi quand la propriété servira de résidence principale à un particulier admissible, comme un enfant, un parent, un grand-parent ou un adulte admissible au crédit d’impôt pour personnes handicapées. Le propriétaire devra fournir dans les 45 jours les renseignements demandés pour l’évaluation, sinon il perdra le droit de faire réviser son évaluation de l’année. Les gouvernements locaux pourront, par arrêté, imposer une taxe sur les biens vacants."
    },
    "en": {
-    "titre": "Property tax credit extended to family members and a possible tax on vacant buildings",
-    "texte": "Starting in 2027, the residential property tax credit also applies when the property is the principal residence of an eligible individual, such as a child, parent, grandparent or adult eligible for the disability tax credit. Owners must provide the information requested for the assessment within 45 days, or they lose the right to have that year’s assessment reviewed. Local governments will be able to impose a vacant property levy by by-law."
+    "titre": "Property tax credit extended to family members and a possible levy on vacant property",
+    "texte": "Starting in 2027, a new property tax credit, in an amount set by regulation, will also apply when the property is the principal residence of an eligible individual, such as a child, parent, grandparent or adult eligible for the disability tax credit. Owners will have to provide the information requested for the assessment within 45 days, or they will lose the right to have that year’s assessment reviewed. Local governments will be able to impose a vacant property levy by by-law."
    },
    "etapes": [
     {
@@ -1032,11 +1085,11 @@
    "chapitre": "",
    "fr": {
     "titre": "Pas de nouveau branchement électrique pour un centre de données sans contrat approuvé",
-    "texte": "Une entreprise de distribution d’électricité ne peut pas alimenter un nouveau centre de données ou une autre entreprise désignée sans un contrat approuvé par écrit par la personne désignée par règlement. Le contrat n’est approuvé que s’il rapporte un avantage monétaire minimal et n’augmente pas les coûts des clients existants. Le centre de données paie les coûts directs de son alimentation. Les clients déjà branchés gardent leurs ententes, sauf en cas d’agrandissement."
+    "texte": "Une entreprise de distribution d’électricité ne peut pas alimenter un nouveau centre de données ou une autre entreprise désignée sans un contrat approuvé par écrit par la personne désignée par règlement. La personne désignée ne peut approuver le contrat que si elle peut raisonnablement s’attendre à ce qu’il rapporte un avantage monétaire minimal sans augmenter les coûts des clients existants. Le centre de données paie les coûts directs de son alimentation. Les clients déjà branchés gardent leurs ententes, sauf en cas d’agrandissement."
    },
    "en": {
     "titre": "No new power hookup for a data centre without an approved contract",
-    "texte": "A distribution electric utility cannot supply a new data centre or other designated business without a contract approved in writing by the person prescribed by regulation. The contract is approved only if it brings a minimum monetary benefit and does not raise costs for existing customers. The data centre pays the direct costs of its supply. Customers already connected keep their arrangements, except when they expand."
+    "texte": "A distribution electric utility cannot supply a new data centre or other designated business without a contract approved in writing by the person prescribed by regulation. The contract can be approved only if the designated person reasonably expects it to bring a minimum monetary benefit without raising costs for existing customers. The data centre pays the direct costs of its supply. Customers already connected keep their arrangements, except when they expand."
    },
    "etapes": [
     {
@@ -1045,7 +1098,14 @@
      "en": "The whole Act, on Royal Assent"
     }
    ],
-   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-15-e.htm"
+   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-15-e.htm",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-13",
+     "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
+     "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
+    }
+   ]
   },
   {
    "num": "19",
@@ -1066,7 +1126,14 @@
      "en": "The whole Act, on Royal Assent"
     }
    ],
-   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-19-e.htm"
+   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-19-e.htm",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-13",
+     "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
+     "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
+    }
+   ]
   }
  ]
 }
