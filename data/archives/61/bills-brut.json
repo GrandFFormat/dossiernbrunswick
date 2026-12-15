@@ -1,7 +1,7 @@
 {
   "source": "https://www.legnb.ca/en/legislation/bills",
   "legislature": 61,
-  "scrapedAt": "2026-12-14T02:57:12.384Z",
+  "scrapedAt": "2026-12-15T09:11:12.295Z",
   "avis": "La version imprimée reste la version officielle (avis de l'Assemblée législative du Nouveau-Brunswick).",
   "count": 108,
   "bills": [
@@ -58,17 +58,18 @@
       "title": "Loi modifiant la Loi sur le financement de l’activité politique",
       "titleEn": "An Act to Amend the Political Process Financing Act",
       "titleFrOfficiel": true,
-      "status": "encours",
+      "status": "sanctionne",
       "step": 5,
-      "note": "Adopté en troisième lecture le 2026-12-11, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-12-11, awaiting Royal Assent",
+      "note": "Sanctionné le 2026-12-11",
+      "noteEn": "Received Royal Assent on 2026-12-11",
       "presentedOn": "2026-12-03",
       "lastActivity": "2026-12-11",
       "dates": {
         "premiere": "2026-12-03",
         "deuxieme": "2026-12-04",
         "comite": "2026-12-08",
-        "troisieme": "2026-12-11"
+        "troisieme": "2026-12-11",
+        "sanction": "2026-12-11"
       },
       "amende": true,
       "url": "https://www.legnb.ca/fr/législation/projets-de-loi/61/3/18/loi-modifiant-la-loi-sur-le-financement-de-la",
@@ -80,7 +81,7 @@
       "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-18.pdf",
       "summary": null,
       "summaryEn": null,
-      "_signature": "{\"dates\":{\"premiere\":\"2026-12-03\",\"deuxieme\":\"2026-12-04\",\"comite\":\"2026-12-08\",\"troisieme\":\"2026-12-11\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\",\"comite\":\"Passed\",\"troisieme\":\"Passed\"}}",
+      "_signature": "{\"dates\":{\"premiere\":\"2026-12-03\",\"deuxieme\":\"2026-12-04\",\"comite\":\"2026-12-08\",\"troisieme\":\"2026-12-11\",\"sanction\":\"2026-12-11\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\",\"comite\":\"Passed\",\"troisieme\":\"Passed\",\"sanction\":\"Received\"}}",
       "_fiche": {
         "type": "Government Bill",
         "typeFr": "Projet de loi d’initiative ministérielle",
@@ -101,17 +102,18 @@
       "title": "Loi concernant la Loi sur l’organisation judiciaire et la Loi sur la Cour des successions",
       "titleEn": "An Act Respecting the Judicature Act and the Probate Court Act",
       "titleFrOfficiel": true,
-      "status": "encours",
+      "status": "sanctionne",
       "step": 5,
-      "note": "Adopté en troisième lecture le 2026-12-11, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-12-11, awaiting Royal Assent",
+      "note": "Sanctionné le 2026-12-11",
+      "noteEn": "Received Royal Assent on 2026-12-11",
       "presentedOn": "2026-12-02",
       "lastActivity": "2026-12-11",
       "dates": {
         "premiere": "2026-12-02",
         "deuxieme": "2026-12-04",
         "comite": "2026-12-08",
-        "troisieme": "2026-12-11"
+        "troisieme": "2026-12-11",
+        "sanction": "2026-12-11"
       },
       "amende": false,
       "url": "https://www.legnb.ca/fr/législation/projets-de-loi/61/3/17/loi-concernant-la-loi-sur-lorganisation-judic",
@@ -123,7 +125,7 @@
       "presentationPdfUrl": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-17.pdf",
       "summary": null,
       "summaryEn": null,
-      "_signature": "{\"dates\":{\"premiere\":\"2026-12-02\",\"deuxieme\":\"2026-12-04\",\"comite\":\"2026-12-08\",\"troisieme\":\"2026-12-11\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\",\"comite\":\"Passed\",\"troisieme\":\"Passed\"}}",
+      "_signature": "{\"dates\":{\"premiere\":\"2026-12-02\",\"deuxieme\":\"2026-12-04\",\"comite\":\"2026-12-08\",\"troisieme\":\"2026-12-11\",\"sanction\":\"2026-12-11\"},\"issues\":{\"premiere\":\"Introduced\",\"deuxieme\":\"Passed\",\"comite\":\"Passed\",\"troisieme\":\"Passed\",\"sanction\":\"Received\"}}",
       "_fiche": {
         "type": "Government Bill",
         "typeFr": "Projet de loi d’initiative ministérielle",
