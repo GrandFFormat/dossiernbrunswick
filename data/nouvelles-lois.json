@@ -1,0 +1,721 @@
+{
+ "verifieLe": "2026-12-14",
+ "lois": [
+  {
+   "num": "51",
+   "sanction": "2026-06-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "Une nouvelle loi pour l’Association des agents immobiliers du Nouveau-Brunswick",
+    "texte": "La loi maintient l’Association des agents immobiliers du Nouveau-Brunswick, qui réglemente l’exercice des opérations immobilières à titre de profession pour protéger l’intérêt public. Elle remplace sa loi constitutive de 1994."
+   },
+   "en": {
+    "titre": "A new Act for the New Brunswick Real Estate Association",
+    "texte": "The Act continues the New Brunswick Real Estate Association, which regulates trading in real estate as a profession to protect the public interest. It replaces its 1994 incorporating Act."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/2/bills/Bill-51-e.htm"
+  },
+  {
+   "num": "50",
+   "sanction": "2026-06-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "Les infractions aux règlements des Premières Nations pourront être poursuivies devant les tribunaux provinciaux",
+    "texte": "La Loi sur la procédure applicable aux infractions provinciales s’appliquera à la poursuite des infractions prévues par un texte législatif d’une Première Nation, si ce texte le prévoit. Un constable spécial nommé par une Première Nation pour faire appliquer ses textes législatifs sera agent de la paix quand il agit à ce titre. Le juge qui inflige une amende pour une telle infraction ne pourra pas y ajouter le montant supplémentaire prévu par la Loi sur les services aux victimes."
+   },
+   "en": {
+    "titre": "Offences under First Nations laws can be prosecuted in provincial courts",
+    "texte": "The Provincial Offences Procedure Act will apply to the prosecution of offences under a First Nation law, if that law says so. A special constable appointed by a First Nation to enforce its laws will be a peace officer when acting in that role. A judge who fines someone for such an offence cannot add the surcharge under the Victim Services Act."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The whole Act, on a day to be fixed by proclamation"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/2/bills/Bill-50-e.htm"
+  },
+  {
+   "num": "49",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 26",
+    "en": "S.N.B. 2026, c. 26"
+   },
+   "fr": {
+    "titre": "Le taux provincial d’impôt foncier sera rajusté à la baisse quand les évaluations grimpent",
+    "texte": "Dès 2027, chaque taux provincial d’impôt foncier sera réduit par une formule quand l’assiette foncière augmente plus vite que l’indice des prix à la consommation et la valeur des nouvelles constructions. En 2027, les propriétaires dont le revenu imposable ne dépasse pas 35 000 $ auront droit à une allocation d’au plus 400 $, 300 $, 200 $ ou 100 $ selon leur revenu, indexée par la suite. Les gouvernements locaux devront expliquer toute hausse qui dépasse le stabilisateur de taux fixé par le ministre. Le délai d’appel d’une évaluation passera à 30 jours et l’avis d’évaluation peut être envoyé par voie électronique."
+   },
+   "en": {
+    "titre": "The provincial property tax rate will be adjusted down when assessments climb",
+    "texte": "From 2027, each provincial property tax rate will be reduced by a formula when the tax base grows faster than the Consumer Price Index and the value of new construction. In 2027, owners with a total taxable income of $35,000 or less will get an allowance of up to $400, $300, $200 or $100 depending on income, indexed after that. Local governments will have to explain any increase above the rate stabilizer set by the Minister. The deadline to appeal an assessment will become 30 days and assessment notices can be sent electronically."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Paragraphe 1(1) (avis d’évaluation électronique) et article 4 (taux provincial rajusté dès 2027), dès la sanction",
+     "en": "Subsection 1(1) (electronic assessment notices) and section 4 (provincial rate adjusted from 2027), on Royal Assent"
+    },
+    {
+     "date": null,
+     "fr": "Article 3 (stabilisateurs de taux des gouvernements locaux) : à une date fixée par proclamation (la version codifiée de la Loi sur la gouvernance locale à jour au 15 septembre 2026 l’intègre déjà)",
+     "en": "Section 3 (local government rate stabilizers): on a day to be fixed by proclamation (the Local Governance Act consolidation current to September 15, 2026 already includes it)"
+    },
+    {
+     "date": null,
+     "fr": "Paragraphes 1(2) et 1(3) (délais d’appel) et articles 2, 5 et 6 (subventions aux gouvernements locaux, allocation pour faible revenu) : à une date fixée par proclamation",
+     "en": "Subsections 1(2) and 1(3) (appeal deadlines) and sections 2, 5 and 6 (grants to local governments, low-income allowance): on a day to be fixed by proclamation"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.26"
+  },
+  {
+   "num": "48",
+   "sanction": "2026-06-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "Le gouvernement peut emprunter jusqu’à 3,1 milliards de dollars",
+    "texte": "Le lieutenant-gouverneur en conseil peut emprunter au plus 3 100 000 000 $, en plus des emprunts permis par d’autres lois. L’argent peut servir aux services publics, au paiement de dettes de la province ou au remboursement du Fonds consolidé et aux travaux publics autorisés par la Législature."
+   },
+   "en": {
+    "titre": "The government can borrow up to $3.1 billion",
+    "texte": "The Lieutenant-Governor in Council can borrow up to $3,100,000,000, on top of borrowing allowed by other Acts. The money can be used for the public service, to pay the province’s debts or reimburse the Consolidated Fund and for public works authorized by the Legislature."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/2/bills/Bill-48.pdf"
+  },
+  {
+   "num": "47",
+   "sanction": "2026-06-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "La Commission de l’énergie pourra trancher les plaintes des clients d’Énergie NB",
+    "texte": "La Commission de l’énergie et des services publics aura une surveillance générale sur la relation entre la Société d’énergie du Nouveau-Brunswick et ses consommateurs et pourra trancher leurs plaintes et questions. Elle pourra ordonner à la Société de modifier ses politiques relatives aux consommateurs ou d’en adopter et ordonner le paiement d’une somme. Après le 1er avril 2027, la Société ne pourra plus adopter ni modifier une telle politique sans l’approbation de la Commission. Le défenseur des consommateurs remplacera l’intervenant public dans les lois sur l’énergie et sera réputé partie à toute instance devant la Commission."
+   },
+   "en": {
+    "titre": "The Energy Board will be able to rule on NB Power customer complaints",
+    "texte": "The Energy and Utilities Board will have general supervision over the relationship between NB Power and its consumers and will be able to decide their complaints and questions. It will be able to order NB Power to change or adopt consumer-related policies and order the payment of an amount. After April 1, 2027, NB Power will not be able to adopt or change such a policy without the Board’s approval. The Consumer Advocate will replace the Public Intervener in the energy laws and will be deemed a party to every proceeding before the Board."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The whole Act, on a day to be fixed by proclamation"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/2/bills/Bill-47-e.htm"
+  },
+  {
+   "num": "46",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 23",
+    "en": "S.N.B. 2026, c. 23"
+   },
+   "fr": {
+    "titre": "Un défenseur des consommateurs d’énergie remplacera l’intervenant public",
+    "texte": "Le Bureau du défenseur des consommateurs du secteur énergétique défendra les consommateurs résidentiels et les petites entreprises devant la Commission de l’énergie et des services publics et aidera les consommateurs d’électricité, de gaz et de produits pétroliers. Le défenseur sera un avocat nommé par le lieutenant-gouverneur en conseil après une sélection au mérite, pour un mandat d’au plus cinq ans et au plus dix ans en tout. Son bureau sera à Saint John. La loi abroge la Loi sur l’intervenant public dans le secteur énergétique."
+   },
+   "en": {
+    "titre": "An energy consumer advocate will replace the Public Intervener",
+    "texte": "The Office of the Energy Sector Consumer Advocate will represent residential consumers and small businesses before the Energy and Utilities Board and help consumers of electricity, gas and petroleum products. The Advocate will be a lawyer appointed by the Lieutenant-Governor in Council after a merit-based selection, for terms of up to five years and no more than ten years in total. The office will be in Saint John. The Act repeals the Act Respecting a Public Intervener for the Energy Sector."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Articles 18 et 20, dès la sanction (budget initial à remettre à la Commission au plus tard le 1er septembre 2026 et perception des dépenses)",
+     "en": "Sections 18 and 20, on Royal Assent (initial budget due to the Board by September 1, 2026 and assessment of expenses)"
+    },
+    {
+     "date": null,
+     "fr": "Le reste de la loi, dont la création du Bureau : à une date fixée par proclamation",
+     "en": "The rest of the Act, including creating the Office: on a day to be fixed by proclamation"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.23"
+  },
+  {
+   "num": "45",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 22",
+    "en": "S.N.B. 2026, c. 22"
+   },
+   "fr": {
+    "titre": "Une nouvelle Loi sur les ressources minérales remplacera la Loi sur les mines",
+    "texte": "La Loi sur les ressources minérales remplacera la Loi sur les mines de 1985. Toutes les terres de la province restent ouvertes à la prospection et à l’enregistrement de claims, sauf celles que le ministre retire ou que fixe un règlement. Le prospecteur titulaire d’une licence enregistre ses claims dans un registre, moyennant un droit fixé par règlement. Le titulaire d’un bail minier devra mener un programme de remise en état et de réhabilitation de l’environnement approuvé par le ministre."
+   },
+   "en": {
+    "titre": "A new Mineral Resources Act will replace the Mining Act",
+    "texte": "The Mineral Resources Act will replace the 1985 Mining Act. All land in the province stays open for prospecting and registering mineral claims, except land the Minister withdraws or land set by regulation. A licensed prospector registers claims in a registry for a fee set by regulation. A mining lease holder will have to carry out an environmental reclamation and rehabilitation program approved by the Minister."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The whole Act, on a day to be fixed by proclamation"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.22"
+  },
+  {
+   "num": "44",
+   "sanction": "2026-06-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "Les lobbyistes devront déclarer chaque mois les élus et fonctionnaires qu’ils rencontrent",
+    "texte": "Un lobbyiste devra être inscrit au registre avant de faire du lobbyisme auprès d’un titulaire de charge publique et déclarer au commissaire, au plus tard 15 jours après la fin de chaque mois, le nom de la personne jointe, la date et le sujet de chaque communication. Le commissaire rédigera un code de conduite que les lobbyistes devront respecter et pourra enquêter de lui-même ou à la suite d’une plainte. S’il constate une contravention, il pourra publier le nom de la personne, lui interdire le lobbyisme pour au plus deux ans ou lui imposer une pénalité administrative fixée par règlement."
+   },
+   "en": {
+    "titre": "Lobbyists will have to report every month who they meet",
+    "texte": "A lobbyist will have to be registered before lobbying a public office holder and report to the Commissioner, no later than 15 days after the end of each month, the name of the person contacted, the date and the subject of each communication. The Commissioner will write a code of conduct lobbyists must follow and may investigate on their own initiative or after a complaint. After a finding of non-compliance, the Commissioner may publish the person’s name, ban them from lobbying for up to two years or impose an administrative penalty set by regulation."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation (les sanctions du commissaire n’auront effet qu’un an après l’entrée en vigueur de l’article qui les prévoit)",
+     "en": "The whole Act, on a day to be fixed by proclamation (the Commissioner’s sanctions take effect only one year after the section providing for them comes into force)"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/2/bills/Bill-44-e.htm"
+  },
+  {
+   "num": "43",
+   "sanction": "2026-06-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "Un permis sera exigé pour une affiche privée à moins de 150 m d’une route provinciale",
+    "texte": "Il faudra un permis du ministre pour exposer un panneau privé dans une aire réglementée, soit une bande de 150 m de largeur le long d’une route provinciale ou provinciale-municipale, sauf exemption par règlement. Le ministre pourra enlever sans délai une affiche dangereuse ou qui distrait les conducteurs et ordonner de modifier, de déplacer ou d’enlever une affiche illégale dans les 30 jours. Le ministre paiera les frais s’il fait déplacer une affiche légale, mais la personne visée paiera pour une affiche illégale. Ne pas respecter un avis sera une infraction qui se poursuit chaque jour."
+   },
+   "en": {
+    "titre": "A permit will be needed for private signs within 150 m of a provincial highway",
+    "texte": "A permit from the Minister will be required to display a privately owned sign in a regulated area, a strip 150 m wide along a provincial or provincial-municipal highway, unless a regulation exempts it. The Minister will be able to remove a hazardous or distracting sign without delay and order an unlawful sign changed, moved or removed within 30 days. The Minister will pay the costs of moving a lawful sign, but the person served pays for an unlawful one. Failing to comply with a notice will be an offence that continues each day."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The whole Act, on a day to be fixed by proclamation"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/2/bills/Bill-43-e.htm"
+  },
+  {
+   "num": "42",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 19",
+    "en": "S.N.B. 2026, c. 19"
+   },
+   "fr": {
+    "titre": "Les ordres professionnels peuvent obtenir des renseignements de protection de l’enfance pour une enquête",
+    "texte": "Des renseignements protégés par la Loi sur le bien-être des enfants et des jeunes et par la Loi sur les services à la famille peuvent être communiqués à un organisme de réglementation professionnelle. L’organisme doit être habilité par une loi privée de la Législature à recueillir des renseignements dans une enquête sur les services professionnels d’un de ses membres."
+   },
+   "en": {
+    "titre": "Professional regulators can obtain child protection information for an investigation",
+    "texte": "Information protected under the Child and Youth Well-Being Act and the Family Services Act can be disclosed to a professional regulatory body. The body must be authorized by a private Act of the Legislature to collect information in an investigation of professional services provided by one of its members."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.19"
+  },
+  {
+   "num": "41",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 18",
+    "en": "S.N.B. 2026, c. 18"
+   },
+   "fr": {
+    "titre": "Les municipalités peuvent produire de l’énergie propre et la vendre",
+    "texte": "Un gouvernement local peut construire ou exploiter une installation de production d’énergie propre, utiliser l’électricité, la vendre selon la Loi sur l’électricité ou vendre les attributs environnementaux, mais pas la distribuer à ses résidents. Il peut créer une personne morale à but lucratif pour le faire et les profits vont à son fonds de fonctionnement général pour des fins municipales. Le conseil doit annoncer son intention par résolution et peut déléguer ces pouvoirs à une commission de services régionaux."
+   },
+   "en": {
+    "titre": "Municipalities can produce and sell clean energy",
+    "texte": "A local government can build or operate a clean energy generation facility, use the electricity, sell it under the Electricity Act or sell the environmental attributes, but cannot distribute it to its residents. It can set up a for-profit corporation to do so and the profits go to its general operating fund for municipal purposes. Council must state its intention by resolution and may delegate these powers to a regional service commission."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.18"
+  },
+  {
+   "num": "40",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 17",
+    "en": "S.N.B. 2026, c. 17"
+   },
+   "fr": {
+    "titre": "Les patients doivent être avisés des incidents qui leur causent un préjudice",
+    "texte": "L’organisme de soins de santé doit aviser le patient dès que possible et lui dévoiler les faits et les soins requis quand un incident lié à sa sécurité lui a causé un préjudice ou présente un risque continu. Il doit mener un examen de la qualité après un événement critique ou un événement touchant plusieurs patients. Il doit aussi aviser le ministre de la Santé d’un incident qui menace la sécurité publique ou la confiance du public et le ministre peut retenir le financement d’un organisme qui ne respecte pas la loi. Un comité consultatif provincial sur la qualité des soins et la sécurité des patients est créé."
+   },
+   "en": {
+    "titre": "Patients must be told about incidents that harm them",
+    "texte": "A health care organization must notify a patient as soon as possible and disclose the facts and the care they need when a patient safety incident harmed them or creates an ongoing risk. It must conduct a quality review after a critical event or a multiple-patient event. It must also notify the Minister of Health of an incident that threatens public safety or public confidence and the Minister may withhold funding from an organization that does not comply. A provincial Quality of Care and Patient Safety Advisory Committee is created."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction, sauf les deux règles qui suivent",
+     "en": "The whole Act, on Royal Assent, except the two rules below"
+    },
+    {
+     "date": "2027-04-01",
+     "fr": "Transmission par les régies régionales de la santé de renseignements de surveillance à l’Institut canadien d’information sur la santé",
+     "en": "Regional health authorities disclose surveillance information to the Canadian Institute for Health Information"
+    },
+    {
+     "date": "2027-12-01",
+     "fr": "Transmission de renseignements de surveillance à l’Institut pour la sécurité des médicaments aux patients du Canada",
+     "en": "Disclosure of surveillance information to the Institute for Safe Medication Practices Canada"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.17"
+  },
+  {
+   "num": "39",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 16",
+    "en": "S.N.B. 2026, c. 16"
+   },
+   "fr": {
+    "titre": "Crédit d’impôt aux investisseurs : jusqu’à 1 million investi dans un secteur stratégique",
+    "texte": "Un particulier a droit à un crédit d’impôt de 50 % sur au plus 250 000 $ investis dans une petite entreprise admissible, ou sur au plus 1 000 000 $ si l’entreprise exerce ses activités dans un secteur stratégique fixé par règlement. Pour une corporation ou une fiducie, le crédit est de 25 % sur au plus 500 000 $, ou 1 000 000 $ dans un secteur stratégique. Les débentures convertibles en actions deviennent admissibles. Ces règles s’appliquent depuis le 17 mars 2026, avant même la sanction."
+   },
+   "en": {
+    "titre": "Investor tax credit: up to $1 million invested in a strategic sector",
+    "texte": "An individual can get a 50% tax credit on up to $250,000 invested in an eligible small business, or on up to $1,000,000 if the business is in a strategic sector set by regulation. For a corporation or trust, the credit is 25% on up to $500,000, or $1,000,000 in a strategic sector. Convertible debentures become eligible. These rules apply from March 17, 2026, before Royal Assent."
+   },
+   "etapes": [
+    {
+     "date": "2026-03-17",
+     "fr": "La plus grande partie de la loi, réputée en vigueur le 17 mars 2026 (effet rétroactif, la loi a été sanctionnée le 12 juin 2026)",
+     "en": "Most of the Act, deemed in force on March 17, 2026 (retroactive, the Act received Royal Assent on June 12, 2026)"
+    },
+    {
+     "date": null,
+     "fr": "Paragraphes 2(8), 2(11), 2(16), 2(19), 2(22), 2(23), 2(29) à 2(32) et 2(34), alinéas 2(12)b), 2(15)c) et 2(33)b) et article 3 (dont les pénalités administratives de 240 $ à 10 200 $) : à une date fixée par proclamation (la version codifiée à jour au 4 août 2026 les intègre déjà)",
+     "en": "Subsections 2(8), 2(11), 2(16), 2(19), 2(22), 2(23), 2(29) to 2(32) and 2(34), paragraphs 2(12)(b), 2(15)(c) and 2(33)(b) and section 3 (including administrative penalties of $240 to $10,200): on a day to be fixed by proclamation (the consolidation current to August 4, 2026 already includes them)"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.16"
+  },
+  {
+   "num": "38",
+   "sanction": "2026-06-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "Le budget 2026-2027 : 14,5 milliards de dollars de crédits",
+    "texte": "Crédits votés : au plus 14 544 369 000 $ pour l’exercice du 1er avril 2026 au 31 mars 2027, selon le Budget principal et le Budget d’immobilisations. Au compte ordinaire, le ministère de la Santé reçoit 4 801 268 000 $, l’Éducation et le Développement de la petite enfance 2 230 558 000 $ et le Développement social 2 012 195 000 $. Les Transports et l’Infrastructure reçoivent 1 101 173 000 $ en immobilisations."
+   },
+   "en": {
+    "titre": "The 2026-2027 budget: $14.5 billion in spending",
+    "texte": "Votes passed: up to $14,544,369,000 for the fiscal year from April 1, 2026 to March 31, 2027, based on the Main Estimates and the Capital Estimates. In the ordinary account, Health gets $4,801,268,000, Education and Early Childhood Development $2,230,558,000 and Social Development $2,012,195,000. Transportation and Infrastructure gets $1,101,173,000 in capital."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/2/bills/Bill-38-e.htm"
+  },
+  {
+   "num": "37",
+   "sanction": "2026-06-12",
+   "chapitre": "",
+   "fr": {
+    "titre": "121,5 millions de dollars de plus pour l’exercice 2024-2025",
+    "texte": "Crédits votés : au plus 121 503 446,55 $ de plus pour l’exercice du 1er avril 2024 au 31 mars 2025, selon le Budget supplémentaire, volume 2. La plus grande part va au gouvernement général (61 097 114,24 $) et au ministère de la Santé (57 618 528,13 $)."
+   },
+   "en": {
+    "titre": "$121.5 million more for the 2024-2025 fiscal year",
+    "texte": "Votes passed: up to $121,503,446.55 more for the fiscal year from April 1, 2024 to March 31, 2025, based on the Supplementary Estimates, Volume 2. Most goes to General Government ($61,097,114.24) and the Department of Health ($57,618,528.13)."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/2/bills/Bill-37-e.htm"
+  },
+  {
+   "num": "36",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 13",
+    "en": "S.N.B. 2026, c. 13"
+   },
+   "fr": {
+    "titre": "Les policiers peuvent recevoir les affidavits dans les dossiers de suspension du permis",
+    "texte": "Pour l’application des articles 310.04 et 310.06 de la Loi sur les véhicules à moteur, qui touchent la suspension administrative du permis, les agents de la paix, les policiers nommés en vertu de la Loi sur la police et les membres de la GRC sont d’office commissaires à la prestation des serments."
+   },
+   "en": {
+    "titre": "Police can take affidavits in licence suspension files",
+    "texte": "For sections 310.04 and 310.06 of the Motor Vehicle Act, which deal with administrative licence suspensions, peace officers, police officers appointed under the Police Act and RCMP members are commissioners for taking affidavits by virtue of their office."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.13",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/M-17",
+     "fr": "La Loi sur les véhicules à moteur qu’elle modifie",
+     "en": "The Motor Vehicle Act it amends"
+    }
+   ]
+  },
+  {
+   "num": "35",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 12",
+    "en": "S.N.B. 2026, c. 12"
+   },
+   "fr": {
+    "titre": "Impôt d’homologation : 200 $ jusqu’à 20 000 $, puis 5 $ ou 15 $ par tranche de 1 000 $",
+    "texte": "L’impôt payé par une succession pour obtenir des lettres d’homologation ou d’administration est de 200 $ si sa valeur ne dépasse pas 20 000 $. Entre 20 000 $ et 100 000 $, il est de 200 $ plus 5 $ par tranche ou fraction de 1 000 $ au-delà de 20 000 $. Au-delà de 100 000 $, il est de 600 $ plus 15 $ par tranche ou fraction de 1 000 $ au-delà de 100 000 $."
+   },
+   "en": {
+    "titre": "Probate tax: $200 up to $20,000, then $5 or $15 per $1,000",
+    "texte": "The tax an estate pays for letters probate or letters of administration is $200 if the estate is worth $20,000 or less. Between $20,000 and $100,000, it is $200 plus $5 per $1,000 or part of $1,000 above $20,000. Above $100,000, it is $600 plus $15 per $1,000 or part of $1,000 above $100,000."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.12"
+  },
+  {
+   "num": "34",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 11",
+    "en": "S.N.B. 2026, c. 11"
+   },
+   "fr": {
+    "titre": "Pesée des camions : le véhicule est identifié par son NIV et sa plaque",
+    "texte": "Le certificat de pesée d’un technicien qualifié fait preuve qu’il s’agit du véhicule visé par l’infraction s’il porte le même numéro d’identification et le même numéro de plaque d’immatriculation. Les brocanteurs doivent aussi noter le numéro d’identification et le numéro de plaque d’immatriculation des véhicules, au lieu du seul numéro d’immatriculation."
+   },
+   "en": {
+    "titre": "Truck weighing: the vehicle is identified by its VIN and plate",
+    "texte": "A qualified technician’s weighing certificate is evidence that it concerns the vehicle in the alleged offence if the vehicle bears the same vehicle identification number and the same registration plate number. Salvage dealers must also record the vehicle identification number and the registration plate number, instead of the registration number alone."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.11",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/H-5",
+     "fr": "La Loi sur la voirie qu’elle modifie",
+     "en": "The Highway Act it amends"
+    }
+   ]
+  },
+  {
+   "num": "33",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 10",
+    "en": "S.N.B. 2026, c. 10"
+   },
+   "fr": {
+    "titre": "Les gens de métier certifiés ailleurs au Canada sont reconnus au N.-B.",
+    "texte": "Une personne qui détient un titre équivalent à un certificat d’aptitude ou à un diplôme d’apprentissage d’une autre province ou d’un territoire est réputée détenir le titre du N.-B. si elle respecte les normes fixées par la Commission dans un arrêté. L’inscription comme apprenti coûte 0 $ pour une personne déjà inscrite comme apprentie ailleurs au Canada (25 $ pour les autres) et l’évaluation de sa formation pour obtenir des crédits est gratuite. Un agent d’éducation et de conformité peut délivrer un ordre d’observation, puis infliger une amende administrative s’il n’est pas respecté."
+   },
+   "en": {
+    "titre": "Tradespeople certified elsewhere in Canada are recognized in N.B.",
+    "texte": "A person who holds a credential equivalent to a certificate of qualification or diploma of apprenticeship from another province or territory is deemed to hold the N.B. credential if they meet the standards set by the Board in an order. Registering as an apprentice costs $0 for someone already registered as an apprentice elsewhere in Canada ($25 for others) and assessing their training for credits is free. An education and compliance officer can issue a compliance order, then impose an administrative penalty if it is not followed."
+   },
+   "etapes": [
+    {
+     "date": "2026-09-01",
+     "fr": "Toute la loi, le 1er septembre 2026",
+     "en": "The whole Act, on September 1, 2026"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.10"
+  },
+  {
+   "num": "32",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 9",
+    "en": "S.N.B. 2026, c. 9"
+   },
+   "fr": {
+    "titre": "Retraite obligatoire à 75 ans pour les adjudicateurs",
+    "texte": "Les adjudicateurs nommés en vertu de la Loi sur l’organisation judiciaire doivent prendre leur retraite à 75 ans."
+   },
+   "en": {
+    "titre": "Mandatory retirement at 75 for adjudicators",
+    "texte": "Adjudicators appointed under the Judicature Act must retire at age 75."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.9"
+  },
+  {
+   "num": "31",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 8",
+    "en": "S.N.B. 2026, c. 8"
+   },
+   "fr": {
+    "titre": "Un nouveau processus de plaintes contre les juges de la Cour provinciale et les adjudicateurs",
+    "texte": "Toute personne peut porter plainte au registraire, par la poste ou par courriel, contre un juge à la Cour provinciale ou un adjudicateur pour inconduite, manquement à ses devoirs ou incapacité. Le registraire examine la plainte dans les 20 jours ouvrables et peut la rejeter si elle est frivole ou vexatoire, sans fondement ou mal appuyée. Sinon, un juge du comité des plaintes l’examine et un comité d’enquête peut tenir une audience. Les sanctions vont de la réprimande aux excuses jusqu’à la recommandation de révoquer la nomination, que le lieutenant-gouverneur en conseil doit alors suivre."
+   },
+   "en": {
+    "titre": "A new complaints process for Provincial Court judges and adjudicators",
+    "texte": "Anyone can file a complaint with the Registrar, by mail or email, against a Provincial Court judge or an adjudicator for misconduct, neglect of duty or inability to perform their duties. The Registrar reviews it within 20 business days and may dismiss it if it is frivolous or vexatious, without merit or not supported by enough evidence. Otherwise, a judge on the complaints committee reviews it and an inquiry panel may hold a hearing. Sanctions range from a reprimand or an apology to a recommendation that the appointment be revoked, which the Lieutenant-Governor in Council must then follow."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.8"
+  },
+  {
+   "num": "30",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 7",
+    "en": "S.N.B. 2026, c. 7"
+   },
+   "fr": {
+    "titre": "Le curateur public pourra régler les successions jusqu’à 25 000 $ sans ordonnance",
+    "texte": "Le curateur public pourra administrer une succession sans être nommé par ordonnance de la Cour des successions si sa valeur homologuée ne dépasse pas 25 000 $, au lieu de 3 000 $. Il pourra aussi remettre au représentant personnel les biens d’une personne décédée sur présentation d’une copie authentique du testament quand ces biens valent au plus 25 000 $."
+   },
+   "en": {
+    "titre": "The Public Trustee will handle estates up to $25,000 without a court order",
+    "texte": "The Public Trustee will be able to administer an estate without a Probate Court order if its probate value does not exceed $25,000, up from $3,000. The Public Trustee will also be able to hand a deceased person’s property to the personal representative on an authentic copy of the will when the property is worth $25,000 or less."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation (la version codifiée à jour au 16 juillet 2026 intègre déjà ces modifications)",
+     "en": "The whole Act, on a day to be fixed by proclamation (the consolidation current to July 16, 2026 already includes these changes)"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.7",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/P-17.1",
+     "fr": "La Loi sur la Cour des successions qu’elle modifie",
+     "en": "The Probate Court Act it amends"
+    },
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/P-26.5",
+     "fr": "La Loi sur le curateur public qu’elle modifie",
+     "en": "The Public Trustee Act it amends"
+    }
+   ]
+  },
+  {
+   "num": "29",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 6",
+    "en": "S.N.B. 2026, c. 6"
+   },
+   "fr": {
+    "titre": "Des règles claires pour savoir quand un tribunal du N.-B. peut entendre une cause",
+    "texte": "La loi fixe les seuls cas où la Cour du Banc du Roi, la Cour des successions et la Cour des petites créances ont compétence territoriale, par exemple si le défendeur réside habituellement au N.-B. ou s’il existe un lien réel et substantiel entre le N.-B. et les faits. Un tribunal sans compétence pourra quand même entendre l’affaire s’il n’existe aucun autre tribunal où intenter l’action ou si on ne peut raisonnablement l’exiger. La Cour du Banc du Roi pourra demander à un tribunal d’une autre province ou d’un autre pays d’accepter le transfert d’une instance ou accepter elle-même un transfert."
+   },
+   "en": {
+    "titre": "Clear rules on when an N.B. court can hear a case",
+    "texte": "The Act sets out the only cases where the Court of King’s Bench, the Probate Court and the Small Claims Court have territorial competence, for example when the defendant is ordinarily resident in N.B. or there is a real and substantial connection between N.B. and the facts. A court without territorial competence may still hear the case if there is no other court where it can be brought or that cannot reasonably be required. The Court of King’s Bench will be able to ask a court in another province or country to accept the transfer of a case or accept a transfer itself."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The whole Act, on a day to be fixed by proclamation"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.6"
+  },
+  {
+   "num": "28",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 5",
+    "en": "S.N.B. 2026, c. 5"
+   },
+   "fr": {
+    "titre": "Les jugements et les ordonnances de protection des autres provinces s’appliquent au N.-B.",
+    "texte": "Depuis le 1er décembre 2026, un jugement civil d’une autre province ou d’un territoire peut être enregistré auprès d’un greffier de la Cour du Banc du Roi, puis exécuté comme un jugement de cette cour. Une ordonnance civile de protection canadienne, par exemple l’interdiction de s’approcher d’une personne ou de communiquer avec elle, est réputée être une ordonnance de la Cour du Banc du Roi et la police du N.-B. peut la faire respecter même sans enregistrement. Un jugement contre un résident du N.-B. qui n’a pas pris part à l’instance ne peut pas être enregistré s’il porte sur un contrat de consommation au N.-B. ou sur un emploi au N.-B. La loi remplace la Loi sur les jugements canadiens."
+   },
+   "en": {
+    "titre": "Judgments and protection orders from other provinces now apply in N.B.",
+    "texte": "Since December 1, 2026, a civil judgment from another province or territory can be registered with a clerk of the Court of King’s Bench and then enforced as a judgment of that court. A Canadian civil protection order, such as an order not to approach or contact a person, is deemed an order of the Court of King’s Bench and N.B. police can enforce it even if it is not registered. A judgment against an N.B. resident who did not take part in the case cannot be registered if it enforces a consumer contract in N.B. or an employment contract for work in N.B. The Act replaces the Canadian Judgments Act."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-01",
+     "fr": "Toute la loi, proclamée en vigueur le 1er décembre 2026",
+     "en": "The whole Act, proclaimed in force on December 1, 2026"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.5",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/2026,%20c.5",
+     "fr": "La version codifiée, qui note l’entrée en vigueur du 1er décembre 2026",
+     "en": "The consolidated version, which notes the December 1, 2026 commencement"
+    }
+   ]
+  },
+  {
+   "num": "27",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 4",
+    "en": "S.N.B. 2026, c. 4"
+   },
+   "fr": {
+    "titre": "Plus aucun délai pour poursuivre après une agression sexuelle ou une violence entre partenaires",
+    "texte": "Il n’y a plus de délai de prescription pour réclamer des dommages-intérêts pour atteinte directe, voie de fait ou batterie quand l’acte est de nature sexuelle. C’est aussi le cas si la victime avait une relation personnelle intime avec le défendeur ou dépendait de lui sur le plan financier, affectif ou physique. La règle vaut aussi pour les actes passés et fait renaître le droit des personnes dont la poursuite avait été rejetée pour la seule raison que le délai était expiré. Elle ne vise pas une réclamation déjà réglée par une entente qui lie les parties ni une réclamation rejetée pour un autre motif sans appel possible."
+   },
+   "en": {
+    "titre": "No more time limit to sue over sexual assault or intimate partner violence",
+    "texte": "There is no longer a limitation period for a claim for damages for trespass to the person, assault or battery when the act is of a sexual nature. The same applies if the victim was in an intimate personal relationship with the defendant or was financially, emotionally or physically dependent on them. The rule also covers past acts and revives the right of people whose case was dismissed only because the time limit had expired. It does not apply to a claim already settled by a binding settlement or to a claim dismissed on other grounds with no appeal left."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction (elle s’applique aussi aux actes commis avant)",
+     "en": "The whole Act, on Royal Assent (it also applies to acts that happened before)"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.4"
+  },
+  {
+   "num": "26",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 3",
+    "en": "S.N.B. 2026, c. 3"
+   },
+   "fr": {
+    "titre": "Congé sans solde de 27 semaines pour une maladie ou une blessure de longue durée",
+    "texte": "L’employeur doit accorder au salarié qui le demande un congé sans solde d’au plus 27 semaines par période de 52 semaines en cas de maladie ou de blessure de longue durée. Le salarié doit travailler pour cet employeur depuis plus de 90 jours consécutifs. Le congé se prend par tranches d’au moins une semaine et l’employeur peut exiger un certificat d’un médecin, d’une infirmière praticienne ou d’une sage-femme. Au retour, le salarié reprend son poste ou un poste équivalent sans baisse de salaire ni perte des avantages accumulés."
+   },
+   "en": {
+    "titre": "27 weeks of unpaid leave for long-term illness or injury",
+    "texte": "Employers must grant an employee, on request, up to 27 weeks of unpaid leave in any 52-week period for long-term illness or injury. The employee must have worked for the employer for more than 90 continuous days. The leave is taken in periods of at least one week and the employer may require a certificate from a medical practitioner, nurse practitioner or midwife. On return, the employee gets the same or an equivalent position with no cut in pay or loss of accrued benefits."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.3"
+  },
+  {
+   "num": "25",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 2",
+    "en": "S.N.B. 2026, c. 2"
+   },
+   "fr": {
+    "titre": "Les étudiantes sages-femmes auront leur propre registre",
+    "texte": "La loi crée un registre des étudiantes sages-femmes inscrites à un programme d’une école de sages-femmes approuvée. Seules les personnes inscrites pourront se présenter comme « étudiante sage-femme » et elles travailleront sous la supervision directe d’une sage-femme en exercice actif. La pratique de sage-femme comprendra les soins de santé reproductive, la grossesse, l’accouchement, le post-partum et les accouchements vaginaux à faible risque. Le conseil de l’Ordre passera de 7 membres à au plus 10 membres, dont une à quatre personnes du public."
+   },
+   "en": {
+    "titre": "Student midwives get their own register",
+    "texte": "The Act creates a student register for people enrolled in a midwifery program at an approved school of midwives. Only registered students will be able to call themselves a “student midwife” and they will work under the direct supervision of a midwife in active practice. The practice of midwifery will cover reproductive health care, pregnancy, labour, the postpartum period and low-risk vaginal deliveries. The Council will grow from 7 members to up to 10 members, including one to four lay persons."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The whole Act, on a day to be fixed by proclamation"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.2"
+  },
+  {
+   "num": "24",
+   "sanction": "2026-06-12",
+   "chapitre": {
+    "fr": "L.N.-B. 2026, ch. 1",
+    "en": "S.N.B. 2026, c. 1"
+   },
+   "fr": {
+    "titre": "Le salaire doit figurer dans les offres d’emploi",
+    "texte": "Depuis le 12 juin 2026, l’employeur doit indiquer dans toute nouvelle offre d’emploi publique ou interne le salaire ou la fourchette de salaire attendus pour le poste. Il ne peut pas demander à une personne candidate l’historique de sa rémunération ni en tenir compte. Les employeurs de 50 salariés ou plus devront déposer chaque année un rapport sur la transparence salariale, à compter du 31 mars 2028 pour la fonction publique, de 2029 pour 100 salariés ou plus et de 2030 pour 50 à 99 salariés. Il sera aussi interdit de punir un salarié qui parle de sa rémunération ou de lui faire signer une entente de confidentialité à ce sujet."
+   },
+   "en": {
+    "titre": "Job postings must show the pay",
+    "texte": "Since June 12, 2026, employers must include the expected hourly wage or salary, or its range, in every new public or internal job posting. They cannot ask applicants for their compensation history or rely on it. Employers with 50 or more employees will have to file an annual pay transparency report, starting March 31, 2028 for the public service, 2029 for 100 or more employees and 2030 for 50 to 99 employees. It will also be prohibited to punish an employee for discussing pay or to make them sign a non-disclosure agreement about it."
+   },
+   "etapes": [
+    {
+     "date": "2026-06-12",
+     "fr": "Articles 1 à 5, 9 et 20 à 22, dès la sanction (dont le salaire dans les offres d’emploi)",
+     "en": "Sections 1 to 5, 9 and 20 to 22, on Royal Assent (including pay in job postings)"
+    },
+    {
+     "date": null,
+     "fr": "Articles 6 à 8 et 10 à 19 (rapports annuels, protection contre les représailles, inspecteurs, pénalités et infractions) : à une date fixée par proclamation",
+     "en": "Sections 6 to 8 and 10 to 19 (annual reports, protection from reprisal, inspectors, penalties and offences): on a day to be fixed by proclamation"
+    }
+   ],
+   "source": "https://laws.gnb.ca/en/document/as/2026,%20c.1"
+  }
+ ]
+}
