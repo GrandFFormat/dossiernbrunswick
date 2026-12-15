@@ -173,10 +173,19 @@ async function main() {
   console.log(`${liste.length} Journaux de la ${leg}e législature (${liste.filter((j) => !cache.journaux[j.url]).length} nouveaux, lus un toutes les dix secondes)`);
 
   const illisibles = [];
+  // Brisés à la source (option A de Martin, 15 déc. 2026) : un PDF publié coupé par legnb.ca, sans
+  // sa fin (« %%EOF »), comme 13261117e.pdf (séance du 17 nov. 2026). On le réessaie chaque jour,
+  // mais il ne met plus le robot en rouge à lui seul ; toute autre lecture ratée, oui.
+  const brises = [];
   for (const j of liste) {
     if (cache.journaux[j.url]) continue;
-    const texte = await extraireTexte(await lire(j.url, { binaire: true }), j.fichier);
-    if (!texte) { illisibles.push(j.fichier); console.error(`  ${j.fichier} ILLISIBLE`); continue; }
+    const octets = await lire(j.url, { binaire: true });
+    const texte = await extraireTexte(octets, j.fichier);
+    if (!texte) {
+      const fin = Buffer.from(octets).subarray(-2048).toString("latin1");
+      if (!fin.includes("%%EOF")) { brises.push(j.fichier); console.warn(`  ${j.fichier} BRISÉ À LA SOURCE (PDF coupé sur legnb.ca) — réessayé demain`); continue; }
+      illisibles.push(j.fichier); console.error(`  ${j.fichier} ILLISIBLE`); continue;
+    }
     cache.journaux[j.url] = { ...j, votes: lireVotes(texte) };
     console.log(`  ${j.fichier}  séance ${String(j.seance).padStart(2)}  ${j.date}  ${cache.journaux[j.url].votes.length} vote(s)`);
   }
@@ -236,6 +245,7 @@ async function main() {
     note: 'Votes nominatifs lus dans les Journaux de l\'Assemblée législative du Nouveau-Brunswick. La plupart des projets de loi y sont adoptés de vive voix : l\'absence de vote nominatif ne veut pas dire « unanime ».',
     journauxLus: Object.keys(cache.journaux).length,
     journauxIllisibles: illisibles,
+    journauxBrisesALaSource: brises,
     votesNonPublies: rejetes,
     count: votes.length,
     votes,
@@ -243,6 +253,7 @@ async function main() {
 
   console.log(`${votes.length} votes nominatifs écrits dans ${OUT_PATH} — ${votes.filter((v) => v.billNum).length} sur un projet de loi`);
   if (rejetes.length) { console.log(`  ⚠ ${rejetes.length} vote(s) NON publié(s) :`); for (const r of rejetes) console.log(`    ${r}`); }
+  if (brises.length) console.warn(`  ⚠ Journaux brisés à la source (pas une panne du robot) : ${brises.join(", ")}`);
   if (illisibles.length) { console.error(`  ✗ Journaux illisibles : ${illisibles.join(', ')}`); process.exitCode = 1; }
 }
 
