@@ -1,5 +1,5 @@
 {
- "luLe": "2026-12-03T08:22:21.732Z",
+ "luLe": "2026-12-15T12:14:14.422Z",
  "modele": "claude-sonnet-5",
  "versionConsigne": 1,
  "legislature": 61,
@@ -3410,6 +3410,178 @@
    "modele": "claude-sonnet-5",
    "faitLe": "2026-12-03T08:22:21.731Z",
    "relu": "2026-12-03 (Hugo, contre le texte officiel)"
+  },
+  "61-3-19-fr": {
+   "numero": "61-3-19",
+   "langue": "fr",
+   "puces": [
+    "Autorise un déblocage supplémentaire de 285 000 000 $ du Fonds consolidé pour l'exercice 2026-2027",
+    "Le ministère du Développement social reçoit 165 000 000 $ de plus",
+    "Le ministère de la Santé reçoit 79 000 000 $ de plus",
+    "Le ministère des Transports et de l'Infrastructure reçoit 30 000 000 $ de plus",
+    "Le ministère de la Justice et de la Sécurité publique reçoit 11 000 000 $ de plus",
+    "Ces sommes couvrent des dépenses non prévues au budget initial du 1er avril 2026 au 31 mars 2027"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|b0facdd36593dc5c",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:13:48.230Z"
+  },
+  "61-3-19-en": {
+   "numero": "61-3-19",
+   "langue": "en",
+   "puces": [
+    "Authorizes up to $285,000,000 in extra spending from the Consolidated Fund for 2026-2027",
+    "Covers public service expenses not already provided for, from April 1, 2026 to March 31, 2027",
+    "Department of Health receives an additional $79,000,000",
+    "Department of Justice and Public Safety receives an additional $11,000,000",
+    "Department of Social Development receives an additional $165,000,000",
+    "Department of Transportation and Infrastructure receives an additional $30,000,000",
+    "Spending must follow the votes set out in Supplementary Estimates, Volume 1"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|301ba1a297f47252",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:13:50.789Z"
+  },
+  "61-3-18-fr": {
+   "numero": "61-3-18",
+   "langue": "fr",
+   "puces": [
+    "Seuls les particuliers résidant habituellement au Nouveau-Brunswick peuvent verser une contribution politique",
+    "Les plafonds de contribution augmentent de 50 $ chaque 1er janvier à compter de 2027",
+    "Nouvelles règles sur les dépenses publicitaires engagées en dehors des périodes électorales et leur autorisation obligatoire",
+    "Les annonces liées aux courses à la direction ou à l'investiture doivent indiquer qui a autorisé leur diffusion",
+    "Nouvelle infraction pour qui tente d'influencer un vote par des dons, promesses ou menaces lors d'une course à la direction ou à l'investiture",
+    "Création d'un relevé du nombre d'électeurs basé sur le registre des électeurs pour les élections générales programmées",
+    "Précisions sur le calcul des dépenses électorales selon l'année civile plutôt que la période électorale"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a6f14d4d30d5bfd9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:13:54.528Z"
+  },
+  "61-3-18-en": {
+   "numero": "61-3-18",
+   "langue": "en",
+   "puces": [
+    "Only individuals ordinarily resident in New Brunswick may make political contributions",
+    "Contribution limits will automatically rise by $50 every January 1 starting in 2027",
+    "New rules require authorization statements to appear on political, leadership and nomination advertisements",
+    "Fundraising activity expenses are excluded from election expense and advertising limit calculations",
+    "Creates new offences for bribing or threatening voters in leadership or nomination contests",
+    "Sets new process for determining elector numbers using a register of electors for scheduled general elections",
+    "Clarifies and expands exemptions for meeting notices, newsletters and seasonal greeting expenses"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|1f96c2cc5ade6c42",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:13:57.488Z"
+  },
+  "61-3-17-fr": {
+   "numero": "61-3-17",
+   "langue": "fr",
+   "puces": [
+    "Change la façon de nommer les registraires adjoints des tribunaux, désormais selon la Loi sur la Fonction publique",
+    "Retire au lieutenant-gouverneur en conseil le pouvoir de nommer les greffiers de la Cour du Banc du Roi",
+    "Retire au lieutenant-gouverneur en conseil le pouvoir de nommer les administrateurs de la Division de la famille",
+    "Applique le même changement aux greffiers de la Cour des successions",
+    "Les personnes déjà nommées à ces postes gardent leur poste, sans nouvelle nomination requise"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|31b50b1db7f3714c",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:14:00.082Z"
+  },
+  "61-3-17-en": {
+   "numero": "61-3-17",
+   "langue": "en",
+   "puces": [
+    "Changes how deputy registrars of the Court of King's Bench are appointed, using the Civil Service Act instead of Cabinet",
+    "Clerks for each judicial district of the Trial Division will now be appointed under the Civil Service Act, not by Cabinet",
+    "Administrators for each judicial district of the Family Division will now be appointed under the Civil Service Act, not by Cabinet",
+    "Probate Court clerks for each judicial district will also be appointed under the Civil Service Act instead of by Cabinet",
+    "People already serving as deputy registrars, clerks, or administrators keep their positions under the new appointment rules"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|88bdf120006baeec",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:14:02.863Z"
+  },
+  "61-3-20-fr": {
+   "numero": "61-3-20",
+   "langue": "fr",
+   "puces": [
+    "La taxe sur l'essence est suspendue pour les trois premiers mois suivant l'entrée en vigueur de la loi",
+    "La taxe sur le carburant diesel est aussi suspendue durant cette même période de trois mois",
+    "Après ce délai, la taxe reste suspendue si le prix du pétrole dépasse un seuil fixé par règlement",
+    "Ce seuil est basé sur la moyenne des prix du pétrole Brent sur 20 jours avant chaque trimestre",
+    "Le gouvernement pourra fixer par règlement le montant précis qui déclenche la suspension de la taxe"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|14fb7f51ca44e763",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:14:05.445Z"
+  },
+  "61-3-20-en": {
+   "numero": "61-3-20",
+   "langue": "en",
+   "puces": [
+    "Consumers pay no gasoline tax for three months after this section takes effect",
+    "Consumers pay no diesel fuel tax for three months after this section takes effect",
+    "After that period, gasoline tax is suspended again if oil prices reach a set threshold",
+    "Diesel tax is similarly suspended if oil prices reach a set threshold after the initial period",
+    "Oil price threshold is based on average Europe Brent spot prices over 20 trading days",
+    "Cabinet gains power to set by regulation the oil price triggering these tax suspensions"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|6293ba880ae0cd6c",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:14:07.721Z"
+  },
+  "61-3-21-fr": {
+   "numero": "61-3-21",
+   "langue": "fr",
+   "puces": [
+    "Oblige le ministre des Finances à déposer un plan pour rétablir l'équilibre budgétaire dans les 60 jours suivant l'entrée en vigueur de la loi",
+    "Chaque budget doit inclure un plan actualisé précisant l'exercice où les recettes égaleront les charges",
+    "Si le déficit dépasse la cible prévue, le ministre doit expliquer les raisons et les mesures correctives",
+    "Les rapports trimestriels doivent détailler tout dépassement de plus de dix millions de dollars par ministère",
+    "Limite la croissance des charges de programme selon la croissance démographique et l'inflation, à partir du budget 2027-2028",
+    "Tous les documents prévus par la loi doivent être publiés en ligne le jour de leur dépôt",
+    "Le ministre doit réviser la loi et déposer un rapport dans les cinq ans suivant son entrée en vigueur"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|328ca299fa17dbd6",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:14:11.365Z"
+  },
+  "61-3-21-en": {
+   "numero": "61-3-21",
+   "langue": "en",
+   "puces": [
+    "Requires the Finance Minister to table a plan within 60 days to return to a balanced budget",
+    "Plan must set the target year for balance, yearly deficit targets and spending control measures",
+    "Each budget must include an updated balanced-budget plan and explain any delays or missed deficit targets",
+    "Minister must appear before a legislative committee to answer questions on overspending statements if requested",
+    "Requires quarterly reports listing department expenses exceeding budget by more than $10,000,000, with reasons",
+    "All plans, statements and reports must be published on the Department of Finance and Treasury Board website",
+    "Starting with the 2027-2028 budget, program expense growth is capped at population growth plus inflation rate"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|2e11968905abf23e",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-15T12:14:14.420Z"
   }
  }
 }
