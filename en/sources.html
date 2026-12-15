@@ -177,8 +177,9 @@
          loi, et /votes reste lié du pied de page et de la page des projets. -->
     <!-- N.-B. : l'onglet Archives, comme chez DQ (Martin, 9 nov. 2026), même avant la première
          législature terminée. Toujours pas de page Promesses : aucune promesse du N.-B. -->
-    <a href="/en/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
-    <a href="/en/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Glossary</span></a>
+    <a href="/en/nouvelles-lois" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Law +</span></a>
+    <a href="/en/archives" data-view="archives"><span class="n">05</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/en/lexique" data-view="lexique"><span class="n">06</span><span data-i18n="nav.lexique">Glossary</span></a>
     <a href="/mon-dossier?lang=en" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">My file</span></a>
     <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
          pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
@@ -281,6 +282,7 @@ function goToFederal(evt){
       <ol class="maj-liste" id="journalListe" aria-live="polite"></ol>
     <div class="prerendu" data-prerendu="journal">
       <ul aria-label="Site updates">
+        <li><span class="pr-meta">December 14, 2026 —</span> <b>Law +: 2026’s new laws, month by month</b> A new tab, Law +, sums up in a few sentences every law given Royal Assent since January 2026, month by month. Each box says what already applies and what is still to come, with a link to the official text. To start: 42 laws.</li>
         <li><span class="pr-meta">December 3, 2026 —</span> <b>A link to the flag</b> Below the large home page block, next to the current session, a link leads to the Wikipedia article on the flag of New Brunswick, which the block echoes.</li>
         <li><span class="pr-meta">December 3, 2026 —</span> <b>Home page block, same height</b> The large home page block is now the same height in French and English.</li>
         <li><span class="pr-meta">December 3, 2026 —</span> <b>Motions in “What’s new”</b> The home page feed now shows the Assembly’s motions, read from the Order and Notice Paper: number, status and official text. Click one for the source.</li>
@@ -300,9 +302,8 @@ function goToFederal(evt){
         <li><span class="pr-meta">November 11, 2026 —</span> <b>Ministers on social media</b> The pages of 16 of the 19 ministers now show their Facebook, X or Instagram accounts, taken from their official New Brunswick Liberal Party profile.</li>
         <li><span class="pr-meta">November 11, 2026 —</span> <b>New Brunswick RSS feed</b> The /feed.xml address now serves Legislative Assembly of New Brunswick news. It showed a notice from another site.</li>
         <li><span class="pr-meta">November 10, 2026 —</span> <b>Donation button removed</b> The “Buy me a coffee” button no longer appears under bills or in the page footer.</li>
-        <li><span class="pr-meta">November 9, 2026 —</span> <b>Readable menu in dark mode</b> In dark mode, the menu tab under the mouse kept dark text and was nearly invisible. It now turns light red.</li>
       </ul>
-      <p class="pr-note">The 20 most recent, out of 27.</p>
+      <p class="pr-note">The 20 most recent, out of 28.</p>
     </div>
       <button type="button" class="maj-plus" id="journalPlus" hidden=""></button>
     </div>
@@ -336,6 +337,9 @@ function goToFederal(evt){
        chacune (projets de loi, votes), dessinées par commun/dq.js (renderArchives) depuis
        data/archives/index.json. La 61e y entrera seule à l'ouverture de la 62e ; d'ici là, la
        page le dit. Pas de promesses ni d'anciens ministres, contrairement à DQ. -->
+  <!-- LES NOUVELLES LOIS (14 déc. 2026, repris de DossierQuébec) : scripts/build-nouvelles-lois.js. -->
+  
+
   
 
   <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
@@ -385,6 +389,7 @@ function goToFederal(evt){
     <a href="/en/projets-de-loi" data-i18n="nav.projets">Bills</a>
     <a href="/en/votes" data-i18n="nav.votes">Votes</a>
     <a href="/en/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/en/nouvelles-lois" data-i18n="fil.nouvelleslois">New laws</a>
     <a href="/en/lexique" data-i18n="nav.lexique">Glossary</a>
     <a href="/en/sources" data-i18n="fil.bd">Site updates</a>
     <a href="/mon-dossier?lang=en" data-i18n="nav.mondossier">My file</a>
