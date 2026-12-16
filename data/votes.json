@@ -1,10 +1,11 @@
 {
  "legislature": 61,
  "source": "https://www.legnb.ca/en/house-business/journals",
- "scrapedAt": "2026-12-15T09:11:52.779Z",
+ "scrapedAt": "2026-12-16T05:26:26.910Z",
  "note": "Votes nominatifs lus dans les Journaux de l'Assemblée législative du Nouveau-Brunswick. La plupart des projets de loi y sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».",
  "journauxLus": 106,
- "journauxIllisibles": [
+ "journauxIllisibles": [],
+ "journauxBrisesALaSource": [
   "11261105e.pdf",
   "13261117e.pdf"
  ],
