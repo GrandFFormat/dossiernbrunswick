@@ -267,7 +267,7 @@ function goToFederal(evt){
         <div class="createur-bulle">
           <span data-i18n="bd.intro1">Hi! My name is</span>
           <strong class="createur-nom">Martin Archambault</strong>
-          <span data-i18n="bd.intro3">I'm 45, and dossiernbrunswick.ca is your first step into democracy!</span>
+          <span data-i18n="bd.intro3">and dossiernbrunswick.ca is your first step into democracy!</span>
         </div>
       </div>
       <!-- Le mot de Martin (27 sept. 2026), le même que sur DossierCanada. -->
@@ -276,12 +276,17 @@ function goToFederal(evt){
         <p data-i18n="bd.mot2">When I first tried to take an interest in it, on top of not knowing the jargon, bills came as two lines… and fifty PDFs. Most people would simply walk away.</p>
         <p data-i18n="bd.mot3">So I had an idea: use artificial intelligence first to read through all of it, then to put it in plain words. That's how DossierQuébec was born — and now DossierNBrunswick.</p>
         <p data-i18n="bd.mot4">Alongside the AI recap, I've given people a lexicon that explains the basics of political jargon. Plain-language law exists — think of this as its equivalent for politics!</p>
+        <!-- Martin (17 déc. 2026) : son profil LinkedIn, à la fin de son mot.
+             rel="me" dit aux moteurs et aux IA que la personne du site et celle du
+             profil sont la même, et non deux homonymes. -->
+        <p class="createur-lien"><a href="https://www.linkedin.com/in/martin-archambault-0bbb972a/" rel="me noopener" target="_blank" data-i18n="bd.linkedin">Find me on LinkedIn ↗</a></p>
       </div>
     </div>
     <div class="maj" id="journal">
       <ol class="maj-liste" id="journalListe" aria-live="polite"></ol>
     <div class="prerendu" data-prerendu="journal">
       <ul aria-label="Site updates">
+        <li><span class="pr-meta">December 17, 2026 —</span> <b>Martin's LinkedIn, at the end of his note</b> The note from Martin on this page now ends with a link to his LinkedIn profile. His age is gone from the introduction: it went out of date on its own every year.</li>
         <li><span class="pr-meta">December 14, 2026 —</span> <b>Law +: 2026’s new laws, month by month</b> A new tab, Law +, sums up in a few sentences every law given Royal Assent since January 2026, month by month. Each box says what already applies and what is still to come, with a link to the official text. To start: 42 laws.</li>
         <li><span class="pr-meta">December 3, 2026 —</span> <b>A link to the flag</b> Below the large home page block, next to the current session, a link leads to the Wikipedia article on the flag of New Brunswick, which the block echoes.</li>
         <li><span class="pr-meta">December 3, 2026 —</span> <b>Home page block, same height</b> The large home page block is now the same height in French and English.</li>
@@ -301,9 +306,8 @@ function goToFederal(evt){
         <li><span class="pr-meta">November 12, 2026 —</span> <b>Party leaders</b> David Coon’s page now shows his official social media. Susan Holt’s page notes that she leads the Liberal Party.</li>
         <li><span class="pr-meta">November 11, 2026 —</span> <b>Ministers on social media</b> The pages of 16 of the 19 ministers now show their Facebook, X or Instagram accounts, taken from their official New Brunswick Liberal Party profile.</li>
         <li><span class="pr-meta">November 11, 2026 —</span> <b>New Brunswick RSS feed</b> The /feed.xml address now serves Legislative Assembly of New Brunswick news. It showed a notice from another site.</li>
-        <li><span class="pr-meta">November 10, 2026 —</span> <b>Donation button removed</b> The “Buy me a coffee” button no longer appears under bills or in the page footer.</li>
       </ul>
-      <p class="pr-note">The 20 most recent, out of 28.</p>
+      <p class="pr-note">The 20 most recent, out of 29.</p>
     </div>
       <button type="button" class="maj-plus" id="journalPlus" hidden=""></button>
     </div>
