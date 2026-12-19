@@ -86,7 +86,12 @@ function summaryToHtml(bill) {
 function main() {
   const data = JSON.parse(readFileSync(IN_PATH, 'utf-8'));
 
+  // « En bref » (19 déc. 2026) : la phrase claire écrite par scrapers/nb-enbref.js. La liste de
+  // champs ci-dessous est explicite, donc un champ ajouté à bills.json n’atteindrait jamais la page.
+  const enBref = existsSync('data/bills-enbref.json') ? JSON.parse(readFileSync('data/bills-enbref.json', 'utf-8')) : {};
+
   const bills = data.bills.map((b) => ({
+    enBref: enBref[b.id] ?? null,
     id: b.id,
     num: b.num,
     title: b.title,

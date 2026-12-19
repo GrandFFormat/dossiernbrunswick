@@ -48,6 +48,11 @@ const SCRAPERS = [
   // projet (FR + EN). Avant bills.js, qui les verse dans les projets le même matin ; un projet déposé
   // la veille a donc le sien le lendemain. Doux : une panne de l'API ne bloque pas le reste.
   ['Résumés IA des projets qui n’en ont pas', ['scrapers/nb-resumes.js'], { soft: true }],
+  // « En bref » (19 déc. 2026) : la phrase claire qui remplace le titre officiel sur la carte.
+  // Après les résumés, puisqu’elle en est le récap, et en doux : une panne du modèle ne doit pas
+  // empêcher la publication du reste. Un projet qui a déjà sa phrase n’est pas refait, alors un
+  // passage quotidien ne coûte que les nouveaux projets.
+  ['« En bref » des projets qui n’en ont pas', ['scrapers/nb-enbref.js'], { soft: true }],
   ['Scrape : projets de loi (legnb.ca)', ['scrapers/bills.js']],
   ['Scrape : votes nominatifs (Journaux, legnb.ca)', ['scrapers/votes.js']],
   ['Scrape : calendrier de la Chambre (legnb.ca)', ['scrapers/calendrier.js'], { soft: true }],
