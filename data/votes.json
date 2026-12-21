@@ -1,9 +1,9 @@
 {
  "legislature": 61,
  "source": "https://www.legnb.ca/en/house-business/journals",
- "scrapedAt": "2026-12-20T16:33:43.909Z",
+ "scrapedAt": "2026-12-21T20:37:25.187Z",
  "note": "Votes nominatifs lus dans les Journaux de l'Assemblée législative du Nouveau-Brunswick. La plupart des projets de loi y sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».",
- "journauxLus": 108,
+ "journauxLus": 110,
  "journauxIllisibles": [],
  "journauxBrisesALaSource": [
   "11261105e.pdf",
@@ -15,7 +15,7 @@
   "15251120e.pdf : « Mr. Russel » ne se rattache à personne (ou à plusieurs)",
   "15251120e.pdf : « Mr. Russel » ne se rattache à personne (ou à plusieurs)"
  ],
- "count": 37,
+ "count": 39,
  "votes": [
   {
    "legislature": 61,
@@ -9347,6 +9347,526 @@
    "legislature": 61,
    "session": 3,
    "num": 7,
+   "url": "https://www.legnb.ca/content/house_business/61/3/journal/20261204e.pdf",
+   "date": "2026-12-04",
+   "title": "Amendement – at the bill be read a third time this day six months hence.” Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended on the amendment, and the question being put, it was resolved in the negative on the following recorded division: 6 5-6 Charles III, 2026-2027 December 4",
+   "stage": "Amendement",
+   "subject": "at the bill be read a third time this day six months hence.” Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended on the amendment, and the question being put, it was resolved in the negative on the following recorded division: 6 5-6 Charles III, 2026-2027 December 4",
+   "subjectEn": "at the bill be read a third time this day six months hence.” Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended on the amendment, and the question being put, it was resolved in the negative on the following recorded division: 6 5-6 Charles III, 2026-2027 December 4",
+   "extrait": "at the bill be read a third time this day six months hence.” Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended on the amendment, and the question being put, it was resolved in the negative on the following recorded division: 6 5-6 Charles III, 2026-2027 December 4",
+   "billNum": null,
+   "totals": {
+    "pour": 17,
+    "contre": 23,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 3,
+   "num": 8,
+   "url": "https://www.legnb.ca/content/house_business/61/3/journal/20261204e.pdf",
+   "date": "2026-12-04",
+   "title": "Amendement – ill 15, An Act to Amend the Electricity Act, as it is not in the best interest of New Brunswickers.” Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "stage": "Amendement",
+   "subject": "ill 15, An Act to Amend the Electricity Act, as it is not in the best interest of New Brunswickers.” Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "subjectEn": "ill 15, An Act to Amend the Electricity Act, as it is not in the best interest of New Brunswickers.” Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "extrait": "ill 15, An Act to Amend the Electricity Act, as it is not in the best interest of New Brunswickers.” Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 16,
+    "contre": 23,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 3,
+   "num": 9,
    "url": "https://www.legnb.ca/content/house_business/61/3/journal/23261210e.pdf",
    "date": "2026-12-10",
    "title": "Deuxième lecture – Projet de loi 20, Loi modifiant la Loi de la taxe sur l’essence et les carburants",
@@ -9615,7 +10135,7 @@
   {
    "legislature": 61,
    "session": 3,
-   "num": 8,
+   "num": 10,
    "url": "https://www.legnb.ca/content/house_business/61/3/journal/23261210e.pdf",
    "date": "2026-12-10",
    "title": "Sous-amendement – s III, 2026-2027 December 10 Debate resumed on the sub-amendment to Motion 3, moved by Mr. Cullins, seconded by Mr. Ames, on November 5, 2026. And after some time, Madam Speaker resumed the chair. And the debate being ended, and the question being put, the sub-amendment was defeated on the following recorded division:",
