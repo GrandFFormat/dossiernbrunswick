@@ -3451,7 +3451,7 @@
    "langue": "fr",
    "puces": [
     "Seuls les particuliers résidant habituellement au Nouveau-Brunswick peuvent verser une contribution politique",
-    "Les plafonds de contribution augmentent de 50 $ chaque 1er janvier à compter de 2027",
+    "Le plafond annuel de contribution par personne passe de 3 000 $ à 3 500 $ le 1er janvier 2027, puis à 4 000 $ le 1er janvier 2030 (amendement adopté en comité)",
     "Nouvelles règles sur les dépenses publicitaires engagées en dehors des périodes électorales et leur autorisation obligatoire",
     "Les annonces liées aux courses à la direction ou à l'investiture doivent indiquer qui a autorisé leur diffusion",
     "Nouvelle infraction pour qui tente d'influencer un vote par des dons, promesses ou menaces lors d'une course à la direction ou à l'investiture",
@@ -3462,14 +3462,15 @@
    "tronque": false,
    "signature": "claude-sonnet-5|v1|a6f14d4d30d5bfd9",
    "modele": "claude-sonnet-5",
-   "faitLe": "2026-12-15T12:13:54.528Z"
+   "faitLe": "2026-12-15T12:13:54.528Z",
+   "relu": true
   },
   "61-3-18-en": {
    "numero": "61-3-18",
    "langue": "en",
    "puces": [
     "Only individuals ordinarily resident in New Brunswick may make political contributions",
-    "Contribution limits will automatically rise by $50 every January 1 starting in 2027",
+    "The annual contribution limit per person rises from $3,000 to $3,500 on January 1, 2027, then to $4,000 on January 1, 2030 (amendment carried in committee)",
     "New rules require authorization statements to appear on political, leadership and nomination advertisements",
     "Fundraising activity expenses are excluded from election expense and advertising limit calculations",
     "Creates new offences for bribing or threatening voters in leadership or nomination contests",
@@ -3480,7 +3481,8 @@
    "tronque": false,
    "signature": "claude-sonnet-5|v1|1f96c2cc5ade6c42",
    "modele": "claude-sonnet-5",
-   "faitLe": "2026-12-15T12:13:57.488Z"
+   "faitLe": "2026-12-15T12:13:57.488Z",
+   "relu": true
   },
   "61-3-17-fr": {
    "numero": "61-3-17",

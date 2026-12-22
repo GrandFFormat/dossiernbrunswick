@@ -1,5 +1,5 @@
 {
- "verifieLe": "2026-12-14",
+ "verifieLe": "2026-12-22",
  "lois": [
   {
    "num": "51",
@@ -1132,6 +1132,72 @@
      "url": "https://laws.gnb.ca/en/document/cs/I-13",
      "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
      "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
+    }
+   ]
+  },
+  {
+   "num": "17",
+   "sanction": "2026-12-11",
+   "chapitre": "",
+   "fr": {
+    "titre": "Des greffiers et des registraires de tribunaux nommés selon la Loi sur la Fonction publique",
+    "texte": "Les registraires adjoints et les greffiers de la Cour du Banc du Roi, les administrateurs de sa Division de la famille ainsi que les greffiers de la Cour des successions sont maintenant nommés selon la Loi sur la Fonction publique plutôt que par le lieutenant-gouverneur en conseil. Les personnes déjà en poste sont réputées avoir été nommées ainsi."
+   },
+   "en": {
+    "titre": "Court clerks and registrars appointed under the Civil Service Act",
+    "texte": "Deputy registrars, clerks and Family Division administrators of the Court of King’s Bench, and clerks of the Probate Court, are now appointed under the Civil Service Act rather than by the Lieutenant-Governor in Council. People already in these positions are deemed to have been appointed that way."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-11",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-17-e.htm",
+   "sources": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-13",
+     "fr": "Loi d’interprétation, paragraphe 3(2) : une loi sans date d’entrée en vigueur entre en vigueur à la sanction",
+     "en": "Interpretation Act, subsection 3(2): an Act with no commencement date comes into force on assent"
+    }
+   ]
+  },
+  {
+   "num": "18",
+   "sanction": "2026-12-11",
+   "chapitre": "",
+   "fr": {
+    "titre": "Dons politiques : réservés aux résidents de la province, avec un plafond de 3 500 $",
+    "texte": "Seuls les particuliers qui résident habituellement dans la province pourront verser une contribution politique. Le plafond annuel par personne passera de 3 000 $ à 3 500 $, puis à 4 000 $ le 1er janvier 2030. Le Contrôleur l’examinera en 2034, puis tous les quatre ans et fera rapport à l’Assemblée législative. Les annonces des partis hors période électorale devront dire qui a autorisé leur diffusion. Offrir un cadeau ou un emploi, ou faire des menaces, pour influencer un vote dans une course à la direction ou à l’investiture sera une infraction. Les dépenses électorales se calculeront sur toute l’année civile où tombe la période électorale."
+   },
+   "en": {
+    "titre": "Political donations: residents of the Province only, with a $3,500 limit",
+    "texte": "Only individuals ordinarily resident in the Province will be able to make a political contribution. The annual limit per person will rise from $3,000 to $3,500, then to $4,000 on January 1, 2030. The Supervisor will review it in 2034 and every four years after that and report to the Legislative Assembly. Party advertising outside an election period will have to say who authorized it. Offering a gift or a job, or making threats, to influence a vote in a leadership or nomination contest will be an offence. Election expenses will be counted over the whole calendar year in which the election period falls."
+   },
+   "etapes": [
+    {
+     "date": "2027-01-01",
+     "fr": "Toute la loi",
+     "en": "The whole Act"
+    }
+   ],
+   "source": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-18-e.htm",
+   "sources": [
+    {
+     "url": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-18-SectionArticle3.pdf",
+     "fr": "Amendement adopté en comité, article 3 (plafond des contributions)",
+     "en": "Amendment carried in committee, section 3 (contribution limit)"
+    },
+    {
+     "url": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-18-SectionArticle4.pdf",
+     "fr": "Amendement adopté en comité, article 4 (courses à la direction et à l’investiture)",
+     "en": "Amendment carried in committee, section 4 (leadership and nomination contests)"
+    },
+    {
+     "url": "https://www.legnb.ca/content/house_business/61/3/bills/Bill-18-SectionArticle20.pdf",
+     "fr": "Amendement adopté en comité, article 20 (entrée en vigueur)",
+     "en": "Amendment carried in committee, section 20 (commencement)"
     }
    ]
   }
