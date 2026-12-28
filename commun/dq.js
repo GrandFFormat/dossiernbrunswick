@@ -5166,7 +5166,7 @@ function copierLien(texte, evt, isEn){
 // Les libellés défilent un projet après l'autre, sans répétition (« je veux pas que le client voie
 // Appuyez-nous, Appuyez-nous, Appuyez-nous à chaque PL ») : renderBills remet le compteur à zéro,
 // chaque bouton affiché prend le libellé suivant.
-const LIEN_CAFE = 'https://donate.stripe.com/6oU5kDg8b91a3sY8RK9fW00';
+const LIEN_CAFE = 'https://donate.stripe.com/fZu6oH4pt5OY3sY5Fy9fW01';
 const LIBELLES_CAFE = [
   ['Soutenez-nous !', 'Support us!'],
   ['Aidez DNB à rester gratuit !', 'Help keep DNB free!'],
