@@ -131,11 +131,20 @@ try {
     // « Quoi de neuf » dérivé des projets de loi et des votes déjà scrapés —
     // APRÈS eux, donc, pour refléter les données du jour.
     ['Scrape : motions (Feuilleton, legnb.ca)', ['scrapers/motions.js'], { soft: true }],   // N.-B. (3 déc. 2026) : « Quoi de neuf » montre les motions
+    // « En bref » des nouvelles motions, dans les deux langues (28 déc. 2026).
+    ['« En bref » des motions qui n’en ont pas', ['scrapers/nb-motions-enbref.js'], { soft: true }],
     ['Build : quoi de neuf -> gabarit.html', ['scrapers/build-news-data.js']],
     // Pages de section pré-rendues (SEO) : APRÈS toutes les injections ci-dessus.
     ['Build : les 7 pages, depuis gabarit.html', ['scripts/build-section-pages.js']],
   ];
-  for (const [label, args] of BUILDS) runOrThrow(label, args);
+  for (const [label, args, opts = {}] of BUILDS) {
+    try { runOrThrow(label, args); }
+    catch (e) {
+      if (!opts.soft) throw e;   // « soft » était ignoré ici : une panne de legnb.ca bloquait toute la publication
+      softFailed.push(label);
+      console.error(`⚠ « ${label} » a échoué (${e.message}) — on garde ses données précédentes et on continue.`);
+    }
+  }
 } catch (e) {
   publishOk = false;
   console.error(`\n✖ Étape critique échouée (${e.message}) — rien ne sera publié.`);

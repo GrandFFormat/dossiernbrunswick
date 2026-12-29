@@ -118,7 +118,7 @@
      servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
-<body data-page="apercu" data-donnees="newsItems,petitions,apercuBills,deputesRaw,stats">
+<body data-page="apercu" data-donnees="newsItems,journalAccueil,petitions,apercuBills,deputesRaw,stats">
 <a class="saut-contenu" href="#contenu" data-i18n="saut.contenu">Aller au contenu</a>
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
@@ -321,9 +321,17 @@ function goToFederal(evt){
     <div class="nb-recents-projets">
     <div class="section-head" id="sec-projets-recents">
       <div>
-        <h2 data-i18n="h.billsrecent">Projets de loi récemment actifs</h2>
+        <div class="nb-kicker" data-i18n="kicker.projets">Projets de loi</div>
+        <h2 data-i18n="h.billsrecent">Récemment actifs à l’Assemblée</h2>
       </div>
-      <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">Voir tout →</a>
+      <div class="nb-recents-outils">
+        <div class="nb-pager" id="recentsPager" hidden>
+          <span id="recentsRang" aria-live="polite"></span>
+          <button type="button" onclick="pagerRecents(-1)" aria-label="Projets précédents">‹</button>
+          <button type="button" onclick="pagerRecents(1)" aria-label="Projets suivants">›</button>
+        </div>
+        <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">Voir tout →</a>
+      </div>
     </div>
     <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Cliquez un projet pour lire son résumé en langage clair, son étape et les votes.</div>
     <div id="body-projets-recents">
@@ -338,6 +346,7 @@ function goToFederal(evt){
       <p class="pr-note">Source officielle : <a href="https://www.legnb.ca/" rel="noopener">legnb.ca</a>.</p>
     </div>
     </div>
+    <p class="nb-agir nb-agir-recents"><span data-i18n="signales.agir">Pour agir officiellement :</span> <a href="/ministres" data-i18n="signales.depute">écrire à votre député·e</a></p>
     <p class="nb-recents-source" data-i18n="apercu.source">Source officielle : <a href="https://www.legnb.ca/" target="_blank" rel="noopener">legnb.ca</a></p>
     </div>
 
@@ -374,13 +383,20 @@ function goToFederal(evt){
     <div>
     <!-- Le flux RSS (api/feed-data.xml) reprend exactement ces événements ; il est réservé aux
          abonné·e·s depuis le 21 oct. 2026 (adresse personnelle dans Mon dossier). -->
-    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.quoideneuf">Quoi de neuf</h2><div class="sub" data-i18n="h.quoideneuf.sub">Les dernières motions à l'Assemblée</div><p class="nb-fil" data-i18n="quoideneuf.fil">Les 2 dernières semaines, du plus récent au plus ancien. Cliquez sur une motion pour voir sa source officielle.</p></div></div>
+    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.quoideneuf">Journal</h2><div class="sub" data-i18n="h.quoideneuf.sub">Ce qui s’est vraiment passé</div><p class="nb-fil" data-i18n="quoideneuf.fil">Les dernières motions à l’Assemblée, de la plus récente à la plus ancienne. « En bref » est notre résumé. Cliquez sur une motion pour voir son texte officiel et sa source.</p></div></div>
 
     <div id="body-quoideneuf">
     <div id="newsList"></div>
     <div class="prerendu" data-prerendu="newsItems">
-      <ul aria-label="Quoi de neuf à l’Assemblée législative">
-
+      <ul aria-label="Journal de l’Assemblée législative">
+        <li><span class="pr-meta">11 décembre 2026 —</span> Motion 32 (opposition), à débattre : Demander le dépôt des plans d’aménagement forestier 2027-2031 des entreprises qui ont un permis de coupe sur les terres de la Couronne.</li>
+        <li><span class="pr-meta">11 décembre 2026 —</span> Motion 31 (opposition), à débattre : Demander au gouvernement d’offrir des prêts sans intérêt pour installer des systèmes solaires et d’accélérer l’approbation des panneaux solaires de balcon.</li>
+        <li><span class="pr-meta">11 décembre 2026 —</span> Motion 30 (opposition), à débattre : Demander au gouvernement de créer un poste de médecin légiste en chef, qui enquêterait sur des décès et reprendrait les responsabilités du coroner en chef.</li>
+        <li><span class="pr-meta">11 décembre 2026 —</span> Motion 29 (opposition), à débattre : Demander au gouvernement de donner à la Commission de police le pouvoir d’enquêter sur des problèmes systémiques et de faire des recommandations pour prévenir l’inconduite policière.</li>
+        <li><span class="pr-meta">11 décembre 2026 —</span> Motion 28 (opposition), à débattre : Demander le dépôt des documents du gouvernement produits depuis le 31 octobre 2024 sur la propriété de l’ancienne usine UPM, à Miramichi.</li>
+        <li><span class="pr-meta">11 décembre 2026 —</span> Motion 27 (opposition), à débattre : Demander le dépôt des documents du gouvernement produits depuis août 2025 sur la mise en valeur de la mine Sisson, y compris ses échanges avec Ottawa.</li>
+        <li><span class="pr-meta">11 décembre 2026 —</span> Motion 26 (opposition), à débattre : Demander le dépôt des documents du gouvernement produits depuis novembre 2024 sur les réunions entre les régies de la santé et des ophtalmologistes et sur leurs demandes de réunion avec le gouvernement.</li>
+        <li><span class="pr-meta">10 décembre 2026 —</span> Motion 3 (opposition), adoptée avec amendement : Demander au gouvernement d’examiner des options pour réduire les barrières financières des enfants et des jeunes au sport, à l’activité physique, aux loisirs et à la culture.</li>
       </ul>
       <p class="pr-note">Source officielle : <a href="https://www.legnb.ca/" rel="noopener">legnb.ca</a>.</p>
     </div>

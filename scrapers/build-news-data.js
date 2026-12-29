@@ -12,6 +12,7 @@
 // la fiche du projet de loi.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 
 const HTML_PATH = 'gabarit.html';   // le MODÈLE, jamais servi : les pages en sont tirées
 // Le XML vit sous api/ et NON à la racine : Vercel sert le système de fichiers
@@ -48,8 +49,8 @@ function main() {
   // le Feuilleton). Une motion paraît à la date de son règlement ; à débattre, à la date de son
   // premier Feuilleton. Le guid porte le statut : une motion adoptée revient dans le flux RSS.
   const items = [];
-  let motions = [];
-  try { motions = JSON.parse(readFileSync('data/motions.json', 'utf-8')).motions || []; }
+  let motions = [], session = '';
+  try { const j = JSON.parse(readFileSync('data/motions.json', 'utf-8')); motions = j.motions || []; session = `${j.legislature}-${j.session}`; }
   catch { throw new Error('data/motions.json absent ou illisible : lancer scrapers/motions.js'); }
   // Martin (3 déc. 2026) : une ligne courte, le sujet seulement ; le menu ne donne que la source.
   // Les motions n'ont pas de titre officiel : le sujet est le début du texte officiel, sans la
@@ -69,6 +70,20 @@ function main() {
     if (!mots.length) return '';
     return mots.join(' ').replace(/[,;:.]+$/, '');
   };
+  // « En bref » (Martin, 28 déc. 2026, comme DossierAlberta) : data/motions-enbref.json, une phrase par motion.
+  // L'empreinte du texte officiel la rend caduque si le texte change.
+  // Une motion ADOPTÉE AVEC AMENDEMENT : le Feuilleton ne garde que le texte d'AVANT, souvent plus fort que ce
+  // que l'Assemblée a voté (motions 2, 3, 4 et 7 : « éliminer » devenu « examiner des options »). Sa phrase
+  // n'est montrée que si « adopte » donne le texte amendé, pris dans le Journal de l'Assemblée. Sinon, on cite
+  // le texte d'origine en le disant.
+  let phrases = {};
+  try { phrases = JSON.parse(readFileSync('data/motions-enbref.json', 'utf-8')); } catch {}
+  const net = (t) => String(t || '').replace(/\s*(?:Motions portant dépôt de documents|Motions for Returns)\s*$/, '');
+  const enBref = (m) => {
+    const p = phrases[`${session}-${m.type}-${m.num}`];
+    if (!p || p.empreinte !== createHash('sha1').update((m.dispositifFr || '') + (m.dispositifEn || '')).digest('hex').slice(0, 12)) return null;
+    return m.statut === 'adopteeAmendee' && !p.adopte ? null : p;
+  };
   for (const m of motions) {
     const st = STATUT[m.statut];
     if (!st) continue;
@@ -76,14 +91,24 @@ function main() {
     if (!date) continue;
     const typeFr = m.type === 'gouvernement' ? 'gouvernement' : 'opposition';
     const typeEn = m.type === 'gouvernement' ? 'Government' : 'Opposition';
-    const sFr = sujet(m.dispositifFr, 'fr'), sEn = sujet(m.dispositifEn, 'en');
+    const bref = enBref(m), adopte = bref?.adopte;
+    const origine = m.statut === 'adopteeAmendee' && !adopte;
+    const sFr = bref?.fr || sujet(net(m.dispositifFr), 'fr'), sEn = bref?.en || sujet(net(m.dispositifEn), 'en');
+    const nom = `Motion ${m.num} (${typeFr})`, nomEn = `Motion ${m.num} (${typeEn})`;
     items.push({
       date,
-      text: `Motion ${m.num} (${typeFr}), ${st[0]}${sFr ? ` : ${sFr}` : ''}`,
-      textEn: `Motion ${m.num} (${typeEn}), ${st[1]}${sEn ? `: ${sEn}` : ''}`,
+      text: `${nom}, ${st[0]}${sFr ? `${origine ? '. Texte d’origine, avant l’amendement' : ''} : ${sFr}` : ''}`,
+      textEn: `${nomEn}, ${st[1]}${sEn ? `${origine ? '. Original text, before the amendment' : ''}: ${sEn}` : ''}`,
       link: m.sourceFr || m.sourceEn || 'https://www.legnb.ca/fr/travaux/feuilleton',
       guid: `motion-${m.num}-${m.statut}-${date}`,
-      motion: { sourceFr: m.sourceFr || m.sourceEn || '', sourceEn: m.sourceEn || m.sourceFr || '' },
+      motion: {
+        nom, nomEn, resultat: st[0], resultatEn: st[1], statut: m.statut,
+        ...(bref ? { bref: bref.fr, brefEn: bref.en } : { sujet: sFr, sujetEn: sEn, origine }),
+        auteur: m.auteurEn || m.auteurFr || '', auteurFr: String(m.auteurFr || '').replace(/^Ms\. /, 'Mme ').replace(/^Mr\. /, 'M. '),
+        texte: net(m.dispositifFr), texteEn: net(m.dispositifEn),
+        sourceFr: m.sourceFr || m.sourceEn || '', sourceEn: m.sourceEn || m.sourceFr || '',
+        ...(adopte ? { adopte } : {}),
+      },
     });
   }
 
@@ -102,6 +127,9 @@ function main() {
     const l = labels(it.date);
     return { date: it.date, label: l.fr, labelEn: l.en, text: it.text, textEn: it.textEn, link: it.link, guid: it.guid, ...(it.motion ? { motion: it.motion } : {}) };
   });
+
+  // Le Journal de l'accueil montre les dernières motions, peu importe leur date (28 déc. 2026).
+  writeFileSync('data/fil-motions.json', JSON.stringify(retenus, null, 1));
 
   const html = readFileSync(HTML_PATH, 'utf-8');
   const startIdx = html.indexOf(START_MARKER);
